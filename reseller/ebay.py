@@ -296,6 +296,22 @@ def _item_xml(listing: dict, config: dict, photo_urls: list[str]) -> str:
         for name, values in listing.get("aspects", {}).items()
     )
     pictures = "".join(tag("PictureURL", u) for u in photo_urls)
+    package = ""
+    pkg = listing.get("package")
+    if pkg:
+        total_oz = round(float(pkg.get("weight_lb", 0)) * 16 + float(pkg.get("weight_oz", 0)))
+        lb, oz = divmod(total_oz, 16)
+        dims = "".join(
+            f'<{name} unit="in">{escape(str(pkg[key]))}</{name}>'
+            for name, key in (("PackageLength", "length_in"), ("PackageWidth", "width_in"), ("PackageDepth", "depth_in"))
+            if pkg.get(key)
+        )
+        package = (
+            "<ShippingPackageDetails>"
+            + f'<WeightMajor unit="lbs">{lb}</WeightMajor><WeightMinor unit="oz">{oz}</WeightMinor>'
+            + dims
+            + "</ShippingPackageDetails>"
+        )
     policies = config["policies"]
     best_offer = ""
     if listing.get("best_offer", config.get("best_offer_default", False)):
@@ -320,6 +336,7 @@ def _item_xml(listing: dict, config: dict, photo_urls: list[str]) -> str:
         + f"<SellerReturnProfile>{tag('ReturnProfileID', policies['return'])}</SellerReturnProfile>"
         + f"<SellerPaymentProfile>{tag('PaymentProfileID', policies['payment'])}</SellerPaymentProfile>"
         + "</SellerProfiles>"
+        + package
         + best_offer
         + "</Item>"
     )

@@ -38,6 +38,9 @@ def problems(listing: dict) -> list[str]:
     for field in ("sku", "title", "description", "category_id", "condition_id", "price"):
         if not listing.get(field):
             out.append(f"missing {field}")
+    pkg = listing.get("package") or {}
+    if not (pkg.get("weight_lb") or pkg.get("weight_oz")):
+        out.append("missing package weight (shipping is calculated from it)")
     if len(listing.get("title", "")) > MAX_TITLE:
         out.append(f"title is {len(listing['title'])} characters (eBay allows {MAX_TITLE})")
     photos = listing.get("photos", [])

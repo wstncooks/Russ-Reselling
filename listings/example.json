@@ -16,6 +16,7 @@
   },
   "price": 34.99,
   "quantity": 1,
+  "package": {"weight_lb": 1, "weight_oz": 2, "length_in": 12, "width_in": 10, "depth_in": 2},
   "best_offer": true,
   "photos": ["../photos/2026-12-001/1.jpg", "../photos/2026-12-001/2.jpg"],
   "drive_folder_id": ""

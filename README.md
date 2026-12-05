@@ -43,7 +43,10 @@ Sign-in is saved in `~/.config/russ-reselling/ebay-token.json`, outside the repo
 
 ## Listing file
 
-See `listings/example.json`. Useful helpers while writing one:
+See `listings/example.json`. Shipping is calculated, so every listing needs its
+packed weight in `package` (`weight_lb` and `weight_oz`). Box size in inches
+(`length_in`, `width_in`, `depth_in`) is optional but makes the buyer's quote more
+accurate. Useful helpers while writing one:
 
 ```bash
 python -m reseller categories "nike running jacket"
