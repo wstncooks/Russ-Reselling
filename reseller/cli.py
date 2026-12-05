@@ -13,6 +13,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -23,10 +24,24 @@ MAX_TITLE = 80
 MAX_PHOTOS = 24
 
 
+ENV_SETTINGS = {
+    "postal_code": "EBAY_POSTAL_CODE",
+    "shipping": "EBAY_SHIPPING_POLICY_ID",
+    "return": "EBAY_RETURN_POLICY_ID",
+    "payment": "EBAY_PAYMENT_POLICY_ID",
+}
+
+
 def load_config() -> dict:
-    if not CONFIG_FILE.exists():
-        raise ebay.EbayError("config.json is missing: copy config.example.json and fill it in.")
-    config = json.loads(CONFIG_FILE.read_text())
+    """config.json if present; any setting it leaves out comes from environment variables."""
+    ebay._load_env_file()
+    config = json.loads(CONFIG_FILE.read_text()) if CONFIG_FILE.exists() else {}
+    config.setdefault("best_offer_default", True)
+    policies = config.setdefault("policies", {})
+    for key, var in ENV_SETTINGS.items():
+        target = config if key == "postal_code" else policies
+        if not target.get(key) and os.environ.get(var, "").strip():
+            target[key] = os.environ[var].strip()
     missing = [k for k in ("shipping", "return", "payment") if not config.get("policies", {}).get(k)]
     if missing or not config.get("postal_code"):
         raise ebay.EbayError(f"config.json needs postal_code and policies for: {', '.join(missing) or '-'}")

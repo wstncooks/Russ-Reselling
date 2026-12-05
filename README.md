@@ -39,6 +39,10 @@ python -m reseller policies        # shows your shipping/return/payment policy I
 cp config.example.json config.json # fill in postal code and policy IDs
 ```
 
+Instead of `config.json`, the postal code and policy IDs can be environment variables
+(`EBAY_POSTAL_CODE`, `EBAY_SHIPPING_POLICY_ID`, `EBAY_RETURN_POLICY_ID`,
+`EBAY_PAYMENT_POLICY_ID`), which survive between cloud sessions.
+
 Sign-in is saved in `~/.config/russ-reselling/ebay-token.json`, outside the repository.
 
 ## Listing file
