@@ -1,0 +1,22 @@
+{
+  "sku": "2026-12-001",
+  "title": "Nike Dri-FIT Men's Running Jacket Size L Black Full Zip Lightweight",
+  "description": "<p>Nike Dri-FIT running jacket in black, men's size Large.</p><p>Measurements (flat): pit to pit 23\", length 28\".</p><p>Pre-owned in excellent condition. No stains, holes or pilling.</p>",
+  "category_id": "57988",
+  "condition_id": "3000",
+  "condition_description": "Light wear, no flaws.",
+  "aspects": {
+    "Brand": ["Nike"],
+    "Size": ["L"],
+    "Size Type": ["Regular"],
+    "Department": ["Men"],
+    "Type": ["Jacket"],
+    "Color": ["Black"],
+    "Outer Shell Material": ["Polyester"]
+  },
+  "price": 34.99,
+  "quantity": 1,
+  "best_offer": true,
+  "photos": ["../photos/2026-12-001/1.jpg", "../photos/2026-12-001/2.jpg"],
+  "drive_folder_id": ""
+}

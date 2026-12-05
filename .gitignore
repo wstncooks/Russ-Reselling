@@ -1,0 +1,9 @@
+# secrets and personal settings
+.env
+config.json
+
+# downloaded photos
+photos/
+
+__pycache__/
+*.pyc

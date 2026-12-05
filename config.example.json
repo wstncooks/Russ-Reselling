@@ -1,0 +1,9 @@
+{
+  "postal_code": "00000",
+  "policies": {
+    "shipping": "SHIPPING_POLICY_ID",
+    "return": "RETURN_POLICY_ID",
+    "payment": "PAYMENT_POLICY_ID"
+  },
+  "best_offer_default": true
+}
