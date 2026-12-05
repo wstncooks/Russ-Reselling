@@ -8,6 +8,7 @@
   conditions <category_id>  allowed condition IDs for a category
   check <listing.json>...   upload photos and have eBay validate the listing (nothing goes live)
   post <listing.json>...    put the listing live on eBay
+  photos <listing.json>...  re-upload a live listing's photos and replace them on eBay
 """
 
 from __future__ import annotations
@@ -134,6 +135,20 @@ def main(argv: list[str]) -> int:
         elif cmd == "conditions":
             for c in ebay.item_conditions(args[0]):
                 print(f"{c['id']:>6}  {c['name']}")
+        elif cmd == "photos":
+            for p in args:
+                path = Path(p)
+                listing = json.loads(path.read_text())
+                if not listing.get("item_id"):
+                    print(f"{path}: not listed yet, skipping")
+                    continue
+                print(f"{path}: {listing['title']}")
+                listing.pop("photo_urls", None)
+                urls = ensure_photos(listing, path.parent)
+                path.write_text(json.dumps(listing, indent=2) + "\n")
+                for w in ebay.replace_photos(listing["item_id"], urls):
+                    print(f"  eBay warning: {w}")
+                print(f"  photos replaced: https://www.ebay.com/itm/{listing['item_id']}")
         elif cmd in ("check", "post"):
             for p in args:
                 run_listing(Path(p), live=(cmd == "post"))

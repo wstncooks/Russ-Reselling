@@ -348,6 +348,18 @@ def _item_xml(listing: dict, config: dict, photo_urls: list[str]) -> str:
     )
 
 
+def replace_photos(item_id: str, photo_urls: list[str]) -> list[str]:
+    """Replace all photos on a live listing. Returns eBay's warnings."""
+    pictures = "".join(f"<PictureURL>{escape(u)}</PictureURL>" for u in photo_urls)
+    body = (
+        '<ReviseFixedPriceItemRequest xmlns="urn:ebay:apis:eBLBaseComponents">'
+        "<ErrorLanguage>en_US</ErrorLanguage><WarningLevel>High</WarningLevel>"
+        f"<Item><ItemID>{escape(item_id)}</ItemID><PictureDetails>{pictures}</PictureDetails></Item>"
+        "</ReviseFixedPriceItemRequest>"
+    )
+    return warnings(_trading("ReviseFixedPriceItem", body))
+
+
 def list_item(listing: dict, config: dict, photo_urls: list[str], *, live: bool) -> dict:
     """Check a listing with eBay (live=False) or post it (live=True)."""
     call = "AddFixedPriceItem" if live else "VerifyAddFixedPriceItem"
