@@ -50,7 +50,7 @@
       "Malaysia"
     ]
   },
-  "price": 24.99,
+  "price": 21.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -76,6 +76,5 @@
     "https://i.ebayimg.com/00/s/MTI3OFg5NTk=/z/F7wAAeSw9HVrFH1y/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/GgkAAeSwSj9rFH1z/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/F3MAAeSw8kZrFH10/$_1.JPG?set_id=8800005007"
-  ],
-  "status": "checked"
+  ]
 }

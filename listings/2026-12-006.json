@@ -52,7 +52,7 @@
       "No"
     ]
   },
-  "price": 34.99,
+  "price": 39.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -76,6 +76,5 @@
     "https://i.ebayimg.com/00/s/OTMzWDk1OQ==/z/GxIAAeSwdytrFH1W/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTI3OFg5NTk=/z/1mUAAeSwZbdrFH1X/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/0IsAAeSwK5JrFH1Y/$_1.JPG?set_id=8800005007"
-  ],
-  "status": "checked"
+  ]
 }
