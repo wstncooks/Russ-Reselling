@@ -1,0 +1,78 @@
+{
+  "sku": "2026-12-002",
+  "title": "Vintage Kenny Lambswool Sweater Mens L Lahinch Golf Club Teal Made in Ireland",
+  "description": "<p>Vintage Kenny crewneck sweater, men's size Large. 100% lambswool, made in Ireland.</p><p>Teal with a burgundy and cream argyle diamond design and embroidered Lahinch Golf Club logo.</p><p>Measurements (laid flat): pit to pit approx. 22\", length approx. 25\".</p><p>Pre-owned in good vintage condition.</p>",
+  "category_id": "11484",
+  "condition_id": "3000",
+  "condition_description": "Good vintage condition. Light wear consistent with age.",
+  "aspects": {
+    "Brand": [
+      "Kenny"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "L"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Type": [
+      "Sweater"
+    ],
+    "Material": [
+      "Lambswool"
+    ],
+    "Neckline": [
+      "Crew Neck"
+    ],
+    "Pattern": [
+      "Argyle/Diamond"
+    ],
+    "Theme": [
+      "Classic"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Country of Origin": [
+      "Ireland"
+    ],
+    "Vintage": [
+      "Yes"
+    ]
+  },
+  "price": 44.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 2,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-002/1.jpg",
+    "../photos/2026-12-002/2.jpg",
+    "../photos/2026-12-002/3.jpg",
+    "../photos/2026-12-002/4.jpg",
+    "../photos/2026-12-002/5.jpg"
+  ],
+  "drive_folder_id": "1aaAR5hoFIq2xsSn36IRbzLZ2uZPVEr48",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/MTwAAeSwK5JrE6AY/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/zhgAAeSwf~JrE6AZ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/NYsAAeSwB2VrE6Aa/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/OzoAAeSwT8FrE6Ab/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/1d8AAeSwnZJrE6Ac/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

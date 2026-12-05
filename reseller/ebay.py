@@ -23,6 +23,7 @@ import requests
 API = "https://api.ebay.com"
 AUTH = "https://auth.ebay.com/oauth2/authorize"
 TRADING = f"{API}/ws/api.dll"
+MEDIA_API = "https://apim.ebay.com"
 TRADING_COMPAT = "1349"
 MARKETPLACE = "EBAY_US"
 NS = {"e": "urn:ebay:apis:eBLBaseComponents"}
@@ -272,14 +273,19 @@ def warnings(root: ET.Element) -> list[str]:
 
 
 def upload_photo(path: Path) -> str:
-    body = (
-        '<UploadSiteHostedPicturesRequest xmlns="urn:ebay:apis:eBLBaseComponents">'
-        f"<PictureName>{escape(path.stem)}</PictureName>"
-        "<PictureSet>Supersize</PictureSet>"
-        "</UploadSiteHostedPicturesRequest>"
+    """Upload a photo to eBay's picture hosting (Media API) and return its URL.
+
+    eBay keeps an uploaded photo for 30 days unless a listing uses it.
+    """
+    resp = requests.post(
+        MEDIA_API + "/commerce/media/v1_beta/image/create_image_from_file",
+        headers={"Authorization": f"Bearer {access_token()}"},
+        files={"image": (path.name, path.read_bytes(), "image/jpeg")},
+        timeout=120,
     )
-    root = _trading("UploadSiteHostedPictures", body, files={path.name: path.read_bytes()})
-    url = root.findtext("e:SiteHostedPictureDetails/e:FullURL", namespaces=NS)
+    if resp.status_code >= 400:
+        raise EbayError(f"uploading {path.name} failed ({resp.status_code}): {resp.text}")
+    url = resp.json().get("imageUrl")
     if not url:
         raise EbayError(f"eBay accepted {path.name} but returned no picture URL")
     return url

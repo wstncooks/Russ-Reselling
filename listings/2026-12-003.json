@@ -1,0 +1,75 @@
+{
+  "sku": "2026-12-003",
+  "title": "Vintage Lord Jeff The Moors Shetland Wool Argyle Sweater Mens M Green Ireland",
+  "description": "<p>Vintage The Moors by Lord Jeff crewneck sweater, men's size Medium. 100% pure Shetland wool, spun in Scotland, made in Ireland.</p><p>Dark green with a classic argyle pattern in burgundy, gray, tan and navy on the front. Solid green back and sleeves.</p><p>Measurements (laid flat): pit to pit approx. 21.5\", length approx. 27\".</p><p>Pre-owned in excellent vintage condition.</p>",
+  "category_id": "11484",
+  "condition_id": "2990",
+  "condition_description": "Excellent vintage condition.",
+  "aspects": {
+    "Brand": [
+      "Lord Jeff"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "M"
+    ],
+    "Style": [
+      "Preppy"
+    ],
+    "Color": [
+      "Green"
+    ],
+    "Type": [
+      "Sweater"
+    ],
+    "Material": [
+      "Wool"
+    ],
+    "Neckline": [
+      "Crew Neck"
+    ],
+    "Pattern": [
+      "Argyle/Diamond"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Country of Origin": [
+      "Ireland"
+    ],
+    "Vintage": [
+      "Yes"
+    ]
+  },
+  "price": 44.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-003/1.jpg",
+    "../photos/2026-12-003/2.jpg",
+    "../photos/2026-12-003/3.jpg",
+    "../photos/2026-12-003/4.jpg",
+    "../photos/2026-12-003/5.jpg"
+  ],
+  "drive_folder_id": "16JAuJG3anrGy1TYnA_RE2qzaUFSYetdK",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/0rUAAeSwKMlrE6Ae/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/fzcAAeSwUvxrE6Af/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/OFIAAeSwdUBrE6Ag/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/0NwAAeSwHMdrE6Ah/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/fiIAAeSw2YlrE6Ai/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
