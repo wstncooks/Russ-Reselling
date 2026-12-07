@@ -32,6 +32,7 @@ SCOPES = [
     "https://api.ebay.com/oauth/api_scope",
     "https://api.ebay.com/oauth/api_scope/sell.inventory",
     "https://api.ebay.com/oauth/api_scope/sell.account",
+    "https://api.ebay.com/oauth/api_scope/sell.marketing",
 ]
 
 TOKEN_FILE = Path(os.environ.get("RESELLER_HOME", Path.home() / ".config" / "russ-reselling")) / "ebay-token.json"
@@ -221,6 +222,57 @@ def item_conditions(category_id: str) -> list[dict]:
         {"id": c["conditionId"], "name": c.get("conditionDescription", "")}
         for c in policies[0].get("itemConditions", [])
     ]
+
+
+# ---------------------------------------------------------------- Promoted Listings
+
+def _campaign_name(rate: float) -> str:
+    return f"Russ Reselling {rate:g}%"
+
+
+def ensure_campaign(rate: float) -> str:
+    """Return the ID of the running cost-per-sale campaign at this ad rate, creating it if needed."""
+    name = _campaign_name(rate)
+    data = rest("GET", "/sell/marketing/v1/ad_campaign?campaign_status=RUNNING&limit=100")
+    for c in data.get("campaigns", []):
+        if c.get("campaignName") == name:
+            return c["campaignId"]
+    resp = requests.post(
+        API + "/sell/marketing/v1/ad_campaign",
+        headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "application/json"},
+        json={
+            "campaignName": name,
+            "marketplaceId": MARKETPLACE,
+            "fundingStrategy": {"fundingModel": "COST_PER_SALE", "bidPercentage": f"{rate:g}"},
+            "startDate": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        },
+        timeout=60,
+    )
+    if resp.status_code >= 400:
+        raise EbayError(f"Could not create the promoted listings campaign ({resp.status_code}): {resp.text}")
+    return resp.headers["Location"].rstrip("/").split("/")[-1]
+
+
+def promote(item_ids: list[str], rate: float) -> dict[str, str]:
+    """Promote listings at a fixed ad rate (percent of sale). Returns {item_id: "ok" or error}."""
+    campaign = ensure_campaign(rate)
+    resp = requests.post(
+        f"{API}/sell/marketing/v1/ad_campaign/{campaign}/bulk_create_ads_by_listing_id",
+        headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "application/json"},
+        json={"requests": [{"listingId": i, "bidPercentage": f"{rate:g}"} for i in item_ids]},
+        timeout=60,
+    )
+    if resp.status_code >= 400 and resp.status_code != 207:
+        raise EbayError(f"Promoting listings failed ({resp.status_code}): {resp.text}")
+    out = {}
+    for r in resp.json().get("responses", []):
+        errs = r.get("errors") or []
+        # 35036 / "already exists": the listing is already in this campaign
+        if not errs or any(str(e.get("errorId")) == "35036" for e in errs):
+            out[r["listingId"]] = "ok"
+        else:
+            out[r["listingId"]] = "; ".join(e.get("message", "") for e in errs)
+    return out
 
 
 # ---------------------------------------------------------------- Trading API

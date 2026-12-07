@@ -9,6 +9,7 @@
   check <listing.json>...   upload photos and have eBay validate the listing (nothing goes live)
   post <listing.json>...    put the listing live on eBay
   photos <listing.json>...  re-upload a live listing's photos and replace them on eBay
+  promote <listing.json>... promote live listings at the ad rate (config ad_rate, default 2.1%)
 """
 
 from __future__ import annotations
@@ -38,6 +39,7 @@ def load_config() -> dict:
     ebay._load_env_file()
     config = json.loads(CONFIG_FILE.read_text()) if CONFIG_FILE.exists() else {}
     config.setdefault("best_offer_default", True)
+    config.setdefault("ad_rate", float(os.environ.get("EBAY_AD_RATE") or 2.1))
     policies = config.setdefault("policies", {})
     for key, var in ENV_SETTINGS.items():
         target = config if key == "postal_code" else policies
@@ -101,10 +103,30 @@ def run_listing(path: Path, *, live: bool) -> None:
         listing["status"] = "listed"
         path.write_text(json.dumps(listing, indent=2) + "\n")
         print(f"  LIVE: https://www.ebay.com/itm/{result['item_id']}")
+        promote_listings([path], config)
     else:
         listing["status"] = "checked"
         path.write_text(json.dumps(listing, indent=2) + "\n")
         print(f"  eBay accepted it (listing fee ${result['listing_fee']:.2f}). Not live yet.")
+
+
+def promote_listings(paths: list[Path], config: dict) -> None:
+    rate = float(config["ad_rate"])
+    listings = {p: json.loads(p.read_text()) for p in paths}
+    live = {p: l for p, l in listings.items() if l.get("item_id")}
+    for p in listings.keys() - live.keys():
+        print(f"{p}: not listed yet, not promoted")
+    if not live:
+        return
+    results = ebay.promote([l["item_id"] for l in live.values()], rate)
+    for p, l in live.items():
+        res = results.get(l["item_id"], "no answer from eBay")
+        if res == "ok":
+            l["ad_rate"] = rate
+            p.write_text(json.dumps(l, indent=2) + "\n")
+            print(f"  promoted at {rate:g}%: {l['title']}")
+        else:
+            print(f"  NOT promoted ({res}): {l['title']}")
 
 
 def main(argv: list[str]) -> int:
@@ -135,6 +157,8 @@ def main(argv: list[str]) -> int:
         elif cmd == "conditions":
             for c in ebay.item_conditions(args[0]):
                 print(f"{c['id']:>6}  {c['name']}")
+        elif cmd == "promote":
+            promote_listings([Path(p) for p in args], load_config())
         elif cmd == "photos":
             for p in args:
                 path = Path(p)

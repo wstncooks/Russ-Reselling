@@ -14,3 +14,7 @@ Preferences from the seller. Follow these whenever writing or pricing a listing.
 
 ## Photos
 - Make sure every photo is upright and crop out clutter around the item.
+
+## Promoted Listings
+- Promote every listing at **2.1%** (Promoted Listings Standard, cost per sale).
+  `post` does this automatically; `python -m reseller promote listings/*.json` catches up any missed.
