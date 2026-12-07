@@ -1,7 +1,7 @@
 {
   "sku": "2026-12-014",
-  "title": "Dickies Carpenter Pants Mens 36x32 Olive Green Duck Canvas Relaxed 1939RMS Work",
-  "description": "<p>Dickies relaxed fit duck canvas carpenter pants, men's 36x32 (style 1939RMS).</p><p>Olive green 98% cotton / 2% spandex stretch canvas. Hammer loop, utility pocket on the leg and double-front-style carpenter construction.</p><p>Measurements (laid flat): inseam approx. 30\", leg opening approx. 9\".</p><p>Pre-owned in good condition with normal wear.</p>",
+  "title": "Dickies Carpenter Pants Mens 36x32 Baggy Y2K Skater Olive Green Duck Canvas",
+  "description": "<p>Dickies carpenter pants, men's 36x32 (style 1939RMS). Baggy, relaxed Y2K skater fit.</p><p>Olive green duck canvas with a little stretch (98% cotton / 2% spandex). Hammer loop, side utility pocket and classic carpenter details. Great for a baggy streetwear or skate look.</p><p>Measurements (laid flat): inseam approx. 30\", leg opening approx. 9\".</p><p>Pre-owned in good condition with a nice broken-in feel.</p>",
   "category_id": "57989",
   "condition_id": "3000",
   "condition_description": "Good pre-owned condition with normal wear.",
@@ -34,7 +34,7 @@
       "Pants"
     ],
     "Fit": [
-      "Relaxed"
+      "Baggy"
     ],
     "Fabric Type": [
       "Canvas"
@@ -50,6 +50,13 @@
     ],
     "Country of Origin": [
       "Kenya"
+    ],
+    "Leg Style": [
+      "Wide-Leg"
+    ],
+    "Theme": [
+      "90s",
+      "Hip Hop"
     ]
   },
   "price": 21.99,
