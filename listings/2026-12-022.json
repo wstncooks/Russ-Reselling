@@ -1,0 +1,77 @@
+{
+  "sku": "2026-12-022",
+  "title": "Nike V2K Run Womens Size 6.5 Summit White Metallic Silver FD0736-100 Y2K",
+  "description": "<p>Nike V2K Run, women's US 6.5 (UK 4 / EU 37.5). Style code FD0736-100, Summit White / Metallic Silver.</p><p>Y2K-inspired chunky runner with metallic silver overlays, mesh upper and a black outsole.</p><p>Pre-owned in good condition. There is some creasing and light dirt on the midsoles, and the outsoles show light wear. Please see all photos.</p>",
+  "category_id": "95672",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned in good condition. Light creasing, some dirt on the midsoles and light outsole wear (see photos).",
+  "aspects": {
+    "Brand": [
+      "Nike"
+    ],
+    "Model": [
+      "Nike V2K Run"
+    ],
+    "Style Code": [
+      "FD0736-100"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "US Shoe Size": [
+      "6.5"
+    ],
+    "UK Shoe Size": [
+      "4"
+    ],
+    "EU Shoe Size": [
+      "37.5"
+    ],
+    "Color": [
+      "White"
+    ],
+    "Type": [
+      "Sneakers"
+    ],
+    "Style": [
+      "Retro"
+    ],
+    "Shoe Shaft Style": [
+      "Low Top"
+    ],
+    "Closure": [
+      "Lace Up"
+    ],
+    "Theme": [
+      "Y2K"
+    ]
+  },
+  "price": 59.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 2,
+    "weight_oz": 8,
+    "length_in": 14,
+    "width_in": 10,
+    "depth_in": 5
+  },
+  "photos": [
+    "../photos/2026-12-022/1.jpg",
+    "../photos/2026-12-022/2.jpg",
+    "../photos/2026-12-022/3.jpg",
+    "../photos/2026-12-022/4.jpg",
+    "../photos/2026-12-022/5.jpg",
+    "../photos/2026-12-022/6.jpg"
+  ],
+  "drive_folder_id": "1r3-NVtD8hTJd-i_rQCR3tqQy7qVJ-APC",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/OTYwWDEyMDA=/z/U0IAAeSwCwlrGHEK/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/dcYAAeSwfERrGHEL/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/Ui0AAeSw8XNrGHEN/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/mcEAAeSwFj5rGHEO/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/m1EAAeSwYlRrGHEP/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/nH8AAeSwZeNrGHEQ/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
