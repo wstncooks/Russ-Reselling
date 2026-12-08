@@ -5,6 +5,18 @@ Preferences from the seller. Follow these whenever writing or pricing a listing.
 ## Pricing
 - Price from **sold** prices, not asking prices. Competitive, but don't leave easy money on the table.
 - Say which prices came from real sales and which are estimates from asking prices.
+- **Target: a bit under typical sold value so it sells fast, but not cheap.** Aim for roughly
+  10–20% below the middle of real sold prices for the same item and condition. Don't price at
+  the bottom of the sold range, and never below it.
+- When sold data is thin, anchor on the **best close match that actually sold**, not on the
+  cheapest comparables, and don't discount extra just because the evidence is weak.
+- **Vintage pieces** (60s–90s, Talon/Scovill zips, made-in-USA or made-in-England tags,
+  workwear, military, single-stitch tees) sell to collectors who snap up underpriced items.
+  Price them toward the middle of the sold range and rely on Best Offer to negotiate down.
+  (Example: an unlabeled 60s–70s olive Talon-zip jacket listed at $39.99 sold within minutes;
+  a close match had sold for $95, so ~$75 would have been right.)
+- If an item sells within minutes or hours of listing, it was probably underpriced. Note it
+  and price similar items higher next time.
 
 ## Brand / keyword rules
 - **Levi's 501**: put "XX" in the title (e.g. "Levi's 501 XX"). Buyers search for it.
