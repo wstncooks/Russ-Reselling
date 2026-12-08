@@ -1,0 +1,76 @@
+{
+  "sku": "2026-12-020",
+  "title": "Lululemon ABC Pants Mens 30x30 Gray Slim Stretch Chino Trouser Warpstreme",
+  "description": "<p>Lululemon ABC pants, men's (measures approx. 30 x 30).</p><p>Light gray stretch fabric (Warpstreme style), slant front pockets, back welt pockets with a hidden zip pocket, button and zip fly, tapered leg. Great for work, travel or golf.</p><p>Measurements (laid flat): waist approx. 15\" (30\" around), inseam approx. 30\", leg opening approx. 6\".</p><p>Pre-owned in good condition.</p>",
+  "category_id": "57989",
+  "condition_id": "3000",
+  "condition_description": "Good pre-owned condition with normal light wear.",
+  "aspects": {
+    "Brand": [
+      "Lululemon"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "30"
+    ],
+    "Inseam": [
+      "30 in"
+    ],
+    "Style": [
+      "Chino"
+    ],
+    "Color": [
+      "Gray"
+    ],
+    "Fit": [
+      "Slim"
+    ],
+    "Features": [
+      "Stretch",
+      "Pockets"
+    ],
+    "Product Line": [
+      "ABC"
+    ],
+    "Closure": [
+      "Button",
+      "Zip"
+    ],
+    "Material": [
+      "Polyester Blend"
+    ]
+  },
+  "price": 39.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 0,
+    "length_in": 14,
+    "width_in": 10,
+    "depth_in": 2
+  },
+  "photos": [
+    "../photos/2026-12-020/1.jpg",
+    "../photos/2026-12-020/2.jpg",
+    "../photos/2026-12-020/3.jpg",
+    "../photos/2026-12-020/4.jpg",
+    "../photos/2026-12-020/5.jpg",
+    "../photos/2026-12-020/6.jpg"
+  ],
+  "drive_folder_id": "1moJxoyQZg2lI2fYI3dhiSWBxK02VBtsS",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/OTcxWDYxNA==/z/RbYAAeSwSj9rF3oW/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTAyM1g2MjM=/z/4BYAAeSw1IVrF3oW/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/3sgAAeSwqb9rF3oX/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/PVwAAeSwWUhrF3oY/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDEyNzg=/z/TAAAAeSwRLBrF3oZ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTI3MFg5NTM=/z/6KMAAeSwU2lrF3oa/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
