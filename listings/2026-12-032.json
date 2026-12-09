@@ -1,0 +1,81 @@
+{
+  "sku": "2026-12-032",
+  "title": "Lululemon Scuba Oversized Half Zip Hoodie Womens XS/S Dark Brown Espresso",
+  "description": "<p>Lululemon Scuba Oversized Half-Zip Hoodie, women's XS/S.</p><p>Dark brown (Espresso) cotton-blend fleece with an oversized, cropped fit, half zip, kangaroo pocket and thumbholes.</p><p><b>Condition:</b> Good pre-owned condition, no major flaws noted. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "155226",
+  "condition_id": "3000",
+  "condition_description": "Good pre-owned condition, no major flaws noted.",
+  "aspects": {
+    "Brand": [
+      "Lululemon"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "XS/S"
+    ],
+    "Type": [
+      "Hoodie"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Color": [
+      "Brown"
+    ],
+    "Pattern": [
+      "Solid"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Material": [
+      "Cotton Blend"
+    ],
+    "Closure": [
+      "1/2 Zip"
+    ],
+    "Fit": [
+      "Oversized"
+    ],
+    "Product Line": [
+      "Scuba"
+    ],
+    "Activity": [
+      "Yoga",
+      "Running"
+    ]
+  },
+  "price": 44.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-032/1.jpg",
+    "../photos/2026-12-032/2.jpg",
+    "../photos/2026-12-032/3.jpg",
+    "../photos/2026-12-032/4.jpg",
+    "../photos/2026-12-032/5.jpg",
+    "../photos/2026-12-032/6.jpg"
+  ],
+  "drive_folder_id": "1xKml0oJKN_JgFyUQTU-VAEARt1QBI9vd",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/WXkAAeSwscRrGcUO/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/fhsAAeSw2VBrGcUP/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/e9IAAeSwgGZrGcUQ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/TugAAeSw0NJrGcUR/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/2UwAAeSwCwlrGcUS/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ekgAAeSw1tprGcUT/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

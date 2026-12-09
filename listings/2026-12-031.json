@@ -1,0 +1,75 @@
+{
+  "sku": "2026-12-031",
+  "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XXL Royal Blue Yellow Pony Cotton",
+  "description": "<p>Polo Ralph Lauren quarter-zip pullover, men's XXL.</p><p>Royal blue ribbed cotton knit with a contrast yellow embroidered pony, mock neck and side vents at the hem.</p><p><b>Condition:</b> Good pre-owned condition, no major flaws noted. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "155183",
+  "condition_id": "3000",
+  "condition_description": "Good pre-owned condition, no major flaws noted.",
+  "aspects": {
+    "Brand": [
+      "Polo Ralph Lauren"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "XXL"
+    ],
+    "Type": [
+      "Sweatshirt"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Pattern": [
+      "Solid"
+    ],
+    "Neckline": [
+      "Mock Neck"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Material": [
+      "Cotton"
+    ],
+    "Closure": [
+      "1/4 Zip"
+    ],
+    "Features": [
+      "Logo"
+    ]
+  },
+  "price": 32.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-031/1.jpg",
+    "../photos/2026-12-031/2.jpg",
+    "../photos/2026-12-031/3.jpg",
+    "../photos/2026-12-031/4.jpg",
+    "../photos/2026-12-031/5.jpg"
+  ],
+  "drive_folder_id": "1CqUJ44jhkggInh79Ftjq5Vdkar4kvfoE",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ZAgAAeSwTiprGcUH/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/fUAAAeSwnktrGcUI/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/TN4AAeSw2ZRrGcUJ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/gSwAAeSwMZtrGcUK/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/TbIAAeSw1ctrGcUL/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

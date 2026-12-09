@@ -1,0 +1,75 @@
+{
+  "sku": "2026-12-033",
+  "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XXL Brown Green Pony 100% Cotton",
+  "description": "<p>Polo by Ralph Lauren quarter-zip pullover, men's XXL.</p><p>Brown 100% cotton knit with a green embroidered pony, mock neck, leather zip pull and side vents at the hem.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Length (back of collar to hem): about 29 in</li></ul><p><b>Condition:</b> Good pre-owned condition with light fading from wear. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "155183",
+  "condition_id": "3000",
+  "condition_description": "Good pre-owned condition with light fading from wear.",
+  "aspects": {
+    "Brand": [
+      "Polo Ralph Lauren"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "XXL"
+    ],
+    "Type": [
+      "Sweatshirt"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Color": [
+      "Brown"
+    ],
+    "Pattern": [
+      "Solid"
+    ],
+    "Neckline": [
+      "Mock Neck"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Material": [
+      "100% Cotton"
+    ],
+    "Closure": [
+      "1/4 Zip"
+    ],
+    "Features": [
+      "Logo"
+    ]
+  },
+  "price": 29.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-033/1.jpg",
+    "../photos/2026-12-033/2.jpg",
+    "../photos/2026-12-033/3.jpg",
+    "../photos/2026-12-033/4.jpg",
+    "../photos/2026-12-033/5.jpg"
+  ],
+  "drive_folder_id": "1I8aPGMtJJ7_hcakOKb_GNRS22_3twAL9",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/g-0AAeSwjplrGcUW/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/TcIAAeSwkQ1rGcUX/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/2KYAAeSw8XNrGcUY/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/Sd8AAeSwAYNrGcUZ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/g~cAAeSwjplrGcUa/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
