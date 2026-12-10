@@ -53,7 +53,7 @@
       "Pockets"
     ]
   },
-  "price": 44.99,
+  "price": 34.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -78,5 +78,7 @@
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/GTIAAeSwYotrGuSz/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/GAMAAeSwX81rGuS0/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880195507572",
+  "ad_rate": 2.1
 }

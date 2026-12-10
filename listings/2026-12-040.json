@@ -1,10 +1,10 @@
 {
   "sku": "2026-12-040",
   "title": "Ariat Trouser Jeans Womens 28 Long Wide Leg Medium Wash Western Denim",
-  "description": "<p>Ariat trouser jeans, women's 28 Long.</p><p>Wide-leg trouser cut in a medium wash with an Ariat leather back patch. Stretch denim. Dresses up or down, great with boots.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Inseam: about 33\"</li><li>Leg opening: about 10.5\"</li></ul><p><b>Condition:</b> Good pre-owned condition, no major flaws noted. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "description": "<p>Ariat trouser jeans, women's 28 Long.</p><p>Wide-leg trouser cut in a medium wash with an Ariat leather back patch. Stretch denim. Dresses up or down, great with boots.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Inseam: about 33\"</li><li>Leg opening: about 10.5\"</li></ul><p><b>Condition:</b> Excellent pre-owned condition, no major flaws noted. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
   "category_id": "11554",
-  "condition_id": "3000",
-  "condition_description": "Pre-owned, good condition. See photos.",
+  "condition_id": "2990",
+  "condition_description": "Pre-owned, excellent condition. See photos.",
   "aspects": {
     "Brand": [
       "Ariat"
@@ -50,7 +50,7 @@
       "Zip"
     ]
   },
-  "price": 32.99,
+  "price": 29.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -77,5 +77,7 @@
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/EEEAAeSwEXBrGuS7/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/GMIAAeSwLlVrGuS8/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880195507616",
+  "ad_rate": 2.1
 }
