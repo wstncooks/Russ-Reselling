@@ -1,0 +1,58 @@
+{
+  "sku": "2026-12-042",
+  "title": "REI Co-op Flash 22 Daypack Backpack Blue Lightweight Hiking Climbing Pack",
+  "description": "<p>REI Co-op Flash 22 daypack (22 liters).</p><p>Blue and navy ripstop nylon. Drawstring top with lid, removable compression straps, side stretch pockets, padded mesh back panel and shoulder straps, sternum strap and removable hip belt. Packs down small; great summit or travel pack.</p><p><b>Condition:</b> Good pre-owned condition, no rips noted. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "87122",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "REI"
+    ],
+    "Model": [
+      "Flash 22"
+    ],
+    "Type": [
+      "Daypack"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Material": [
+      "Nylon"
+    ],
+    "Capacity": [
+      "22 L"
+    ],
+    "Closure": [
+      "Drawstring"
+    ],
+    "Insect Repellent Treated": [
+      "No"
+    ]
+  },
+  "price": 24.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-042/1.jpg",
+    "../photos/2026-12-042/2.jpg",
+    "../photos/2026-12-042/3.jpg",
+    "../photos/2026-12-042/4.jpg"
+  ],
+  "drive_folder_id": "1hNo3CU_XVVR68g_10FHwuxpFrO5DwdgA",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/PwQAAeSw3YZrGvHj/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ZPMAAeSwOBRrGvHl/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/QCAAAeSw1YZrGvHm/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ZG0AAeSwy19rGvHn/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
