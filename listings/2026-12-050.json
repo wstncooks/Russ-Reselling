@@ -1,0 +1,67 @@
+{
+  "sku": "2026-12-050",
+  "title": "Polo Ralph Lauren Diamond Quilted Vest Mens M Olive Corduroy Collar Crest",
+  "description": "<p>Polo Ralph Lauren diamond-quilted vest, men's size Medium, olive green.</p><p>Brown corduroy collar, orange quilted lining, brass snap front, crest patch, snap and button flap pockets, side tabs.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Length: about 27\"</li></ul><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "57988",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Polo Ralph Lauren"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "M"
+    ],
+    "Type": [
+      "Vest"
+    ],
+    "Style": [
+      "Quilted Vest"
+    ],
+    "Color": [
+      "Green"
+    ],
+    "Closure": [
+      "Snap"
+    ],
+    "Outer Shell Material": [
+      "Polyester"
+    ],
+    "Features": [
+      "Pockets",
+      "Lightweight"
+    ]
+  },
+  "price": 59.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 10,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-050/1.jpg",
+    "../photos/2026-12-050/2.jpg",
+    "../photos/2026-12-050/3.jpg",
+    "../photos/2026-12-050/4.jpg",
+    "../photos/2026-12-050/5.jpg"
+  ],
+  "drive_folder_id": "1JI7liMZtXE5knZYyRLcA8ZZYkJ8Psdm9",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/HYYAAeSwXkZrHIgX/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/LhkAAeSw~lZrHIgY/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/9mYAAeSwtnBrHIgZ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/jL4AAeSwBndrHIga/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/jJIAAeSwVXhrHIgb/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

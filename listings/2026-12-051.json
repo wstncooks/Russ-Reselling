@@ -1,0 +1,66 @@
+{
+  "sku": "2026-12-051",
+  "title": "Polo Ralph Lauren Black Watch Tartan Merino Wool Sweater Mens L Plaid Crew",
+  "description": "<p>Polo Ralph Lauren washable merino wool crewneck sweater, men's size Large.</p><p>Black Watch tartan plaid in navy and green with navy pony logo. Ribbed collar, cuffs and hem.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Length: about 28\"</li></ul><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "11484",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Polo Ralph Lauren"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "L"
+    ],
+    "Type": [
+      "Pullover"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Neckline": [
+      "Crew Neck"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Pattern": [
+      "Plaid"
+    ],
+    "Material": [
+      "Merino Wool"
+    ]
+  },
+  "price": 49.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-051/1.jpg",
+    "../photos/2026-12-051/2.jpg",
+    "../photos/2026-12-051/3.jpg",
+    "../photos/2026-12-051/4.jpg",
+    "../photos/2026-12-051/5.jpg"
+  ],
+  "drive_folder_id": "1GYF4NCBLwaEePAzmXRKfqfpgfsAyAgZF",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/kDAAAeSwY9lrHIge/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/jMYAAeSwBndrHIgf/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/9rYAAeSwqAprHIgg/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/MOoAAeSwg~RrHIgh/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/L~4AAeSwzUtrHIgi/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

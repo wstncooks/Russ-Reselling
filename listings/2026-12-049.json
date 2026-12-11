@@ -1,0 +1,73 @@
+{
+  "sku": "2026-12-049",
+  "title": "Vintage 90s Cabin Fever Fleece Pullover Mens XL Mountain Print Snap Retro",
+  "description": "<p>Vintage 90s Cabin Fever by Ramatex Cozy Fleece snap-front pullover, size XLG.</p><p>Blue, tan and grey mountain and tree print with grey trim, snap placket and snap chest pocket. Classic outdoorsy retro fleece.</p><p><b>Condition:</b> Pre-owned vintage condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "155183",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Cabin Fever"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "XL"
+    ],
+    "Type": [
+      "Sweatshirt"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Color": [
+      "Multicolor"
+    ],
+    "Material": [
+      "Fleece"
+    ],
+    "Pattern": [
+      "Graphic"
+    ],
+    "Vintage": [
+      "Yes"
+    ],
+    "Decade": [
+      "1990s"
+    ],
+    "Theme": [
+      "Outdoor",
+      "Retro"
+    ]
+  },
+  "price": 29.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 12,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-049/1.jpg",
+    "../photos/2026-12-049/2.jpg",
+    "../photos/2026-12-049/3.jpg",
+    "../photos/2026-12-049/4.jpg",
+    "../photos/2026-12-049/5.jpg"
+  ],
+  "drive_folder_id": "1Pa8L2eIsuoTM91_bpDzf5L5s9xLMy5fy",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/iHwAAeSwyW1rHIgP/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/LwgAAeSw9LhrHIgR/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/9k8AAeSwtnBrHIgS/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/9wEAAeSw7fNrHIgT/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/LrEAAeSwGoFrHIgV/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

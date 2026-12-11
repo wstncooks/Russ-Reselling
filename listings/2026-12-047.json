@@ -1,0 +1,77 @@
+{
+  "sku": "2026-12-047",
+  "title": "Ariat REAL Denim Womens 29L Bootcut Jeans Medium Wash Thick Stitch Western",
+  "description": "<p>Ariat R.E.A.L. Denim women's bootcut jeans, size 29 Long, medium wash.</p><p>Thick white contrast stitching, crossing-stitch back pockets, paisley waistband lining. Classic western boot cut.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Inseam: about 32\"</li><li>Leg opening: about 8\"</li></ul><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "11554",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Ariat"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "29"
+    ],
+    "Inseam": [
+      "32 in"
+    ],
+    "Style": [
+      "Bootcut"
+    ],
+    "Fit": [
+      "Regular"
+    ],
+    "Rise": [
+      "Mid"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Fabric Wash": [
+      "Medium"
+    ],
+    "Material": [
+      "Denim"
+    ],
+    "Closure": [
+      "Button Fly"
+    ],
+    "Theme": [
+      "Western"
+    ]
+  },
+  "price": 27.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 8,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-047/1.jpg",
+    "../photos/2026-12-047/2.jpg",
+    "../photos/2026-12-047/3.jpg",
+    "../photos/2026-12-047/4.jpg",
+    "../photos/2026-12-047/5.jpg",
+    "../photos/2026-12-047/6.jpg"
+  ],
+  "drive_folder_id": "1ta6DpSA_RLTnlnPwHasF83t73zvUR62K",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/TdcAAeSwy19rHIf~/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/9p0AAeSw1xxrHIgA/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/9eIAAeSw18drHIgB/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/L8IAAeSwzUtrHIgC/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/LCkAAeSwyLVrHIgD/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/jS4AAeSwFuprHIgF/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
