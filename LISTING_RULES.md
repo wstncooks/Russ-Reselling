@@ -30,3 +30,6 @@ Preferences from the seller. Follow these whenever writing or pricing a listing.
 ## Promoted Listings
 - Promote every listing at **2.1%** (Promoted Listings Standard, cost per sale).
   `post` does this automatically; `python -m reseller promote listings/*.json` catches up any missed.
+
+## Measurements from photos
+- The tape is laid either pit to pit or top to bottom. The number where the garment edge meets the tape is the measurement. Don't worry about where the tape starts; read the end value and include it.

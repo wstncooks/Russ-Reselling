@@ -1,7 +1,7 @@
 {
   "sku": "2026-12-065",
   "title": "Lands' End Flannel Lined Shirt Jacket Mens Small Golden Tan Twill Chore Shacket",
-  "description": "<p>Lands' End flannel-lined shirt jacket, men's size Small (34-36), traditional fit.</p><p>Golden tan cotton twill with a blue and green plaid flannel lining. Two flap chest pockets, button front, button cuffs.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Length: 28\"</li></ul><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "description": "<p>Lands' End flannel-lined shirt jacket, men's size Small (34-36), traditional fit.</p><p>Golden tan cotton twill with a blue and green plaid flannel lining. Two flap chest pockets, button front, button cuffs.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Pit to pit: 20\"</li><li>Length: 28.5\"</li></ul><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
   "category_id": "57988",
   "condition_id": "3000",
   "condition_description": "Pre-owned. See description and photos.",
@@ -47,7 +47,7 @@
       "Lined"
     ]
   },
-  "price": 22.99,
+  "price": 24.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -72,5 +72,7 @@
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/B3oAAeSwgc9rHeKx/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/p7gAAeSwF39rHeKy/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880201558831",
+  "ad_rate": 2.1
 }

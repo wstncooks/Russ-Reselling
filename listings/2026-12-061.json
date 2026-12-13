@@ -1,7 +1,7 @@
 {
   "sku": "2026-12-061",
   "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XL Black Mesh Knit Cotton Pony Logo",
-  "description": "<p>Polo Ralph Lauren quarter-zip pullover, men's size XL, made in Peru.</p><p>Black textured mesh-knit cotton, multicolor embroidered pony on chest, suede-trimmed zip placket, ribbed cuffs and hem.</p><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "description": "<p>Polo Ralph Lauren quarter-zip pullover, men's size XL, made in Peru.</p><p>Black textured mesh-knit cotton, multicolor embroidered pony on chest, suede-trimmed zip placket, ribbed cuffs and hem.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Pit to pit: 24\"</li><li>Length: 27.5\"</li></ul><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
   "category_id": "155183",
   "condition_id": "3000",
   "condition_description": "Pre-owned. See description and photos.",
@@ -46,7 +46,7 @@
       "Logo"
     ]
   },
-  "price": 34.99,
+  "price": 29.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -71,5 +71,7 @@
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/R80AAeSwZRtrHeKQ/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/R2gAAeSw4V9rHeKR/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880201558480",
+  "ad_rate": 2.1
 }
