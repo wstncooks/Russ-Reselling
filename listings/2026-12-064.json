@@ -1,0 +1,75 @@
+{
+  "sku": "2026-12-064",
+  "title": "Kuhl Flannel Button Up Shirt Mens Medium Brown Rust Plaid Born In The Mountains",
+  "description": "<p>K\u00dcHL long-sleeve flannel shirt, men's size Medium.</p><p>Brown, rust and gray plaid brushed flannel, two flap chest pockets with branded buttons, button cuffs with roll tabs.</p><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "57990",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "K\u00dcHL"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "M"
+    ],
+    "Type": [
+      "Button-Up"
+    ],
+    "Style": [
+      "Button-Up"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Color": [
+      "Brown"
+    ],
+    "Pattern": [
+      "Plaid"
+    ],
+    "Material": [
+      "Cotton Blend"
+    ],
+    "Fabric Type": [
+      "Flannel"
+    ],
+    "Closure": [
+      "Button"
+    ],
+    "Fit": [
+      "Regular"
+    ]
+  },
+  "price": 24.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 0,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 2
+  },
+  "photos": [
+    "../photos/2026-12-064/1.jpg",
+    "../photos/2026-12-064/2.jpg",
+    "../photos/2026-12-064/3.jpg",
+    "../photos/2026-12-064/4.jpg",
+    "../photos/2026-12-064/5.jpg"
+  ],
+  "drive_folder_id": "14z6_m7iCgIe6hG3WZJt_qHrMAlk9UT85",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/SjsAAeSwzUtrHeKn/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/SGkAAeSw~lZrHeKo/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/pccAAeSwDj5rHeKp/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/R80AAeSw4V9rHeKq/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/BXcAAeSwe0drHeKr/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

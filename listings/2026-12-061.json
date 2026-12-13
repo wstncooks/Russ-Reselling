@@ -1,0 +1,75 @@
+{
+  "sku": "2026-12-061",
+  "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XL Black Mesh Knit Cotton Pony Logo",
+  "description": "<p>Polo Ralph Lauren quarter-zip pullover, men's size XL, made in Peru.</p><p>Black textured mesh-knit cotton, multicolor embroidered pony on chest, suede-trimmed zip placket, ribbed cuffs and hem.</p><p><b>Condition:</b> Pre-owned in good condition with light wear. See all photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "155183",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Polo Ralph Lauren"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "XL"
+    ],
+    "Type": [
+      "Sweatshirt"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Color": [
+      "Black"
+    ],
+    "Pattern": [
+      "Solid"
+    ],
+    "Neckline": [
+      "Mock Neck"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Material": [
+      "Cotton"
+    ],
+    "Closure": [
+      "1/4 Zip"
+    ],
+    "Features": [
+      "Logo"
+    ]
+  },
+  "price": 34.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 2
+  },
+  "photos": [
+    "../photos/2026-12-061/1.jpg",
+    "../photos/2026-12-061/2.jpg",
+    "../photos/2026-12-061/3.jpg",
+    "../photos/2026-12-061/4.jpg",
+    "../photos/2026-12-061/5.jpg"
+  ],
+  "drive_folder_id": "1u65Hutd9WR9T6cNm6HkAtcHIwj2Dtvs-",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/pUEAAeSwUWJrHeKN/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/B2IAAeSw7fNrHeKO/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/BdkAAeSwQuJrHeKP/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/R80AAeSwZRtrHeKQ/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/R2gAAeSw4V9rHeKR/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
