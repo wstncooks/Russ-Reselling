@@ -100,9 +100,12 @@ def run_listing(path: Path, *, live: bool) -> None:
         print(f"  eBay warning: {w}")
     if live:
         listing["item_id"] = result["item_id"]
-        listing["status"] = "listed"
+        listing["status"] = "scheduled" if listing.get("schedule_time") else "listed"
         path.write_text(json.dumps(listing, indent=2) + "\n")
-        print(f"  LIVE: https://www.ebay.com/itm/{result['item_id']}")
+        if listing.get("schedule_time"):
+            print(f"  SCHEDULED for {listing['schedule_time']} (UTC): https://www.ebay.com/itm/{result['item_id']}")
+        else:
+            print(f"  LIVE: https://www.ebay.com/itm/{result['item_id']}")
         promote_listings([path], config)
     else:
         listing["status"] = "checked"

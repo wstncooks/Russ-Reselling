@@ -387,6 +387,7 @@ def _item_xml(listing: dict, config: dict, photo_urls: list[str]) -> str:
         + "<ListingDuration>GTC</ListingDuration><ListingType>FixedPriceItem</ListingType>"
         + tag("Quantity", listing.get("quantity", 1))
         + tag("SKU", listing["sku"])
+        + tag("ScheduleTime", listing.get("schedule_time"))
         + (f"<PictureDetails>{pictures}</PictureDetails>" if pictures else "")
         + (f"<ItemSpecifics>{specifics}</ItemSpecifics>" if specifics else "")
         + "<SellerProfiles>"
