@@ -51,7 +51,7 @@
       "Sports"
     ]
   },
-  "price": 34.99,
+  "price": 19.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -70,5 +70,7 @@
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/I68AAeSwFuprICt7/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/I7cAAeSwFuprICt8/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880206043195",
+  "ad_rate": 2.1
 }
