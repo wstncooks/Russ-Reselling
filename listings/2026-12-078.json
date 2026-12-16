@@ -50,7 +50,7 @@
       "Hawaiian"
     ]
   },
-  "price": 22.99,
+  "price": 24.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -75,5 +75,7 @@
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/AzIAAeSwlT9rIdTe/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/PpYAAeSwgtprIdTf/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880210036096",
+  "ad_rate": 2.1
 }
