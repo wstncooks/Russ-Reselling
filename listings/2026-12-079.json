@@ -1,0 +1,72 @@
+{
+  "sku": "2026-12-079",
+  "title": "Nike Sportswear Oversized Fleece Hoodie Womens XS Sand Beige Center Mini Swoosh",
+  "description": "<p>Nike Sportswear oversized pullover fleece hoodie. Women's size XS.</p><p>Sand / light beige with a white embroidered mini swoosh centered at the chest. Drawstring hood, ribbed cuffs and hem, relaxed oversized fit.</p><p><b>Measurements (approx., laid flat):</b></p><ul><li>Pit to pit: 21.5\"</li><li>Length: 26\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "155183",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Nike"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "XS"
+    ],
+    "Type": [
+      "Hoodie"
+    ],
+    "Style": [
+      "Pullover"
+    ],
+    "Material": [
+      "Cotton Blend"
+    ],
+    "Color": [
+      "Beige"
+    ],
+    "Pattern": [
+      "Solid"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Fit": [
+      "Oversized"
+    ],
+    "Theme": [
+      "Athleisure"
+    ]
+  },
+  "price": 27.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 4,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-079/1.jpg",
+    "../photos/2026-12-079/2.jpg",
+    "../photos/2026-12-079/3.jpg",
+    "../photos/2026-12-079/4.jpg",
+    "../photos/2026-12-079/5.jpg"
+  ],
+  "drive_folder_id": "1yx11wliQf8LRIBIa4zZ9Gxf9hVyivtuY",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/OocAAeSwDj5rIdTh/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/O8AAAeSwYIBrIdTj/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ApAAAeSwQuJrIdTj/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/Ad0AAeSwjcVrIdTk/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/skgAAeSwdSBrIdTl/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
