@@ -1,0 +1,79 @@
+{
+  "sku": "2026-12-093",
+  "title": "Levi's 501 XX Original Fit Jeans Men's 35x32 Medium Stonewash Button Fly",
+  "description": "<p>Levi's 501 XX Original Fit jeans, men's W35 L32, medium stonewash.</p><p>Button fly, straight leg, leather \"501 XX\" patch, Big E red tab. PC9 00501-0193.</p><p><b>Measurements (laid flat):</b></p><ul><li>Waist: 18\"</li><li>Inseam: 32\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light fraying at the fly buttonholes; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "11483",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Levi's"
+    ],
+    "Model": [
+      "501"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "35"
+    ],
+    "Inseam": [
+      "32 in"
+    ],
+    "Fit": [
+      "Regular"
+    ],
+    "Style": [
+      "Straight"
+    ],
+    "Rise": [
+      "Mid"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Fabric Wash": [
+      "Medium"
+    ],
+    "Material": [
+      "Cotton"
+    ],
+    "Closure": [
+      "Button Fly"
+    ]
+  },
+  "price": 27.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 8,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-093/1.jpg",
+    "../photos/2026-12-093/2.jpg",
+    "../photos/2026-12-093/3.jpg",
+    "../photos/2026-12-093/4.jpg",
+    "../photos/2026-12-093/5.jpg",
+    "../photos/2026-12-093/6.jpg",
+    "../photos/2026-12-093/7.jpg"
+  ],
+  "drive_folder_id": "1wpm88P0IuI-oJOZnTn9g1dWuFdd9BtqU",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/GmAAAeSwxfZrJVrn/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/HAYAAeSwgctrJVro/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/LzMAAeSw3w9rJVrp/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/K6oAAeSwmJJrJVrq/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/LOgAAeSwEzFrJVrr/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/Lp8AAeSwBa1rJVrs/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/K1QAAeSw7-BrJVrs/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
