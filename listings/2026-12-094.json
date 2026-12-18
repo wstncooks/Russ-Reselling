@@ -40,7 +40,7 @@
       "Zip"
     ]
   },
-  "price": 34.99,
+  "price": 24.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -67,5 +67,7 @@
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/HAoAAeSw-v9rJVrz/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/HCIAAeSwgctrJVr0/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880218136507",
+  "ad_rate": 2.1
 }
