@@ -1,7 +1,7 @@
 {
   "sku": "2026-12-098",
-  "title": "Old Time Hockey Minnesota Wild Full Zip Track Jacket Men's XXL Black Red NHL",
-  "description": "<p>Old Time Hockey Minnesota Wild full-zip jacket, men's XXL, officially licensed NHL.</p><p>Black cotton fleece body with red felt \"WILD\" applique on the front, Minnesota Wild logo patch on the sleeve, red and cream striped knit collar, cuffs and waistband. Zip hand pockets.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 24\"</li><li>Length: 28\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "title": "Vintage Old Time Hockey Minnesota Wild Full Zip Jacket Men's XXL Black Red NHL",
+  "description": "<p>Vintage Old Time Hockey Minnesota Wild full-zip jacket, men's XXL, officially licensed NHL.</p><p>Black cotton fleece body with red felt \"WILD\" applique on the front, Minnesota Wild logo patch on the sleeve, red and cream striped knit collar, cuffs and waistband. Zip hand pockets.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 24\"</li><li>Length: 28\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
   "category_id": "57988",
   "condition_id": "3000",
   "condition_description": "Pre-owned. See description and photos.",
@@ -38,9 +38,12 @@
     ],
     "Team": [
       "Minnesota Wild"
+    ],
+    "Vintage": [
+      "Yes"
     ]
   },
-  "price": 39.99,
+  "price": 29.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -65,5 +68,7 @@
     "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/kiAAAeSwXnRrKbRb/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/IG4AAeSwuLFrKbRc/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880226538080",
+  "ad_rate": 2.1
 }
