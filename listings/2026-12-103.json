@@ -40,7 +40,7 @@
       "Disney"
     ]
   },
-  "price": 44.99,
+  "price": 39.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -65,5 +65,7 @@
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/V6kAAeSw0ghrKtYP/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/VU4AAeSwP1drKtYQ/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880228676260",
+  "ad_rate": 2.1
 }
