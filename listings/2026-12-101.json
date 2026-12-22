@@ -1,0 +1,73 @@
+{
+  "sku": "2026-12-101",
+  "title": "Nike ACG Packable Hooded Windbreaker Jacket Men's L Black Lightweight Shell",
+  "description": "<p>Nike ACG lightweight packable hooded windbreaker, men's L, black/dark gray.</p><p>Ultralight translucent ripstop shell, full zip, adjustable drawcord hood, mesh chest pocket, mesh-lined interior, elastic cuffs and hem. ACG logo on the front. Made in Vietnam.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 26\"</li><li>Length: 25\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Shell is naturally crinkly; light normal wear. See photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "57988",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Nike"
+    ],
+    "Product Line": [
+      "Nike ACG"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "L"
+    ],
+    "Type": [
+      "Windbreaker"
+    ],
+    "Style": [
+      "Windbreaker"
+    ],
+    "Outer Shell Material": [
+      "Nylon"
+    ],
+    "Color": [
+      "Black"
+    ],
+    "Features": [
+      "Hooded",
+      "Lightweight",
+      "Packable"
+    ],
+    "Activity": [
+      "Hiking"
+    ]
+  },
+  "price": 59.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 0,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-101/1.jpg",
+    "../photos/2026-12-101/2.jpg",
+    "../photos/2026-12-101/3.jpg",
+    "../photos/2026-12-101/4.jpg",
+    "../photos/2026-12-101/5.jpg",
+    "../photos/2026-12-101/6.jpg"
+  ],
+  "drive_folder_id": "1Sb5NzJ4nz8sdkknr663kN-ybG-EHZTpB",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/bcMAAeSwMLNrKtX4/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/sUwAAeSw8uJrKtX4/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/VEEAAeSwhvxrKtX5/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/tAMAAeSwGeRrKtX9/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/bXIAAeSw4gtrKtX-/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/tAcAAeSwnB9rKtX~/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
