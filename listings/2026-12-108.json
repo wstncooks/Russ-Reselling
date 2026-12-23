@@ -46,7 +46,7 @@
       "Button Fly"
     ]
   },
-  "price": 22.99,
+  "price": 24.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -75,5 +75,7 @@
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/boIAAeSwmBNrLFLR/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/dT4AAeSwHc9rLFLS/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880231525217",
+  "ad_rate": 2.1
 }
