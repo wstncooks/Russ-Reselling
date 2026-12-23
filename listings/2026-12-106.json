@@ -1,0 +1,79 @@
+{
+  "sku": "2026-12-106",
+  "title": "Levi's 501 XX Original Jeans Women's W26 L30 Light Wash Button Fly High Rise",
+  "description": "<p>Levi's 501 Original jeans for women, W26 L30, light wash. Big E red tab, \"501 XX\" leather patch.</p><p>High rise, button fly, straight leg. 100% cotton rigid denim. PC9 12501-0542.</p><p><b>Measurements (laid flat):</b></p><ul><li>Waist: 14\"</li><li>Inseam: 30\"</li><li>Leg opening: 7\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light natural fraying at the hems; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "11554",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Levi's"
+    ],
+    "Model": [
+      "501"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Size": [
+      "26"
+    ],
+    "Inseam": [
+      "30 in"
+    ],
+    "Fit": [
+      "Regular"
+    ],
+    "Style": [
+      "Straight"
+    ],
+    "Rise": [
+      "High (Greater than 10.5 in)"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Fabric Wash": [
+      "Light"
+    ],
+    "Material": [
+      "Cotton"
+    ],
+    "Closure": [
+      "Button Fly"
+    ]
+  },
+  "price": 26.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 8,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-106/1.jpg",
+    "../photos/2026-12-106/2.jpg",
+    "../photos/2026-12-106/3.jpg",
+    "../photos/2026-12-106/4.jpg",
+    "../photos/2026-12-106/5.jpg",
+    "../photos/2026-12-106/6.jpg",
+    "../photos/2026-12-106/7.jpg"
+  ],
+  "drive_folder_id": "1SuQ4INBJMc1ylS3tndPtRJZ2Cd3JU0-m",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/ZlQAAeSwp1ZrLFLA/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/dPYAAeSwo~9rLFLA/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/ZkgAAeSwOj5rLFLB/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/dVkAAeSwXdlrLFLC/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/dRoAAeSwE3RrLFLD/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/XVQAAeSwENlrLFLD/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/ZkYAAeSwmdhrLFLE/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
