@@ -1,7 +1,7 @@
 {
   "sku": "2026-12-113",
-  "title": "Adidas Tigres UANL Third Jersey Men's M Tiger Stripe Climachill Liga MX Soccer",
-  "description": "<p>Adidas Tigres UANL third kit soccer jersey, men's M. White with yellow and blue tiger-stripe print.</p><p>Embroidered Tigres crest with stars, Cemex, Tecate, Afirme, Coca-Cola, Home Depot and Monterrey Extra sponsor prints. Climachill fabric, yellow side stripes.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 19\"</li><li>Length: 25\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "title": "Adidas Tigres UANL Third Jersey Unisex M Tiger Stripe Climachill Liga MX Soccer",
+  "description": "<p>Adidas Tigres UANL third kit soccer jersey, size M (unisex). White with yellow and blue tiger-stripe print.</p><p>Embroidered Tigres crest with stars, Cemex, Tecate, Afirme, Coca-Cola, Home Depot and Monterrey Extra sponsor prints. Climachill fabric, yellow side stripes.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 19\"</li><li>Length: 25\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
   "category_id": "24442",
   "condition_id": "3000",
   "condition_description": "Pre-owned. See description and photos.",
@@ -25,7 +25,7 @@
       "Regular"
     ],
     "Department": [
-      "Men"
+      "Unisex Adult"
     ],
     "Type": [
       "Jersey"
@@ -68,5 +68,7 @@
     "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/JdgAAeSw~HFrLazi/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/GCEAAeSwRwdrLazj/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880234008666",
+  "ad_rate": 2.1
 }
