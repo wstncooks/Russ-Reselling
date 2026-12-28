@@ -10,6 +10,7 @@
   post <listing.json>...    put the listing live on eBay
   photos <listing.json>...  re-upload a live listing's photos and replace them on eBay
   promote <listing.json>... promote live listings at the ad rate (config ad_rate, default 2.1%)
+  stale [--apply]           stale-listing routine: price drops and promotion by listing age (see reseller/stale.py)
 """
 
 from __future__ import annotations
@@ -160,6 +161,9 @@ def main(argv: list[str]) -> int:
         elif cmd == "conditions":
             for c in ebay.item_conditions(args[0]):
                 print(f"{c['id']:>6}  {c['name']}")
+        elif cmd == "stale":
+            from . import stale
+            stale.run(apply="--apply" in args)
         elif cmd == "promote":
             promote_listings([Path(p) for p in args], load_config())
         elif cmd == "photos":

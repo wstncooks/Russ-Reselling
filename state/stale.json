@@ -1,0 +1,2528 @@
+{
+ "exclude": {
+  "178226328888": "possibly underpriced: 1941 Dodge Luxury Liner nameplate",
+  "178228016650": "possibly underpriced: Nash/Rambler Super emblem",
+  "178233965481": "possibly underpriced: 1946-48 DeSoto hood emblem",
+  "178531256160": "possibly underpriced: Disney Spirit Jersey",
+  "880130012808": "possibly underpriced: Lakers windbreaker",
+  "880130013498": "possibly underpriced: Nike Roshe G Tour NRG",
+  "880140445513": "possibly underpriced: Disney 16mm films lot"
+ },
+ "items": {
+  "177781684008": {
+   "base_price": 44.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 39.99,
+   "title": "Vintage Wrangler Jeans 27x34 Red Acid Wash High Rise Straigh"
+  },
+  "177878611110": {
+   "base_price": 19.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 17.99,
+   "title": "Brooks Brothers Regent 16 1/2-4/5 Blue Button Down Shirt All"
+  },
+  "178153603119": {
+   "base_price": 1.99,
+   "last_change": "2026-05-21",
+   "price": 1.99,
+   "title": "2024 Panini Select JJ McCarthy Premier RC Silver Prizm Rooki"
+  },
+  "178153615478": {
+   "base_price": 34.99,
+   "last_change": "2026-12-28",
+   "price": 34.99,
+   "title": "RODD & GUNN Lilybank Sports 9\" Shorts Men's Size 35 Turquois"
+  },
+  "178213084579": {
+   "base_price": 1.99,
+   "last_change": "2026-06-11",
+   "price": 1.99,
+   "title": "2024 Panini Contenders Jayden Daniels Stallions RC #3 Comman"
+  },
+  "178213099788": {
+   "base_price": 1.99,
+   "last_change": "2026-06-11",
+   "price": 1.99,
+   "title": "2023 Panini Mosaic - (RC) Will Anderson Jr. Pink Camo Mosaic"
+  },
+  "178213102348": {
+   "base_price": 1.29,
+   "last_change": "2026-06-11",
+   "price": 1.29,
+   "title": "MICAH PARSONS ROOKIE CARD 2021 Absolute Football DALLAS COWB"
+  },
+  "178213831744": {
+   "base_price": 1.49,
+   "last_change": "2026-06-11",
+   "price": 1.49,
+   "title": "2022 Panini Donruss Optic - Rated Rookie George Pickens #223"
+  },
+  "178213851420": {
+   "base_price": 5.99,
+   "last_change": "2026-06-11",
+   "price": 5.99,
+   "title": "Colston Loveland Purple Scope Rookie RC #304 2025 Mosaic Chi"
+  },
+  "178213853654": {
+   "base_price": 1.24,
+   "last_change": "2026-06-11",
+   "price": 1.24,
+   "title": "2025 Panini Mosaic Quinshon Judkins #276 Rookie variation pu"
+  },
+  "178226327465": {
+   "base_price": 39.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 35.99,
+   "title": "OEM Oldsmobile Cloisonne HYDRA-MATIC Emblem 5\" 2 stud Rounde"
+  },
+  "178226328888": {
+   "base_price": 29.99,
+   "last_change": "2026-06-16",
+   "price": 29.99,
+   "title": "1941 DODGE LUXURY LINER GRILLE EMBLEM NAMEPLATE"
+  },
+  "178228016650": {
+   "base_price": 29.99,
+   "last_change": "2026-06-16",
+   "price": 29.99,
+   "title": "VINTAGE NASH / RAMBLER \" SUPER \" EMBLEM OEM "
+  },
+  "178228046064": {
+   "base_price": 99.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 89.99,
+   "title": "1946-1949 Olsmobile Hydra-matic Drive  Trunk Emblem"
+  },
+  "178228146642": {
+   "base_price": 149.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 134.99,
+   "title": "Rare 1931-1937 Plymouth Chrysler Motors Product Car Radiator"
+  },
+  "178228156976": {
+   "base_price": 119.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 107.99,
+   "title": "1930's Plymouth Original Hood Ornament Chrysler Corp Product"
+  },
+  "178232381446": {
+   "base_price": 44.95,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 39.99,
+   "title": "Original CHRYSLER CANADA Ribbon Style Enamel Radiator Badge "
+  },
+  "178233949550": {
+   "base_price": 69.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 62.99,
+   "title": "VINTAGE BODY BY FISHER TAG CO. ORIGINAL BRASS AMERICAN NAME "
+  },
+  "178233965481": {
+   "base_price": 39.99,
+   "last_change": "2026-06-18",
+   "price": 39.99,
+   "title": "1946 1947 1948 DeSoto Hood Emblem # 1149259 719T"
+  },
+  "178233968481": {
+   "base_price": 39.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 35.99,
+   "title": "Mopar Vintage 1949 1950 DeSoto Emblem 1306467"
+  },
+  "178233985275": {
+   "base_price": 149.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 134.99,
+   "title": "Vintage 1934 1935 1936 1937 1938 Chrysler Desoto Rear Trunk "
+  },
+  "178234013146": {
+   "base_price": 99.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 89.99,
+   "title": "VTG 1920s 30s LAFAYETTE NASH BUILT ENAMEL PORCELAIN RADIATOR"
+  },
+  "178234037708": {
+   "base_price": 39.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 35.99,
+   "title": "1970 Toyota Corolla Deluxe Front Grill Emblem"
+  },
+  "178234044304": {
+   "base_price": 99.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 89.99,
+   "title": "1934 1935 1936 CHEVY GRILL NAMEPLATE EMBLEM "
+  },
+  "178234072566": {
+   "base_price": 29.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 26.99,
+   "title": "OEM 1970's Ford License Plate Light SAE-L-73AFD Truck Bronco"
+  },
+  "178234157510": {
+   "base_price": 1.99,
+   "last_change": "2026-06-18",
+   "price": 1.99,
+   "title": "C.J. STROUD 2023 Chronicles Contenders Optic Draft Picks Col"
+  },
+  "178239918957": {
+   "base_price": 1.49,
+   "last_change": "2026-06-20",
+   "price": 1.49,
+   "title": "Terrance Ferguson 2025 Donruss Rated Rookie Press Proof #323"
+  },
+  "178252589678": {
+   "base_price": 1.99,
+   "last_change": "2026-06-24",
+   "price": 1.99,
+   "title": "2021 DONRUSS ROOKIE SWEATERS DAVIS MILLS RS-DMI TEXANS"
+  },
+  "178252593674": {
+   "base_price": 2.69,
+   "last_change": "2026-06-24",
+   "price": 2.69,
+   "title": "2018 Panini Illusions KYLE LAULETTA Jumbo Patch Rookie #d 30"
+  },
+  "178261103132": {
+   "base_price": 1.89,
+   "last_change": "2026-06-27",
+   "price": 1.89,
+   "title": "2025 Panini Prizm Draft Picks Rated Prospect- Carnell Tate- "
+  },
+  "178261103499": {
+   "base_price": 1.99,
+   "last_change": "2026-06-28",
+   "price": 1.99,
+   "title": "2021 Panini Donruss - Rated Rookie Trevor Lawrence #251 (RC)"
+  },
+  "178261106873": {
+   "base_price": 1.49,
+   "last_change": "2026-06-29",
+   "price": 1.49,
+   "title": "Tvondre Sweat RC Green Velocity Prizm 2024 Donruss Optic Ten"
+  },
+  "178291603463": {
+   "base_price": 2.99,
+   "last_change": "2026-07-07",
+   "price": 2.99,
+   "title": "2020 Panini Chronicles #PA-1 Joe Burrow Rookie RC Bengals"
+  },
+  "178300979059": {
+   "base_price": 1.49,
+   "last_change": "2026-07-12",
+   "price": 1.49,
+   "title": "2023-24 Panini Donruss Optic - Express Lane Ja Morant #17 Pu"
+  },
+  "178331941185": {
+   "base_price": 1.49,
+   "last_change": "2026-07-21",
+   "price": 1.49,
+   "title": "Panini 2023 Select Premier Level Puka Nacua Rookie #199 Rams"
+  },
+  "178352040151": {
+   "base_price": 19.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 17.99,
+   "title": "Answer Racing Stylus Motocross Riding Pants sz 22 Vintage Bl"
+  },
+  "178377381498": {
+   "base_price": 1.39,
+   "last_change": "2026-08-05",
+   "price": 1.39,
+   "title": "2025 Panini Mosaic - Andre Reed #162 Green Mosaic Prizm"
+  },
+  "178377383980": {
+   "base_price": 1.69,
+   "last_change": "2026-08-05",
+   "price": 1.69,
+   "title": "2025 Topps Series 2 Fernando Tatis Jr. #SS-36 Summer Superst"
+  },
+  "178397197159": {
+   "base_price": 9.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 8.99,
+   "title": "2023 Panini Mosaic - Rookies C.J. Stroud #292 Silver Prizm ("
+  },
+  "178397210475": {
+   "base_price": 2.99,
+   "last_change": "2026-08-11",
+   "price": 2.99,
+   "title": "2025 ABSOLUTE BURNERS MALIK NABERS JERSEY CARD #ABU-MNA FOOT"
+  },
+  "178401603977": {
+   "base_price": 1.29,
+   "last_change": "2026-08-15",
+   "price": 1.29,
+   "title": "2025 Panini Absolute Jaxson Dart RC Rookie Hog Heaven #HH-JD"
+  },
+  "178401607745": {
+   "base_price": 4.49,
+   "last_change": "2026-08-17",
+   "price": 4.49,
+   "title": "Panini Donruss Elite 2025 Status Mike Alstott Teal Sparkle  "
+  },
+  "178401609941": {
+   "base_price": 2.99,
+   "last_change": "2026-08-18",
+   "price": 2.99,
+   "title": "2025 Panini Donruss Optic Jaxson Dart Rated Rookie #273 Gian"
+  },
+  "178401614704": {
+   "base_price": 1.49,
+   "last_change": "2026-08-20",
+   "price": 1.49,
+   "title": "2022 Panini Mosaic - Rookies Kenneth Walker III #308 (RC)"
+  },
+  "178401637465": {
+   "base_price": 1.49,
+   "last_change": "2026-08-22",
+   "price": 1.49,
+   "title": "2023 Score - Rookies Jahmyr Gibbs #316 (RC)"
+  },
+  "178401658438": {
+   "base_price": 5.99,
+   "last_change": "2026-12-28",
+   "price": 5.99,
+   "title": "1989 Donruss Ken Griffey Jr. #33 Rated Rookie RC \u2013 SHARP \u2013 H"
+  },
+  "178480252980": {
+   "base_price": 29.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 26.99,
+   "title": "Dungeons and Dragons: Forgotten Realms Campaign Setting Ser."
+  },
+  "178527751099": {
+   "base_price": 49.99,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 44.99,
+   "title": "Lot of 5 Vintage Nintendo Power Strategy Guide Nintendo Game"
+  },
+  "178531256160": {
+   "base_price": 24.99,
+   "last_change": "2026-09-27",
+   "price": 24.99,
+   "title": "Disney World Resort Red Maroon Spirit Jersey Size M Long Sle"
+  },
+  "178568050765": {
+   "base_price": 24.95,
+   "drops": 1,
+   "last_change": "2026-12-28",
+   "price": 21.99,
+   "title": "BKE Alec Skinny Jeans Women 30S 30x30 Blue Faded Wash Denim "
+  },
+  "880019710223": {
+   "base_price": 42.99,
+   "last_change": "2026-12-28",
+   "price": 42.99,
+   "title": "MRKT Mad Rabbit Kicking Tiger Gray Felt Messenger Laptop Bag"
+  },
+  "880044124601": {
+   "base_price": 34.99,
+   "last_change": "2026-12-28",
+   "price": 34.99,
+   "title": "Vintage Polo Ralph Lauren Quarter Zip Knit Sweater RRL XL Na"
+  },
+  "880106009563": {
+   "base_price": 34.99,
+   "last_change": "2026-12-28",
+   "price": 34.99,
+   "title": "Puma Essential Pounce Performance Tech 572319 Golf Pants Men"
+  },
+  "880106012867": {
+   "base_price": 34.99,
+   "last_change": "2026-11-11",
+   "price": 34.99,
+   "title": "Flylow Shirt Mens Large Multicolor Plaid Short Sleeve Snap B"
+  },
+  "880106013794": {
+   "base_price": 24.99,
+   "last_change": "2026-11-11",
+   "price": 24.99,
+   "title": "Panhandle Rough Stock Western Shirt Mens 2XL Paisley Pearl S"
+  },
+  "880106014801": {
+   "base_price": 49.99,
+   "last_change": "2026-11-11",
+   "price": 49.99,
+   "title": "Vtg Mens 2XLT pow mia Motorcycle Wrangler Denim Button Shirt"
+  },
+  "880110487371": {
+   "base_price": 29.99,
+   "last_change": "2026-11-13",
+   "price": 29.99,
+   "title": "Vintage 80s Disney Mickey Mouse Crewneck Sweater Unisex Adul"
+  },
+  "880114161195": {
+   "base_price": 21.99,
+   "last_change": "2026-12-28",
+   "price": 21.99,
+   "title": "Achmed The Dead Terrorist Shirt Mens XL Jeff Dunham Comedy V"
+  },
+  "880114161484": {
+   "base_price": 29.99,
+   "last_change": "2026-11-13",
+   "price": 29.99,
+   "title": "Vintage Green Bay Packers Shirt 3xl NEW White Lambeau Field "
+  },
+  "880114162038": {
+   "base_price": 19.99,
+   "last_change": "2026-11-13",
+   "price": 19.99,
+   "title": "Vintage Arrow Scrambler Knit Shirt Mens Large Point Collar 7"
+  },
+  "880114163469": {
+   "base_price": 29.99,
+   "last_change": "2026-11-13",
+   "price": 29.99,
+   "title": "Levi's jeans 505 mens 36x32 blue 1999 USA 100% cotton black "
+  },
+  "880114163735": {
+   "base_price": 39.99,
+   "last_change": "2026-11-13",
+   "price": 39.99,
+   "title": "VINTAGE 1998 WHAT THE HELL IS A ANSKY - NEW YORK YANKEES SHI"
+  },
+  "880114163968": {
+   "base_price": 29.99,
+   "last_change": "2026-11-13",
+   "price": 29.99,
+   "title": "Vintage Levis 545 Jeans Mens 36x32 Light Wash Blue Relaxed S"
+  },
+  "880114168376": {
+   "base_price": 18.99,
+   "last_change": "2026-11-13",
+   "price": 18.99,
+   "title": "Alcatel MyFlip A405DL - Gray ( TracFone ) 4G VoLTE Flip Phon"
+  },
+  "880114174241": {
+   "base_price": 29.99,
+   "last_change": "2026-11-13",
+   "price": 29.99,
+   "title": "Vintage NWT 1997 Green Bay Packers T-shirt with cheese Size "
+  },
+  "880114174693": {
+   "base_price": 29.99,
+   "last_change": "2026-11-13",
+   "price": 29.99,
+   "title": "VINTAGE Green Bay Packers Logo athletic Nfl Tshirt 2XL pro l"
+  },
+  "880116858289": {
+   "base_price": 29.99,
+   "last_change": "2026-11-14",
+   "price": 29.99,
+   "title": "Levi\u2019s 501xx Men\u2019s Button Fly Jeans 38x30 Blue Denim Casual "
+  },
+  "880125005660": {
+   "base_price": 23.99,
+   "last_change": "2026-12-28",
+   "price": 23.99,
+   "title": "Mossy Oak Western by Roper Mens 2XL Camo Vented Back Hunting"
+  },
+  "880125007447": {
+   "base_price": 29.99,
+   "last_change": "2026-11-17",
+   "price": 29.99,
+   "title": "Levi\u2019s 501xx Men\u2019s Button Fly Jeans (34x31) Blue Denim Casua"
+  },
+  "880130010563": {
+   "base_price": 22.99,
+   "last_change": "2026-11-18",
+   "price": 22.99,
+   "title": "Vintage Duckster Windbreaker Jacket Men XL Blue Full Zip Poc"
+  },
+  "880130010997": {
+   "base_price": 44.99,
+   "last_change": "2026-12-28",
+   "price": 44.99,
+   "title": "Third Rail Shirt Mens Medium Flame AOP Rockabilly Vintage US"
+  },
+  "880130011524": {
+   "base_price": 29.99,
+   "last_change": "2026-11-18",
+   "price": 29.99,
+   "title": "Vintage Y2K Levis Relaxed Straight Leg Jeans Mens 38x30 Medi"
+  },
+  "880130012304": {
+   "base_price": 19.99,
+   "last_change": "2026-11-18",
+   "price": 19.99,
+   "title": "Vintage Y2K Old Navy Network Youth Large White Multicolored "
+  },
+  "880130012808": {
+   "base_price": 29.99,
+   "last_change": "2026-11-18",
+   "price": 29.99,
+   "title": "Vintage Los Angeles Lakers Jacket Windbreaker NBA Unique Spo"
+  },
+  "880130013498": {
+   "base_price": 39.99,
+   "last_change": "2026-11-18",
+   "price": 39.99,
+   "title": "NIKE ROSHE G TOUR NRG BV0659-110 White Blue Gaze Topaz Size:"
+  },
+  "880130017202": {
+   "base_price": 39.99,
+   "last_change": "2026-11-18",
+   "price": 39.99,
+   "title": "Vintage Levi\u2019s 550 Orange Tab Denim Blue Jeans USA Made Men\u2019"
+  },
+  "880130979390": {
+   "base_price": 26.99,
+   "last_change": "2026-12-28",
+   "price": 26.99,
+   "title": "Rock & Roll Denim Shirt Mens 2XL Multicolor Bull Western Pea"
+  },
+  "880130981674": {
+   "base_price": 22.99,
+   "last_change": "2026-11-19",
+   "price": 22.99,
+   "title": "Ely Cattleman Men\u2019s 2XL Tall Blue Striped Western Pearl Snap"
+  },
+  "880131022512": {
+   "base_price": 29.99,
+   "last_change": "2026-11-19",
+   "price": 29.99,
+   "title": "Patagonia Women's High Rise Straight Leg Jeans Dark Wash Blu"
+  },
+  "880131041921": {
+   "base_price": 29.99,
+   "last_change": "2026-11-22",
+   "price": 29.99,
+   "title": "Vintage University of Houston red 90s Jansport Sweatshirt Cr"
+  },
+  "880131043599": {
+   "base_price": 39.99,
+   "last_change": "2026-11-23",
+   "price": 39.99,
+   "title": "80's University Of Alabama Vintage Pull Over Sweater Men's S"
+  },
+  "880131047383": {
+   "base_price": 39.99,
+   "last_change": "2026-11-23",
+   "price": 39.99,
+   "title": "Vintage Outsiders Clemson Sweatshirt Cotton Heavyweight Crew"
+  },
+  "880131054930": {
+   "base_price": 24.99,
+   "last_change": "2026-11-24",
+   "price": 24.99,
+   "title": "Vintage 1999 Andy Kirby Nascar Racing Black Men 2XL T shirt "
+  },
+  "880134764966": {
+   "base_price": 34.95,
+   "last_change": "2026-11-20",
+   "price": 34.95,
+   "title": "Vintage Hart Schaffner and Marx Blazer Mens 46 Blue Gray Woo"
+  },
+  "880134913626": {
+   "base_price": 44.95,
+   "last_change": "2026-11-20",
+   "price": 44.95,
+   "title": "Vintage LL Bean Goose Down Puffer Vest Reversible 90s Navy /"
+  },
+  "880134948072": {
+   "base_price": 29.99,
+   "last_change": "2026-11-25",
+   "price": 29.99,
+   "title": "Vintage Jantzen Mens L Geometric Knit Crewneck Sweater Multi"
+  },
+  "880135129121": {
+   "base_price": 22.99,
+   "last_change": "2026-12-28",
+   "price": 22.99,
+   "title": "Avalanche Fleece Lined Pants Mens 39x30 XL Beige Straight Le"
+  },
+  "880138073200": {
+   "base_price": 22.99,
+   "last_change": "2026-12-28",
+   "price": 22.99,
+   "title": "VTG Santana Mens Blue Denim Stripe Denim Button Down Shirt C"
+  },
+  "880138073754": {
+   "base_price": 29.99,
+   "last_change": "2026-11-20",
+   "price": 29.99,
+   "title": "Vintage Quaker State Racing Full Zip Embroidered Black Crown"
+  },
+  "880138075246": {
+   "base_price": 54.99,
+   "last_change": "2026-12-28",
+   "price": 54.99,
+   "title": "Vtg 1985 Kenny Rogers Live In Concert Tour Shirt Long Sleeve"
+  },
+  "880138076508": {
+   "base_price": 54.99,
+   "last_change": "2026-12-28",
+   "price": 54.99,
+   "title": "Walt Disney World Mickey Mouse Hockey Jersey Purple Black Wh"
+  },
+  "880138077401": {
+   "base_price": 29.99,
+   "last_change": "2026-12-28",
+   "price": 29.99,
+   "title": "Vintage Blue Denim Canyon Guide Outfitters Size 2xl Denim Ja"
+  },
+  "880138079546": {
+   "base_price": 29.99,
+   "last_change": "2026-11-20",
+   "price": 29.99,
+   "title": "Vintage Y2K Levis 560 Jeans Mens 42x30 Loose Fit Tapered Leg"
+  },
+  "880138080144": {
+   "base_price": 43.99,
+   "last_change": "2026-11-20",
+   "price": 43.99,
+   "title": "Ariat FR M4 Relaxed Boot Jeans Carpenter 46x32 Mens Blue Den"
+  },
+  "880138080733": {
+   "base_price": 29.99,
+   "last_change": "2026-11-20",
+   "price": 29.99,
+   "title": "Vintage 80s Oklahoma State Cowboys Football Jersey Shirt Chi"
+  },
+  "880138081862": {
+   "base_price": 99.99,
+   "last_change": "2026-11-20",
+   "price": 99.99,
+   "title": "Marian Hossa Chicago Blackhawks Jersey Mens Black 54 Sewn NH"
+  },
+  "880138082726": {
+   "base_price": 19.99,
+   "last_change": "2026-11-20",
+   "price": 19.99,
+   "title": "Pluma By Russell Athletic Sweatshirt Men's 2XL Red Blank Cre"
+  },
+  "880138088269": {
+   "base_price": 39.99,
+   "last_change": "2026-11-20",
+   "price": 39.99,
+   "title": "Liverpool 2019-2020 Blackout Black Lives Matter New Balance "
+  },
+  "880138093836": {
+   "base_price": 24.99,
+   "last_change": "2026-11-20",
+   "price": 24.99,
+   "title": "New England Patriots Schurman Nike On Field Replica Jersey S"
+  },
+  "880138099448": {
+   "base_price": 29.99,
+   "last_change": "2026-11-20",
+   "price": 29.99,
+   "title": "Kuhl Mens Renegade Cargo Shorts Green Vintage Patina Dye Siz"
+  },
+  "880138657988": {
+   "base_price": 29.99,
+   "last_change": "2026-12-28",
+   "price": 29.99,
+   "title": "Levis Premium Wedgie Straight Jeans Womens 32 Blue Big E Hig"
+  },
+  "880138659523": {
+   "base_price": 29.99,
+   "last_change": "2026-11-26",
+   "price": 29.99,
+   "title": "Levi\u2019s 501xx Men\u2019s Button Fly Jeans 34x31 Blue Denim Casual "
+  },
+  "880138661468": {
+   "base_price": 29.99,
+   "last_change": "2026-11-27",
+   "price": 29.99,
+   "title": "Realtree MAX-1 Men's Large Camo Full Zip Hooded Jacket Scent"
+  },
+  "880140422628": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "Wallace & Barnes Shirt Mens Small Red Plaid Flannel Long Sle"
+  },
+  "880140428880": {
+   "base_price": 49.99,
+   "last_change": "2026-11-21",
+   "price": 49.99,
+   "title": "Brothers & Sons Mens Concealed Carry Sherpa Lined Jacket Ful"
+  },
+  "880140434038": {
+   "base_price": 36.99,
+   "last_change": "2026-12-28",
+   "price": 36.99,
+   "title": "Vintage 90s Harvard University Sweater 1990s Galt Sand Grey "
+  },
+  "880140435521": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "VTG Lee Sport Raiders NFL Black Men\u2019s Long Sleeve Button Dow"
+  },
+  "880140438503": {
+   "base_price": 22.99,
+   "last_change": "2026-11-21",
+   "price": 22.99,
+   "title": "Big Dogs Hawaiian Shirt Men L Multicolor Car Hot Rod Hibiscu"
+  },
+  "880140439492": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "USA Sophia Smith #11 white Women\u2019s Soccer Jersey size adult "
+  },
+  "880140441946": {
+   "base_price": 24.99,
+   "last_change": "2026-11-21",
+   "price": 24.99,
+   "title": "Vtg nwt Walt Disney World Where Magic Lives T-Shirt Size M P"
+  },
+  "880140442643": {
+   "base_price": 24.99,
+   "last_change": "2026-11-21",
+   "price": 24.99,
+   "title": "Vintage Jansport St. Cloud State University Huskies 1/4 zip "
+  },
+  "880140443703": {
+   "base_price": 44.99,
+   "last_change": "2026-12-28",
+   "price": 44.99,
+   "title": "Vintage Snoopy Peanuts T-Shirt Sm/Md Joe Boss Bruce Springst"
+  },
+  "880140444503": {
+   "base_price": 114.99,
+   "last_change": "2026-11-21",
+   "price": 114.99,
+   "title": "Vintage orange County Choppers New Biker Red Padded Motorcyc"
+  },
+  "880140445513": {
+   "base_price": 23.95,
+   "last_change": "2026-11-21",
+   "price": 23.95,
+   "title": "Vintage 16mm Films Lot of 3 Disney sport parade world parade"
+  },
+  "880140446453": {
+   "base_price": 4.99,
+   "last_change": "2026-11-21",
+   "price": 4.99,
+   "title": "1960 Chevrolet Impala 4-Door Sport Sedan Chrome Postcard Pos"
+  },
+  "880140447324": {
+   "base_price": 26.99,
+   "last_change": "2026-11-21",
+   "price": 26.99,
+   "title": "Nelk Boys Size Medium Brown tan Pullover Hoodie Full Send Ba"
+  },
+  "880140448091": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "Workrite Benchmark 46x30 Navy 6.6 ATPV First Responder EMS F"
+  },
+  "880140449401": {
+   "base_price": 89.99,
+   "last_change": "2026-11-21",
+   "price": 89.99,
+   "title": "Vintage Journey Escape Tour Tee 1982 Men\u2019s Size Medium"
+  },
+  "880140450221": {
+   "base_price": 49.99,
+   "last_change": "2026-11-21",
+   "price": 49.99,
+   "title": "Vintage 90s The Tick Cartoon T Shirt Comic Book Black Large"
+  },
+  "880140450949": {
+   "base_price": 24.99,
+   "last_change": "2026-11-21",
+   "price": 24.99,
+   "title": "MENS USED VINTAGE 1992 LOONEY TUNES MARVIN THE MARTIAN Purpl"
+  },
+  "880140458047": {
+   "base_price": 299.99,
+   "last_change": "2026-11-21",
+   "price": 299.99,
+   "title": "Vtg Coogi Australia 3D Textured Chunky Knit 90s Biggie Sweat"
+  },
+  "880140464965": {
+   "base_price": 26.99,
+   "last_change": "2026-12-28",
+   "price": 26.99,
+   "title": "Levis 559 Jeans Mens 34x32 Relaxed Straight Medium Wash Blue"
+  },
+  "880140470644": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "Hooey X Rock and Roll Denim Jeans 30X32 Double Barrel Stacka"
+  },
+  "880140473808": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "Vintage Y2k Levi's 501XX Button Fly Jeans 38x33 Light Wash D"
+  },
+  "880140475648": {
+   "base_price": 29.99,
+   "last_change": "2026-11-21",
+   "price": 29.99,
+   "title": "Vintage Y2k Levi's 501XX Button Fly Jeans 38x33 Light Wash D"
+  },
+  "880140478964": {
+   "base_price": 24.99,
+   "last_change": "2026-12-28",
+   "price": 24.99,
+   "title": "\ud83e\uddf8 Vintage Paddington Bear Plush Tennis Outfit Eden Toys 1975"
+  },
+  "880157828095": {
+   "base_price": 674.99,
+   "last_change": "2026-11-27",
+   "price": 674.99,
+   "title": "Huge Lot 425 G Sterling Spoons Silver 32 Pieces 800/830/835/"
+  },
+  "880158357384": {
+   "base_price": 49.99,
+   "last_change": "2026-11-28",
+   "price": 49.99,
+   "title": "Vintage sealed Dragon Ball z Funimation Anime vhs lot of 3 m"
+  },
+  "880158409981": {
+   "base_price": 249.99,
+   "last_change": "2026-11-28",
+   "price": 249.99,
+   "title": "Dyson Up14 DC77 Cinetic Big Ball Animal Allergy Upright Bagl"
+  },
+  "880158412734": {
+   "base_price": 74.95,
+   "last_change": "2026-11-28",
+   "price": 74.95,
+   "title": "NWT Disney Spirit Jersey XL Disneyland Resort Park Icons Puf"
+  },
+  "880158415337": {
+   "base_price": 99.99,
+   "last_change": "2026-11-28",
+   "price": 99.99,
+   "title": "Vintage 90s Nike Men\u2019s Wool And Leather Bomber Variety Jacke"
+  },
+  "880158416364": {
+   "base_price": 45.0,
+   "last_change": "2026-11-28",
+   "price": 45.0,
+   "title": "Vtg 1998 Looney Tunes Tweety Bird Twin Size Comforter Blanke"
+  },
+  "880158417876": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "Vintage Northwest Territory Red Plaid Flannel Quilted Button"
+  },
+  "880158420729": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Samsung Gear VR Headset for Phone Powered by Oculus with Con"
+  },
+  "880158431758": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "NWOT Vintage Washington Redskins Jack Kent Cooke Stadium Ina"
+  },
+  "880158439665": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage NWT Brett Favre Green Bay Packers Shirt Gray 1999 3X"
+  },
+  "880158442448": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Green Bay Packers Shirt 3xl NEW White Crewneck Lambe"
+  },
+  "880158443931": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Green Bay Packers Shirt Green Yellow 1999 3XL Big Lo"
+  },
+  "880158444482": {
+   "base_price": 99.99,
+   "last_change": "2026-11-28",
+   "price": 99.99,
+   "title": "Vintage 80s 70s King Louie Oklahoma University Sooners Satin"
+  },
+  "880158445603": {
+   "base_price": 99.99,
+   "last_change": "2026-11-28",
+   "price": 99.99,
+   "title": "Field & Stream Vintage Wool Coat Brown Size 42"
+  },
+  "880158447209": {
+   "base_price": 179.99,
+   "last_change": "2026-11-28",
+   "price": 179.99,
+   "title": "Robert Graham \u201cDangerous\u201d Rare Def Leppard Shirt 3XL  - Wear"
+  },
+  "880158447982": {
+   "base_price": 39.99,
+   "last_change": "2026-11-28",
+   "price": 39.99,
+   "title": "1930's HOOD ORNAMENT International D Series IH Badge 1939 19"
+  },
+  "880158451283": {
+   "base_price": 24.95,
+   "last_change": "2026-11-28",
+   "price": 24.95,
+   "title": "Vintage Pacific Legend Hawaiian Shirt Men Sz XL Red Parrots "
+  },
+  "880158452183": {
+   "base_price": 89.99,
+   "last_change": "2026-11-28",
+   "price": 89.99,
+   "title": "Vintage Carhartt Duck Vest Black V01 Size XL Tall Made in US"
+  },
+  "880158457743": {
+   "base_price": 34.95,
+   "last_change": "2026-11-28",
+   "price": 34.95,
+   "title": "Los Angeles Lakers Shaquille O'Neal Sz 40 Champion Athletic "
+  },
+  "880158459624": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "Vintage 1995 University Of Duke Blue Devils Logo T-Shirt XL "
+  },
+  "880158460049": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "Vintage Gatorade Will To Win Athlete Tee Shirt 1990s 2xl NWO"
+  },
+  "880158460350": {
+   "base_price": 24.95,
+   "last_change": "2026-11-28",
+   "price": 24.95,
+   "title": "Vintage Iowa Hawkeyes Hoodie Sweatshirt Mens XL Black Yellow"
+  },
+  "880158460849": {
+   "base_price": 24.95,
+   "last_change": "2026-11-28",
+   "price": 24.95,
+   "title": "Vintage 1988 And The Creatures We\u2019re Stirring Christmas Made"
+  },
+  "880158461903": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Rock and Roll Denim Mens Modern Fit Aztec Pearl Snap Western"
+  },
+  "880158462261": {
+   "base_price": 89.99,
+   "last_change": "2026-11-28",
+   "price": 89.99,
+   "title": "VTG NBA Reebok Memphis Grizzlies Pau Gasol Jersey 16 Mens XL"
+  },
+  "880158462722": {
+   "base_price": 49.99,
+   "last_change": "2026-11-28",
+   "price": 49.99,
+   "title": "J. Crew Wallace & Barnes Men's Chore Jacket Pale Toffee Size"
+  },
+  "880158464866": {
+   "base_price": 39.99,
+   "last_change": "2026-11-28",
+   "price": 39.99,
+   "title": "Vintage 5 Star Roper Men's M Button up Western Shirt Running"
+  },
+  "880158467193": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "Huntworth Women's  Camo Hunting Jacket Full Zip High Def Siz"
+  },
+  "880158467604": {
+   "base_price": 59.99,
+   "last_change": "2026-11-28",
+   "price": 59.99,
+   "title": "Irontide Hybrid Shorts NWT Black Size XL Waterproof sealed p"
+  },
+  "880159891573": {
+   "base_price": 24.95,
+   "last_change": "2026-11-28",
+   "price": 24.95,
+   "title": "Vintage Cal Golden Bear Shirt Mens 2xl Blue Football Team Is"
+  },
+  "880159893926": {
+   "base_price": 39.99,
+   "last_change": "2026-11-28",
+   "price": 39.99,
+   "title": "Vintage 1971 Peanuts Snoopy Woodstock Joe Christmas Gift Gra"
+  },
+  "880159894555": {
+   "base_price": 28.99,
+   "last_change": "2026-11-28",
+   "price": 28.99,
+   "title": "Empyre Surplus Co Jeans Mens 30 Black Jogger Low Rise Skater"
+  },
+  "880159895575": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "VTG Wrangler Shacket XL Green Plai Quilted Flannel Shirt Jac"
+  },
+  "880159896026": {
+   "base_price": 119.99,
+   "last_change": "2026-11-28",
+   "price": 119.99,
+   "title": "Official Taylor Swift Evermore Right Where You Left Me Hoodi"
+  },
+  "880159897040": {
+   "base_price": 24.95,
+   "last_change": "2026-11-28",
+   "price": 24.95,
+   "title": "Surf Pendleton Seaside Shirt Mens Small Plaid Button Up Shor"
+  },
+  "880159898076": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Levis 550 Y2K Relaxed Fit Jeans Mens Size W38x32 Baggy Light"
+  },
+  "880159898813": {
+   "base_price": 139.99,
+   "last_change": "2026-11-28",
+   "price": 139.99,
+   "title": "The Hamilton Collection Steve Lot 8 + More Native American I"
+  },
+  "880159900278": {
+   "base_price": 34.95,
+   "last_change": "2026-11-28",
+   "price": 34.95,
+   "title": "Nike Mens Air SkyForce 3/4 Golden State Warriors Blue Denim "
+  },
+  "880159901901": {
+   "base_price": 49.99,
+   "last_change": "2026-11-28",
+   "price": 49.99,
+   "title": "Vintage 1994 Artex Flinstones Cartoon Volleyball Graphic T-S"
+  },
+  "880159902589": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Variation Sport Rugby Polo Shirt Mens M White Blue C"
+  },
+  "880159903273": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage 90s Wayne State College Nebraska Wildcats Men\u2019s XL W"
+  },
+  "880159904236": {
+   "base_price": 69.99,
+   "last_change": "2026-11-28",
+   "price": 69.99,
+   "title": "Carhartt B01-BLK Men's Double Knee Work Pants Loose Original"
+  },
+  "880159904980": {
+   "base_price": 24.99,
+   "last_change": "2026-11-28",
+   "price": 24.99,
+   "title": "Legendary Whitetails Hunter Black and Camouflage Arm Long Sl"
+  },
+  "880159905789": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage 90s Victoria British Columbia Pullover Crew Neck Swe"
+  },
+  "880159906850": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "VTG Wrangler Cowboy Cut Regular Fit 17 X Long Tail Aztec"
+  },
+  "880159907429": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Polo Ralph Lauren Mens Floral Print Polo Shirt Navy Pink Ora"
+  },
+  "880159908231": {
+   "base_price": 24.99,
+   "last_change": "2026-11-28",
+   "price": 24.99,
+   "title": "1990s White T Shirt Tennis Grand Slam Vintage Men's Size XL "
+  },
+  "880159910172": {
+   "base_price": 24.99,
+   "last_change": "2026-11-28",
+   "price": 24.99,
+   "title": "19903 White T Shirt Spring into Tennis Vintage Men's Size XL"
+  },
+  "880159910693": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "1990s White T Shirt Tennis Traveling Team Yippee Vintage Men"
+  },
+  "880159911397": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "1990s White T Shirt Tennis Traveling Team Yippee Vintage Men"
+  },
+  "880159912226": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Y2K Brock Jeans sz 3XL Denim Shirt Jacket"
+  },
+  "880159913089": {
+   "base_price": 24.95,
+   "last_change": "2026-11-28",
+   "price": 24.95,
+   "title": "Palmwave Hawaii Mens Hawaiian Shirt Size M Hawaiian Beers Hu"
+  },
+  "880159913936": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage EMC yellow jackets Sweatshirt size large 1990s 80s m"
+  },
+  "880159921080": {
+   "base_price": 49.99,
+   "last_change": "2026-11-28",
+   "price": 49.99,
+   "title": "stetson cowboy hat 54.  6 3/4"
+  },
+  "880159933254": {
+   "base_price": 39.99,
+   "last_change": "2026-11-28",
+   "price": 39.99,
+   "title": "Vintage 16\" JanSport Heritage Compadre Orange Backpack Seatt"
+  },
+  "880159935514": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage 1993 Lake Havasu Arizona Destination Map AOP T-Shirt"
+  },
+  "880159936427": {
+   "base_price": 49.99,
+   "last_change": "2026-11-28",
+   "price": 49.99,
+   "title": "Pendleton Shirt Mens Large Plaid Virgin Wool Western Pearl S"
+  },
+  "880159937425": {
+   "base_price": 34.99,
+   "last_change": "2026-11-28",
+   "price": 34.99,
+   "title": "Morgan Wallen Men\u2019s Country Tour 2023 San Diego CA Hoodie Sw"
+  },
+  "880159939252": {
+   "base_price": 124.99,
+   "last_change": "2026-11-28",
+   "price": 124.99,
+   "title": "Nike Kyrie 6 Trophies Men\u2019s Size 13 CD5026-900 All Star Week"
+  },
+  "880159939766": {
+   "base_price": 27.99,
+   "last_change": "2026-11-28",
+   "price": 27.99,
+   "title": "VTG 90s Northwest Territory Flannel Light Blue Shacket Quilt"
+  },
+  "880159942280": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Nike Sweatshirt Crewneck mens XL light Blue small Sw"
+  },
+  "880159944088": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Y2K Levi's 550 Relaxed Fit Baggy Faded Denim Blue Je"
+  },
+  "880159945777": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Adidas Originals EQT Bold Track Jacket Black White XL"
+  },
+  "880159947002": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Hewlett Packard HP Time UT Crewneck Sweatshirt 90s A"
+  },
+  "880159948462": {
+   "base_price": 59.99,
+   "last_change": "2026-11-28",
+   "price": 59.99,
+   "title": "Vtg Northern Lifestyles Canada Blue Faux Fur Women\u2019s Vest M "
+  },
+  "880159949595": {
+   "base_price": 19.99,
+   "last_change": "2026-11-28",
+   "price": 19.99,
+   "title": "Men's Green and White Striped Wrangler Pearl Snap Size 2xl v"
+  },
+  "880159950848": {
+   "base_price": 39.99,
+   "last_change": "2026-11-28",
+   "price": 39.99,
+   "title": "Kuhl Deceptr Ripstop Lightweight Hiking Pants Carbon Charcoa"
+  },
+  "880159953262": {
+   "base_price": 29.99,
+   "last_change": "2026-11-28",
+   "price": 29.99,
+   "title": "Vintage Yellow 70s Flannel Button Up Shirt Retro Size Large"
+  },
+  "880165615688": {
+   "base_price": 24.95,
+   "last_change": "2026-11-30",
+   "price": 24.95,
+   "title": "Vintage Lee Jeans Womens 24x30 M Port Wine Red Regular Fit S"
+  },
+  "880165616102": {
+   "base_price": 14.99,
+   "last_change": "2026-11-30",
+   "price": 14.99,
+   "title": "Vintage STARTING LINEUP IVAN \"PUDGE\" RODRIGUEZ + Steve Yzerm"
+  },
+  "880165618065": {
+   "base_price": 39.99,
+   "last_change": "2026-11-30",
+   "price": 39.99,
+   "title": "Pearl Izumi Mens Elite Cycling Jacket Black Yellow Full Zip "
+  },
+  "880165618517": {
+   "base_price": 29.99,
+   "last_change": "2026-11-30",
+   "price": 29.99,
+   "title": "Rolemaster RPG Arms Law & Claw Law Charlton, et al  ICE"
+  },
+  "880165620054": {
+   "base_price": 19.99,
+   "last_change": "2026-11-30",
+   "price": 19.99,
+   "title": "VTG Northwest Territory Soft Flannel Shirt Jacket Men Red Pl"
+  },
+  "880165620954": {
+   "base_price": 39.99,
+   "last_change": "2026-11-30",
+   "price": 39.99,
+   "title": "Vintage Muskoka Lakes Brown Blue Fleece Flannel Button Up Ja"
+  },
+  "880165623579": {
+   "base_price": 49.99,
+   "last_change": "2026-11-30",
+   "price": 49.99,
+   "title": "Vintage Polo Ralph Lauren Sz 2xl Shirt RUGBY 1931-2 Crest 90"
+  },
+  "880165628419": {
+   "base_price": 29.99,
+   "last_change": "2026-11-30",
+   "price": 29.99,
+   "title": "Vintage Levi's 1994 580 Baggy Taper Orange Tab Men 34x34 (34"
+  },
+  "880165636553": {
+   "base_price": 24.99,
+   "last_change": "2026-11-30",
+   "price": 24.99,
+   "title": "Y2K Levi's 505 Jeans Mens 40x30 Blue Regular Fit Straight Le"
+  },
+  "880165642193": {
+   "base_price": 39.99,
+   "last_change": "2026-11-30",
+   "price": 39.99,
+   "title": "Vintage Levi's 550 Relaxed Fit Tapered Leg Jeans 90s White S"
+  },
+  "880165645483": {
+   "base_price": 29.99,
+   "last_change": "2026-11-30",
+   "price": 29.99,
+   "title": "Vintage Y2K Wrangler Pro Gear Realtree Camo Hunting Denim Pa"
+  },
+  "880165647496": {
+   "base_price": 24.99,
+   "last_change": "2026-11-30",
+   "price": 24.99,
+   "title": "Harry Potter Hufflepuff L Plaid Hoodie Flannel Shirt Hogwart"
+  },
+  "880165651883": {
+   "base_price": 49.99,
+   "last_change": "2026-11-30",
+   "price": 49.99,
+   "title": "VTG 2008 Soul Calibur IV 4 Premium Edition Mitsurugi Darth V"
+  },
+  "880165653422": {
+   "base_price": 49.99,
+   "last_change": "2026-11-30",
+   "price": 49.99,
+   "title": "Vintage 2003 Lineage 2 The Chaotic Chronicle Video Game Prom"
+  },
+  "880165654613": {
+   "base_price": 34.95,
+   "last_change": "2026-11-30",
+   "price": 34.95,
+   "title": "Vintage No Fear Shirt Mens XL Blue Hawaiian Aloha Button Fro"
+  },
+  "880165657165": {
+   "base_price": 174.95,
+   "last_change": "2026-11-30",
+   "price": 174.95,
+   "title": "1940s Woolrich Flannel Over Shirt Size Large Vintage"
+  },
+  "880165659940": {
+   "base_price": 29.99,
+   "last_change": "2026-11-30",
+   "price": 29.99,
+   "title": "Vintage Y2K Toxic Hazard Men\u2019s Black Faux Leather Motorcycle"
+  },
+  "880165661209": {
+   "base_price": 69.99,
+   "last_change": "2026-11-30",
+   "price": 69.99,
+   "title": "DIXXON Flannel \"Ordinance\" Men's L Snap Button Brown Khaki T"
+  },
+  "880165662696": {
+   "base_price": 39.99,
+   "last_change": "2026-11-30",
+   "price": 39.99,
+   "title": "Rare Vintage The Chronicles of Narnia Prince Caspian Starz 2"
+  },
+  "880165663681": {
+   "base_price": 49.99,
+   "last_change": "2026-11-30",
+   "price": 49.99,
+   "title": "Vintage 80s Ocean pacific Red Surfing Surf Cover Up Jacket S"
+  },
+  "880165665086": {
+   "base_price": 159.99,
+   "last_change": "2026-11-30",
+   "price": 159.99,
+   "title": "Extreme Cold Weather Parka M-65 Field Jacket Men Large Fisht"
+  },
+  "880166821723": {
+   "base_price": 29.99,
+   "last_change": "2026-12-01",
+   "price": 29.99,
+   "title": "Dyson DC25 Animal Dust Bin Cyclone Vacuum Cleaner Canister P"
+  },
+  "880167041249": {
+   "base_price": 39.99,
+   "last_change": "2026-12-01",
+   "price": 39.99,
+   "title": "Dyson DC25 Motor Genuine Parts Ball Upright Assembly OEM Rep"
+  },
+  "880167054856": {
+   "base_price": 34.95,
+   "last_change": "2026-12-01",
+   "price": 34.95,
+   "title": "OEM Dyson DC25 Ball Animal Vacuum Parts Pedal Gray Wheel Ass"
+  },
+  "880167069494": {
+   "base_price": 24.99,
+   "last_change": "2026-12-01",
+   "price": 24.99,
+   "title": "Dyson DC25 Extension Wand & Hose Assembly Handle Tube Genuin"
+  },
+  "880168767845": {
+   "base_price": 164.99,
+   "last_change": "2026-12-01",
+   "price": 164.99,
+   "title": "RARE Vintage Y2K Evisu Jeans Jean Jacket Gunmetal Deadstock "
+  },
+  "880168771063": {
+   "base_price": 28.99,
+   "last_change": "2026-12-01",
+   "price": 28.99,
+   "title": "Prana Pants Mens 32x29 Gray Hiking Outdoor Cargo Belted Adju"
+  },
+  "880168772098": {
+   "base_price": 28.99,
+   "last_change": "2026-12-01",
+   "price": 28.99,
+   "title": "Prana Pants Mens 32x29 Brown Hiking Outdoor Cargo Belted Adj"
+  },
+  "880168772855": {
+   "base_price": 39.99,
+   "last_change": "2026-12-01",
+   "price": 39.99,
+   "title": "Martina McBride 2009 Europe Tour T Shirt XL Red Country Conc"
+  },
+  "880168774161": {
+   "base_price": 49.99,
+   "last_change": "2026-12-01",
+   "price": 49.99,
+   "title": "VTG Polo by Ralph Lauren Men's Preppy Cable Knit Pullover Sw"
+  },
+  "880169196944": {
+   "base_price": 49.99,
+   "last_change": "2026-12-01",
+   "price": 49.99,
+   "title": "US Army WW2  Radio Pack Board. American Seating 8-22-44 VGUC"
+  },
+  "880169263378": {
+   "base_price": 499.99,
+   "last_change": "2026-12-01",
+   "price": 499.99,
+   "title": "Vintage 1980s Cold War Paratrooper Chute Boots Uniform Lot 5"
+  },
+  "880169556792": {
+   "base_price": 99.99,
+   "last_change": "2026-12-01",
+   "price": 99.99,
+   "title": "WWII US Army OD Wool 4 Pocket Enlisted Service Dress Uniform"
+  },
+  "880169773665": {
+   "base_price": 99.99,
+   "last_change": "2026-12-02",
+   "price": 99.99,
+   "title": "US Marines USMC Enlisted Service A Alpha Male Uniform,Jacket"
+  },
+  "880171865013": {
+   "base_price": 24.99,
+   "last_change": "2026-12-02",
+   "price": 24.99,
+   "title": "Pool of Radiance: Attack on Myth Drannor (Dungeons & Dragons"
+  },
+  "880171866369": {
+   "base_price": 24.95,
+   "last_change": "2026-12-02",
+   "price": 24.95,
+   "title": "Spell Law Rolemaster (2nd Edition, 1989) I.C.E #1200 ICE Mag"
+  },
+  "880171867176": {
+   "base_price": 300.0,
+   "last_change": "2026-12-02",
+   "price": 300.0,
+   "title": "Ulike air 10 hair removal product"
+  },
+  "880171867809": {
+   "base_price": 29.99,
+   "last_change": "2026-12-02",
+   "price": 29.99,
+   "title": "Wolverhampton Wanderers Adidas soccer jersey Adidas football"
+  },
+  "880171869048": {
+   "base_price": 29.99,
+   "last_change": "2026-12-02",
+   "price": 29.99,
+   "title": "Browning Gray Hunting Bomber Heavy Jacket Zip Up Size Men\u2019s "
+  },
+  "880171869648": {
+   "base_price": 39.99,
+   "last_change": "2026-12-02",
+   "price": 39.99,
+   "title": "Rip City White Damian Lillard Basketball Portland Blazers Je"
+  },
+  "880172789329": {
+   "base_price": 139.99,
+   "last_change": "2026-12-03",
+   "price": 139.99,
+   "title": "Extreme Cold Weather Type N-3B Parka USGI Large"
+  },
+  "880172817963": {
+   "base_price": 99.99,
+   "last_change": "2026-12-03",
+   "price": 99.99,
+   "title": "Extreme Cold Parka Mans Arctic Type N3-B XL Speedo Military "
+  },
+  "880172845404": {
+   "base_price": 119.99,
+   "last_change": "2026-12-03",
+   "price": 119.99,
+   "title": "Under Armour ColdGear Storm3 Womens M White Winter Ski Jacke"
+  },
+  "880175540690": {
+   "base_price": 22.99,
+   "last_change": "2026-12-03",
+   "price": 22.99,
+   "title": "The Complete Wizard's Handbook Advanced Dungeons & Dragons P"
+  },
+  "880175542183": {
+   "base_price": 17.1,
+   "last_change": "2026-12-03",
+   "price": 17.1,
+   "title": "Dragon Magazine #297 w/double sided Battle Mat Dungeons and "
+  },
+  "880175542712": {
+   "base_price": 29.99,
+   "last_change": "2026-12-03",
+   "price": 29.99,
+   "title": "marvel select wolverine MOSC 2009 Action Figure New in Box X"
+  },
+  "880175543131": {
+   "base_price": 29.99,
+   "last_change": "2026-12-03",
+   "price": 29.99,
+   "title": "Vintage Alabama Theatre 1993 Myrtle Beach Single Stitch Auto"
+  },
+  "880175543721": {
+   "base_price": 41.99,
+   "last_change": "2026-12-03",
+   "price": 41.99,
+   "title": "Vintage Remington Shotgun Rifle hunting targets Instruction "
+  },
+  "880175544040": {
+   "base_price": 59.99,
+   "last_change": "2026-12-03",
+   "price": 59.99,
+   "title": "Vintage 70\u2019s Down Jacket Blue Size Large"
+  },
+  "880175650316": {
+   "base_price": 44.95,
+   "last_change": "2026-12-03",
+   "price": 44.95,
+   "title": "Keen Austin Oxford Utility Mens 8.5 Brown Leather Lace Walki"
+  },
+  "880180975355": {
+   "base_price": 29.99,
+   "last_change": "2026-12-05",
+   "price": 29.99,
+   "title": "1939 daily scripture verse art catholic Christian Wall Calen"
+  },
+  "880180975879": {
+   "base_price": 74.99,
+   "last_change": "2026-12-05",
+   "price": 74.99,
+   "title": "Lululemon Scuba Oversized 1/2 Zip Hoodie Womens Small Cr\u00e8me "
+  },
+  "880180976042": {
+   "base_price": 12.99,
+   "last_change": "2026-12-05",
+   "price": 12.99,
+   "title": "Message First Presidency Deliver Tabernacle Salt Lake City, "
+  },
+  "880180976233": {
+   "base_price": 9.99,
+   "last_change": "2026-12-05",
+   "price": 9.99,
+   "title": "CABLE PIANO COMPANY (CHICAGO) 1915 - One Hundred and One Bes"
+  },
+  "880180976748": {
+   "base_price": 14.99,
+   "last_change": "2026-12-05",
+   "price": 14.99,
+   "title": "Young Men's LEADERSHIP PROGRAM Vintage LDS Mormon Book    YW"
+  },
+  "880180977270": {
+   "base_price": 9.99,
+   "last_change": "2026-12-05",
+   "price": 9.99,
+   "title": "ANNIVERSARY EDITION - RIPLEY'S BELIEVE IT OR NOT - 1975 - PA"
+  },
+  "880180978326": {
+   "base_price": 79.99,
+   "last_change": "2026-12-05",
+   "price": 79.99,
+   "title": "Vintage Slayer Band T Shirt (S) Y2K South of Heaven Skull Al"
+  },
+  "880180979156": {
+   "base_price": 39.99,
+   "last_change": "2026-12-05",
+   "price": 39.99,
+   "title": "Vintage Swingster Jacket Mens S Green Quilted Puffer Snap Zi"
+  },
+  "880181531173": {
+   "base_price": 39.99,
+   "last_change": "2026-12-05",
+   "price": 39.99,
+   "title": "Patagonia Organic Cotton Short Sleeve Button Up Shirt Mens L"
+  },
+  "880181531214": {
+   "base_price": 39.99,
+   "last_change": "2026-12-05",
+   "price": 39.99,
+   "title": "Levi's Trucker Denim Jacket Mens M Distressed Bleach Splatte"
+  },
+  "880181531250": {
+   "base_price": 24.99,
+   "last_change": "2026-12-05",
+   "price": 24.99,
+   "title": "The Exorcist Hoodie Mens S Purple Black Dip Dye Neon Green H"
+  },
+  "880181531280": {
+   "base_price": 32.99,
+   "last_change": "2026-12-05",
+   "price": 32.99,
+   "title": "Mossy Oak Camo Cargo Pants Mens XL 40/42 Black Ripped Tree P"
+  },
+  "880184184060": {
+   "base_price": 26.99,
+   "last_change": "2026-12-06",
+   "price": 26.99,
+   "title": "Levi's 505 Series Men's Straight Leg Medium Wash Cotton Stre"
+  },
+  "880184186498": {
+   "base_price": 19.99,
+   "last_change": "2026-12-06",
+   "price": 19.99,
+   "title": "VTG 90s United States Navy Mom Graphic Army Crewneck Mens 2X"
+  },
+  "880184188537": {
+   "base_price": 29.99,
+   "last_change": "2026-12-06",
+   "price": 29.99,
+   "title": "vintage 1997 enumclaw x-c cross country WA grey athletic cre"
+  },
+  "880184193100": {
+   "base_price": 24.99,
+   "last_change": "2026-12-06",
+   "price": 24.99,
+   "title": "Liquid Blue Alice In Wonderland Shirt Small Mad Hatter Tie D"
+  },
+  "880184194286": {
+   "base_price": 29.99,
+   "last_change": "2026-12-06",
+   "price": 29.99,
+   "title": "whistlinDiesel Truck Car Flame YouTuber Merch Long Sleeve t "
+  },
+  "880184195429": {
+   "base_price": 29.99,
+   "last_change": "2026-12-06",
+   "price": 29.99,
+   "title": "Orvis Vtg Mens XS Goretex Tan Full Zip Hooded Fishing Jacket"
+  },
+  "880187254342": {
+   "base_price": 29.99,
+   "last_change": "2026-12-07",
+   "price": 29.99,
+   "title": "USC Trojans Grandparent Crewneck Sweatshirt Mens L Russell A"
+  },
+  "880187254652": {
+   "base_price": 21.99,
+   "last_change": "2026-12-07",
+   "price": 21.99,
+   "title": "Dickies Carpenter Pants Mens 36x32 Baggy Y2K Skater Olive Gr"
+  },
+  "880187278692": {
+   "base_price": 15.0,
+   "last_change": "2026-12-07",
+   "price": 15.0,
+   "title": "Dragon Magazine #55 Volume 6 No. 5 November 1981"
+  },
+  "880187279563": {
+   "base_price": 149.99,
+   "last_change": "2026-12-07",
+   "price": 149.99,
+   "title": "THE WHO 1982 American Tour BAND CONCERT Raglan Tee Shirt Men"
+  },
+  "880187280492": {
+   "base_price": 29.99,
+   "last_change": "2026-12-07",
+   "price": 29.99,
+   "title": "Tsunami Floral Fleece Full Zip Vest Blue Women L Cottagecore"
+  },
+  "880187281937": {
+   "base_price": 29.99,
+   "last_change": "2026-12-07",
+   "price": 29.99,
+   "title": "70\u2019s Sears Fashions Faux Fur Teddy Coat Women\u2019s Size 14T Bro"
+  },
+  "880187286235": {
+   "base_price": 29.99,
+   "last_change": "2026-12-07",
+   "price": 29.99,
+   "title": "Vintage Levis 550 Men's 36x34 Relaxed Fit Husky Jeans Light "
+  },
+  "880187288893": {
+   "base_price": 19.99,
+   "last_change": "2026-12-07",
+   "price": 19.99,
+   "title": "Denver Broncos Jersey Mens M Orange Blue Russell Wilson Nike"
+  },
+  "880190159907": {
+   "base_price": 29.99,
+   "last_change": "2026-12-08",
+   "price": 29.99,
+   "title": "Vintage 90s Idaho Sweatshirt XL Delta Ski Snowboard Hockey W"
+  },
+  "880190159976": {
+   "base_price": 29.99,
+   "last_change": "2026-12-08",
+   "price": 29.99,
+   "title": "Nightmare Before Christmas Pumpkin King Oversized Tee XL Jac"
+  },
+  "880190170792": {
+   "base_price": 29.99,
+   "last_change": "2026-12-08",
+   "price": 29.99,
+   "title": "vintage wrangler riggs beige double knee dungaree cargo pant"
+  },
+  "880190172576": {
+   "base_price": 26.99,
+   "last_change": "2026-12-08",
+   "price": 26.99,
+   "title": "Columbia Hunting Shooting Shirt Mens Large Padded Shoulder L"
+  },
+  "880190175610": {
+   "base_price": 26.99,
+   "last_change": "2026-12-08",
+   "price": 26.99,
+   "title": "Carhartt Workwear Button Shirt Large Mens Cotton Work Maroon"
+  },
+  "880190176774": {
+   "base_price": 89.99,
+   "last_change": "2026-12-08",
+   "price": 89.99,
+   "title": "Vintage 70\u2019s Miller Western Wear Onyx snap Embroidered fring"
+  },
+  "880190177224": {
+   "base_price": 29.99,
+   "last_change": "2026-12-08",
+   "price": 29.99,
+   "title": "Vintage Polo Ralph Lauren Mens Crewneck Sweatshirt Black Red"
+  },
+  "880190178581": {
+   "base_price": 44.95,
+   "last_change": "2026-12-08",
+   "price": 44.95,
+   "title": "AdTec Packer 1174 Work Boots Mens 10 W Brown Genuine Leather"
+  },
+  "880190181010": {
+   "base_price": 24.99,
+   "last_change": "2026-12-08",
+   "price": 24.99,
+   "title": "David Carey Originals Shirt Large Purple Jazz New Orleans Pr"
+  },
+  "880190181860": {
+   "base_price": 149.99,
+   "last_change": "2026-12-08",
+   "price": 149.99,
+   "title": "Vtg Dragon Ball Z 2001 Tee Shirt Gohan Goku Goten Kamehameha"
+  },
+  "880190182935": {
+   "base_price": 39.99,
+   "last_change": "2026-12-08",
+   "price": 39.99,
+   "title": "Vintage Deion Sanders Washington Redskins Puma Jersey Comman"
+  },
+  "880190183957": {
+   "base_price": 49.99,
+   "last_change": "2026-12-08",
+   "price": 49.99,
+   "title": "Vintage Georgetown Hoyas Crewneck Sweatshirt Size Large 90s "
+  },
+  "880190184818": {
+   "base_price": 49.99,
+   "last_change": "2026-12-08",
+   "price": 49.99,
+   "title": "Vintage Notre Dame Fighting Irish 110% TSI Sweatshirt Mens 2"
+  },
+  "880190536454": {
+   "base_price": 39.99,
+   "last_change": "2026-12-08",
+   "price": 39.99,
+   "title": "Hoka One One Clifton 9 Womens Size 8 Running Shoes Cream Lig"
+  },
+  "880190536512": {
+   "base_price": 59.99,
+   "last_change": "2026-12-08",
+   "price": 59.99,
+   "title": "Nike V2K Run Womens Size 6.5 Summit White Metallic Silver FD"
+  },
+  "880190536677": {
+   "base_price": 79.99,
+   "last_change": "2026-12-08",
+   "price": 79.99,
+   "title": "Vintage Dr Martens Made in England Brown Leather 6 Eye Boots"
+  },
+  "880193139897": {
+   "base_price": 26.99,
+   "last_change": "2026-12-09",
+   "price": 26.99,
+   "title": "Levi's 315 Shaping Bootcut Jeans Womens 28x32 W28 L32 Light "
+  },
+  "880193139978": {
+   "base_price": 29.99,
+   "last_change": "2026-12-09",
+   "price": 29.99,
+   "title": "Y2K Big Star Vintage Collection Bootcut Jeans Womens 30L Thi"
+  },
+  "880193140040": {
+   "base_price": 29.99,
+   "last_change": "2026-12-09",
+   "price": 29.99,
+   "title": "Levi's 511 Slim Fit Jeans Mens 29x30 W29 L30 Dark Rinse Flex"
+  },
+  "880193140092": {
+   "base_price": 24.99,
+   "last_change": "2026-12-09",
+   "price": 24.99,
+   "title": "Empyre Baggy Skater Jeans Mens 30 Black Contrast White Stitc"
+  },
+  "880193192959": {
+   "base_price": 32.99,
+   "last_change": "2026-12-09",
+   "price": 32.99,
+   "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XXL Royal Blue Y"
+  },
+  "880193193044": {
+   "base_price": 29.99,
+   "last_change": "2026-12-09",
+   "price": 29.99,
+   "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XXL Brown Green "
+  },
+  "880193193093": {
+   "base_price": 29.99,
+   "last_change": "2026-12-09",
+   "price": 29.99,
+   "title": "Y2K Miss Me Mid Rise Boot Jeans Womens 29 Dark Wash Thick St"
+  },
+  "880193193135": {
+   "base_price": 39.99,
+   "last_change": "2026-12-09",
+   "price": 39.99,
+   "title": "Y2K Mossy Oak Camo Cargo Pants Mens L 36/38 Baggy Drawstring"
+  },
+  "880193501974": {
+   "base_price": 29.99,
+   "last_change": "2026-12-10",
+   "price": 29.99,
+   "title": "Carhartt Mens Jeans 36x32 Blue Medium Wash Relaxed Fit Strai"
+  },
+  "880193502574": {
+   "base_price": 39.99,
+   "last_change": "2026-12-10",
+   "price": 39.99,
+   "title": "Torrid Harry Potter Star & Wand Black Georgette Harper Blous"
+  },
+  "880193504055": {
+   "base_price": 24.99,
+   "last_change": "2026-12-10",
+   "price": 24.99,
+   "title": "BKE Sabrina Slim Boot Jeans Womens 28x23 Blue Bootcut Stretc"
+  },
+  "880193504988": {
+   "base_price": 29.99,
+   "last_change": "2026-12-10",
+   "price": 29.99,
+   "title": "Vintage 90s Y2K Nautica Denim Jean Jacket Chore Coat Large B"
+  },
+  "880193506266": {
+   "base_price": 22.99,
+   "last_change": "2026-12-10",
+   "price": 22.99,
+   "title": "RCCA #29 Taz 2001 Chevy Monte Carlo 1:24 Diecast Car"
+  },
+  "880193507198": {
+   "base_price": 49.99,
+   "last_change": "2026-12-10",
+   "price": 49.99,
+   "title": "Vintage Todays News Jacket Mens M Black Acid Wash Denim Art "
+  },
+  "880193509165": {
+   "base_price": 49.99,
+   "last_change": "2026-12-10",
+   "price": 49.99,
+   "title": "Nike Golf Dri-FIT Shorts Mens 38 Black Gray Plaid Performanc"
+  },
+  "880193513876": {
+   "base_price": 49.99,
+   "last_change": "2026-12-10",
+   "price": 49.99,
+   "title": "Ely Plains Vintage Western Cowboy Rodeo Shirt Large Embroide"
+  },
+  "880193517080": {
+   "base_price": 69.99,
+   "last_change": "2026-12-10",
+   "price": 69.99,
+   "title": "Original : HUDSON \"Motor Car Co.\" RADIATOR emblem BADGE @ De"
+  },
+  "880193519400": {
+   "base_price": 39.99,
+   "last_change": "2026-12-10",
+   "price": 39.99,
+   "title": "Sport Kilt Dress Gordon Tartan Small Plaid Pleated Scottish "
+  },
+  "880195492534": {
+   "base_price": 29.99,
+   "last_change": "2026-12-10",
+   "price": 29.99,
+   "title": "Vintage Black Orange Beverly Hill Polo Club Football Hockey "
+  },
+  "880195493019": {
+   "base_price": 29.99,
+   "last_change": "2026-12-10",
+   "price": 29.99,
+   "title": "Stitches Arizona Diamondbacks Jersey Shirt Men\u2019s XL (Est) Re"
+  },
+  "880195507412": {
+   "base_price": 24.99,
+   "last_change": "2026-12-10",
+   "price": 24.99,
+   "title": "Wrangler Quilted Lined Flannel Shirt Jacket Mens XXL Plaid S"
+  },
+  "880195507478": {
+   "base_price": 24.99,
+   "last_change": "2026-12-10",
+   "price": 24.99,
+   "title": "Club Room Estate Cashmere V-Neck Sweater Mens L 100% 2-Ply C"
+  },
+  "880195507534": {
+   "base_price": 34.99,
+   "last_change": "2026-12-10",
+   "price": 34.99,
+   "title": "Vintage 90s Garth Brooks World Tour T-Shirt L Hanes Beefy Bl"
+  },
+  "880195507572": {
+   "base_price": 34.99,
+   "last_change": "2026-12-10",
+   "price": 34.99,
+   "title": "Vintage 90s Solstice Gore-Tex Rain Jacket Mens XL Teal Navy "
+  },
+  "880195624382": {
+   "base_price": 44.99,
+   "last_change": "2026-12-10",
+   "price": 44.99,
+   "title": "Vintage 80s Cheerleader Sweater Lot of 3 Coleman Knitting Re"
+  },
+  "880198899691": {
+   "base_price": 29.99,
+   "last_change": "2026-12-11",
+   "price": 29.99,
+   "title": "Vintage 70s  UNLV Runnin Rebels Football T-shirt Size Large "
+  },
+  "880198900582": {
+   "base_price": 29.99,
+   "last_change": "2026-12-11",
+   "price": 29.99,
+   "title": "Oklahoma Sooners T-Shirt Mens M Red Football College 80s Vin"
+  },
+  "880198901142": {
+   "base_price": 34.95,
+   "last_change": "2026-12-11",
+   "price": 34.95,
+   "title": "Vintage 1989 Deer Country Buffalo shirts Blue  Thermal Long "
+  },
+  "880198902522": {
+   "base_price": 199.99,
+   "last_change": "2026-12-11",
+   "price": 199.99,
+   "title": "Official NFL Super Bowl Patch Collection Willabee & Ward 35 "
+  },
+  "880198910710": {
+   "base_price": 24.99,
+   "last_change": "2026-12-11",
+   "price": 24.99,
+   "title": "Alaskan Hardgear Duluth Trading Hoodie Mens M Orange Grid Fl"
+  },
+  "880198910774": {
+   "base_price": 32.99,
+   "last_change": "2026-12-11",
+   "price": 32.99,
+   "title": "Mossy Oak Mountain Country Camo Cargo Pants Mens XL Hunting "
+  },
+  "880198910796": {
+   "base_price": 29.99,
+   "last_change": "2026-12-11",
+   "price": 29.99,
+   "title": "Vintage 90s Cabin Fever Fleece Pullover Mens XL Mountain Pri"
+  },
+  "880198910905": {
+   "base_price": 79.99,
+   "last_change": "2026-12-11",
+   "price": 79.99,
+   "title": "Vintage 90s Nike South Africa Springboks Rugby Jersey Mens X"
+  },
+  "880198910939": {
+   "base_price": 44.99,
+   "last_change": "2026-12-11",
+   "price": 44.99,
+   "title": "Pleasures Full Zip Hoodie Size M Salmon Pink Old English Sle"
+  },
+  "880200791073": {
+   "base_price": 79.99,
+   "last_change": "2026-12-12",
+   "price": 79.99,
+   "title": "Men\u2019s Vintage Wrangler Color Block Aztec Print Western Shirt"
+  },
+  "880200793029": {
+   "base_price": 49.99,
+   "last_change": "2026-12-12",
+   "price": 49.99,
+   "title": "Vintage 90s Cal Golden bears Football Leather Navy Blue MV S"
+  },
+  "880200794648": {
+   "base_price": 39.99,
+   "last_change": "2026-12-12",
+   "price": 39.99,
+   "title": "VTG Champion Athletic Kansas Jayhawks College Crewneck Sweat"
+  },
+  "880200796045": {
+   "base_price": 29.99,
+   "last_change": "2026-12-12",
+   "price": 29.99,
+   "title": "VTG Sylvester The Cat Sweatshirt Womens Large Green Looney T"
+  },
+  "880200878651": {
+   "base_price": 49.99,
+   "last_change": "2026-12-12",
+   "price": 49.99,
+   "title": "Vintage Bryant of Scotland 100% Cashmere Argyle Sweater Mens"
+  },
+  "880200879160": {
+   "base_price": 39.99,
+   "last_change": "2026-12-12",
+   "price": 39.99,
+   "title": "Vintage 80s US Army Special Forces T Shirt Mens L Gulf Coast"
+  },
+  "880200879330": {
+   "base_price": 29.99,
+   "last_change": "2026-12-12",
+   "price": 29.99,
+   "title": "Vintage 80s Airborne Shuffle Paratrooper T Shirt Screen Star"
+  },
+  "880201558480": {
+   "base_price": 29.99,
+   "last_change": "2026-12-13",
+   "price": 29.99,
+   "title": "Polo Ralph Lauren Quarter Zip Pullover Mens XL Black Mesh Kn"
+  },
+  "880201558513": {
+   "base_price": 24.99,
+   "last_change": "2026-12-13",
+   "price": 24.99,
+   "title": "Vintage 90s Big Five Safari Polo Shirt Mens XL Namibia Afric"
+  },
+  "880201558755": {
+   "base_price": 27.99,
+   "last_change": "2026-12-13",
+   "price": 27.99,
+   "title": "Levi's XX Chino Standard Taper Pants Mens 34x34 Light Gray S"
+  },
+  "880201558831": {
+   "base_price": 24.99,
+   "last_change": "2026-12-13",
+   "price": 24.99,
+   "title": "Lands' End Flannel Lined Shirt Jacket Mens Small Golden Tan "
+  },
+  "880201612668": {
+   "base_price": 26.99,
+   "last_change": "2026-12-13",
+   "price": 26.99,
+   "title": "Pendleton Canterbury Cloth Button Down Shirt Mens XL Red Nav"
+  },
+  "880201612692": {
+   "base_price": 36.99,
+   "last_change": "2026-12-13",
+   "price": 36.99,
+   "title": "Fox Racing Hooded Canvas Work Jacket Mens Large Black Quilte"
+  },
+  "880201612744": {
+   "base_price": 34.99,
+   "last_change": "2026-12-13",
+   "price": 34.99,
+   "title": "Vintage 90s Panhandle Slim Western Shirt Mens M Native Headd"
+  },
+  "880201612768": {
+   "base_price": 39.99,
+   "last_change": "2026-12-13",
+   "price": 39.99,
+   "title": "Dixxon Flannel Co Midnight Work Shirt Womens M Navy 10 Year "
+  },
+  "880206035207": {
+   "base_price": 29.99,
+   "last_change": "2026-12-14",
+   "price": 29.99,
+   "title": "And 1 Vintage Y2K Dazzle Shorts Basketball Large Silky Baggy"
+  },
+  "880206038499": {
+   "base_price": 29.99,
+   "last_change": "2026-12-14",
+   "price": 29.99,
+   "title": "And 1 Vintage Y2K Dazzle Shorts Basketball Large Silky Baggy"
+  },
+  "880206039570": {
+   "base_price": 29.99,
+   "last_change": "2026-12-14",
+   "price": 29.99,
+   "title": "Vintage Spiewak Golden Fleece Titan Cloth Flight Jacket \u2013 Si"
+  },
+  "880206040360": {
+   "base_price": 19.99,
+   "last_change": "2026-12-14",
+   "price": 19.99,
+   "title": "VTG Wrangler Pearl Snap Western Aztec Shirt Colorful Plaid M"
+  },
+  "880206041361": {
+   "base_price": 29.99,
+   "last_change": "2026-12-14",
+   "price": 29.99,
+   "title": "Colosseum Utah Grizzlies Black And White Hockey Heavy Flanne"
+  },
+  "880206043025": {
+   "base_price": 34.99,
+   "last_change": "2026-12-14",
+   "price": 34.99,
+   "title": "Upcountry Du Monde Southwestern Aztec Blanket Fleece Jacket "
+  },
+  "880206043195": {
+   "base_price": 19.99,
+   "last_change": "2026-12-14",
+   "price": 19.99,
+   "title": "Vintage 90s Roche Tennis Racket All Over Print T-Shirt XL De"
+  },
+  "880206043388": {
+   "base_price": 24.99,
+   "last_change": "2026-12-14",
+   "price": 24.99,
+   "title": "Wrangler Denim Western Pearl Snap Shirt Mens XL MS7011D Cowb"
+  },
+  "880206043395": {
+   "base_price": 24.95,
+   "last_change": "2026-12-14",
+   "price": 24.95,
+   "title": "Men In Black 3 Movie Promo T-Shirt Men\u2019s Size XL Baskin Robb"
+  },
+  "880206043493": {
+   "base_price": 26.99,
+   "last_change": "2026-12-14",
+   "price": 26.99,
+   "title": "Lululemon Short Sleeve Button Up Shirt Mens M Navy Ikat Prin"
+  },
+  "880210035938": {
+   "base_price": 39.99,
+   "last_change": "2026-12-16",
+   "price": 39.99,
+   "title": "Metal Mulisha Hooded Jacket Mens XL Black Pinstripe Quilted "
+  },
+  "880210036030": {
+   "base_price": 36.99,
+   "last_change": "2026-12-16",
+   "price": 36.99,
+   "title": "Vans Drill Chore Coat Mens M Black Ripstop Rowan Zorilla Pat"
+  },
+  "880210036096": {
+   "base_price": 24.99,
+   "last_change": "2026-12-16",
+   "price": 24.99,
+   "title": "Wrangler Pearl Snap Camp Collar Shirt Mens XXL Green Floral "
+  },
+  "880210036151": {
+   "base_price": 27.99,
+   "last_change": "2026-12-16",
+   "price": 27.99,
+   "title": "Nike Sportswear Oversized Fleece Hoodie Womens XS Sand Beige"
+  },
+  "880212614226": {
+   "base_price": 39.99,
+   "last_change": "2026-12-16",
+   "price": 39.99,
+   "title": "Juicy Couture Green Velour Mini Shoulder Bag Key Charm Heart"
+  },
+  "880212614407": {
+   "base_price": 49.99,
+   "last_change": "2026-12-16",
+   "price": 49.99,
+   "title": "Paradise Found Jungle Bird Hawaiian Shirt Men M Red Parrot M"
+  },
+  "880212614487": {
+   "base_price": 29.99,
+   "last_change": "2026-12-16",
+   "price": 29.99,
+   "title": "Levi's Premium 501 XX Crop Jeans Women's W25 L26 Medium Wash"
+  },
+  "880212614570": {
+   "base_price": 24.99,
+   "last_change": "2026-12-16",
+   "price": 24.99,
+   "title": "Rock & Roll Denim Riding Jeans Women's W30 L34 Mid Rise Boot"
+  },
+  "880212614632": {
+   "base_price": 24.99,
+   "last_change": "2026-12-16",
+   "price": 24.99,
+   "title": "Empyre Cargo Jeans Women's Size 2 Black Wash Baggy Wide Leg "
+  },
+  "880215244756": {
+   "base_price": 19.99,
+   "last_change": "2026-12-17",
+   "price": 19.99,
+   "title": "Vintage New Era Pro Model Pittsburgh Pirates Baseball Fitted"
+  },
+  "880215245299": {
+   "base_price": 49.99,
+   "last_change": "2026-12-17",
+   "price": 49.99,
+   "title": "Wrangler Southwest Western Shirt Men's Large Black Aztec Pea"
+  },
+  "880215245757": {
+   "base_price": 21.99,
+   "last_change": "2026-12-17",
+   "price": 21.99,
+   "title": "Texas Instruments TI-83 Plus Graphing Calculator w/ Cover - "
+  },
+  "880215247550": {
+   "base_price": 29.99,
+   "last_change": "2026-12-17",
+   "price": 29.99,
+   "title": "Vintage Ocean Pacific button up shirt size Medium single sti"
+  },
+  "880215249132": {
+   "base_price": 19.99,
+   "last_change": "2026-12-17",
+   "price": 19.99,
+   "title": "Vintage Houston Astros 1999 1st First on The Field Shirt 2XL"
+  },
+  "880215251652": {
+   "base_price": 34.99,
+   "last_change": "2026-12-17",
+   "price": 34.99,
+   "title": "vtg nwt Jones New York Dress Pants Womens 6 Blue Lapis Wool "
+  },
+  "880215253770": {
+   "base_price": 29.99,
+   "last_change": "2026-12-17",
+   "price": 29.99,
+   "title": "Ariat Classic Fit Western Shirt Mens Youth XL Blue Geometric"
+  },
+  "880215362723": {
+   "base_price": 29.99,
+   "last_change": "2026-12-17",
+   "price": 29.99,
+   "title": "Lands' End 100% Cashmere Crewneck Sweater Women's S 6-8 Blac"
+  },
+  "880215362863": {
+   "base_price": 64.99,
+   "last_change": "2026-12-17",
+   "price": 64.99,
+   "title": "Nike Total 90 III IC Indoor Soccer Shoe White Gum IB5666-100"
+  },
+  "880215363080": {
+   "base_price": 59.99,
+   "last_change": "2026-12-17",
+   "price": 59.99,
+   "title": "Nike ACG Watercat+ Men's Size 9 White Photo Blue Woven Water"
+  },
+  "880215363174": {
+   "base_price": 29.99,
+   "last_change": "2026-12-17",
+   "price": 29.99,
+   "title": "Levi's Premium 555 Relaxed Straight Jeans Men's 31x32 Light "
+  },
+  "880215363256": {
+   "base_price": 26.99,
+   "last_change": "2026-12-17",
+   "price": 26.99,
+   "title": "Levi's 501 XX Crop Jeans Women's W26 L26 Light Wash Button F"
+  },
+  "880218136441": {
+   "base_price": 34.99,
+   "last_change": "2026-12-18",
+   "price": 34.99,
+   "title": "Eddie Bauer First Ascent WeatherEdge Plus Ski Jacket Women's"
+  },
+  "880218136474": {
+   "base_price": 27.99,
+   "last_change": "2026-12-18",
+   "price": 27.99,
+   "title": "Levi's 501 XX Original Fit Jeans Men's 35x32 Medium Stonewas"
+  },
+  "880218142162": {
+   "base_price": 34.95,
+   "last_change": "2026-12-18",
+   "price": 34.95,
+   "title": "Pendleton Women's Green Virgin Wool Cropped Blazer 1950s Tru"
+  },
+  "880218143921": {
+   "base_price": 24.99,
+   "last_change": "2026-12-18",
+   "price": 24.99,
+   "title": "Warner Bros. Harry Potter Marauders Map Tapestry Throw 50\u201dx6"
+  },
+  "880218144145": {
+   "base_price": 44.95,
+   "last_change": "2026-12-18",
+   "price": 44.95,
+   "title": "Snoop Dogg Clothing Company Button Down Mens XL Blue Paisley"
+  },
+  "880223125109": {
+   "base_price": 27.99,
+   "last_change": "2026-12-20",
+   "price": 27.99,
+   "title": "Vintage 90s Field & Stream Plaid Flannel Button Up Shirt Men"
+  },
+  "880223127491": {
+   "base_price": 59.99,
+   "last_change": "2026-12-20",
+   "price": 59.99,
+   "title": "Vtg 70s Pendleton High Grade Western Wear Wool Pearl Snap El"
+  },
+  "880223129206": {
+   "base_price": 29.99,
+   "last_change": "2026-12-20",
+   "price": 29.99,
+   "title": "Vtg Suede Vest Mens Medium Brown Sherpa Shearling Lined West"
+  },
+  "880223130912": {
+   "base_price": 34.95,
+   "last_change": "2026-12-20",
+   "price": 34.95,
+   "title": "Vintage NWT 2002 Champions Los Angeles Lakers 3 In A Row Siz"
+  },
+  "880223133435": {
+   "base_price": 19.99,
+   "last_change": "2026-12-20",
+   "price": 19.99,
+   "title": "RARE 1948? KAISER HOOD/RADIATOR EMBLEM"
+  },
+  "880223139849": {
+   "base_price": 39.99,
+   "last_change": "2026-12-20",
+   "price": 39.99,
+   "title": "Vintage Green Forest Co Milli Arts Bruce Lee Windbreaker Jac"
+  },
+  "880223143985": {
+   "base_price": 29.99,
+   "last_change": "2026-12-20",
+   "price": 29.99,
+   "title": "San Francisco Giants Jersey Mens Large Black Dynasty MLB Bas"
+  },
+  "880223149277": {
+   "base_price": 19.99,
+   "last_change": "2026-12-20",
+   "price": 19.99,
+   "title": "X: Collection Part 2 (DVD, 2005, 4-Disc Set) Geneon Anime 12"
+  },
+  "880223155045": {
+   "base_price": 49.99,
+   "last_change": "2026-12-20",
+   "price": 49.99,
+   "title": "Irontide Hybrid Shorts navy blue Size XL Waterproof sealed p"
+  },
+  "880226537969": {
+   "base_price": 22.99,
+   "last_change": "2026-12-21",
+   "price": 22.99,
+   "title": "Nike Sportswear Have A Nike Day Crewneck Sweatshirt Men's XL"
+  },
+  "880226538080": {
+   "base_price": 29.99,
+   "last_change": "2026-12-21",
+   "price": 29.99,
+   "title": "Vintage Old Time Hockey Minnesota Wild Full Zip Jacket Men's"
+  },
+  "880226538129": {
+   "base_price": 19.99,
+   "last_change": "2026-12-21",
+   "price": 19.99,
+   "title": "Marvel Ribbed Knit Mock Neck Short Sleeve Sweater Size M Gra"
+  },
+  "880228675328": {
+   "base_price": 59.99,
+   "last_change": "2026-12-22",
+   "price": 59.99,
+   "title": "Nike ACG Packable Hooded Windbreaker Jacket Men's L Black Li"
+  },
+  "880228676260": {
+   "base_price": 39.99,
+   "last_change": "2026-12-22",
+   "price": 39.99,
+   "title": "Disney Mickey Mouse Corduroy Varsity Bomber Jacket Adult M N"
+  },
+  "880230884921": {
+   "base_price": 29.99,
+   "last_change": "2026-12-23",
+   "price": 29.99,
+   "title": "Royal Premium Mens 34x30 Blue Jeans Vintage Y2k Skater Grung"
+  },
+  "880230886285": {
+   "base_price": 34.99,
+   "last_change": "2026-12-23",
+   "price": 34.99,
+   "title": "Levi\u2019s Sherpa Lined Denim Trucker Jacket L Light Acid Wash B"
+  },
+  "880231525124": {
+   "base_price": 26.99,
+   "last_change": "2026-12-23",
+   "price": 26.99,
+   "title": "Levi's 501 XX Original Jeans Women's W26 L30 Light Wash Butt"
+  },
+  "880231525217": {
+   "base_price": 24.99,
+   "last_change": "2026-12-23",
+   "price": 24.99,
+   "title": "Levi's 501 XX Original Fit Jeans Men's 36x34 Light Stonewash"
+  },
+  "880231525259": {
+   "base_price": 29.99,
+   "last_change": "2026-12-23",
+   "price": 29.99,
+   "title": "Levi's 501 '93 Straight Jeans Men's 36x30 Washed Black Butto"
+  },
+  "880231570271": {
+   "base_price": 24.99,
+   "last_change": "2026-12-23",
+   "price": 24.99,
+   "title": "Scrunchems Surprise Box 6 Mystery Squishy Sensory Fidget Toy"
+  },
+  "880234003694": {
+   "base_price": 49.99,
+   "last_change": "2026-12-24",
+   "price": 49.99,
+   "title": "Vintage 1990s UNLV Runnin Rebels Graphic Sweatshirt Tultex R"
+  },
+  "880234004203": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "SIGNED Vintage Unworn Blue Emerson Drive T-shirt Country Cou"
+  },
+  "880234004529": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "Vintage 1986 Comdex Scientific micro Systems Single Stitch X"
+  },
+  "880234004805": {
+   "base_price": 39.99,
+   "last_change": "2026-12-24",
+   "price": 39.99,
+   "title": "Pull&Bear Selvedge Denim Dark Wash European Size 42 (33x30) "
+  },
+  "880234005136": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "NEW Caterpillar Embroidered CAT Logo Hoodie Men's Large Cord"
+  },
+  "880234005439": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "Vintage 90s Adidas Nylon Athletic Sport Track Short Men L 8\""
+  },
+  "880234006051": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "LL Bean Comfort Waist Jeans Mens 35x30 Blue Med Wash Relaxed"
+  },
+  "880234006445": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "Vintage 1994 Kansas City Chiefs Trench NFL Workout Sleeveles"
+  },
+  "880234006778": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "Vtg Roper Western Shirt Mens 2XL Grey Aztec Border Pearl Sna"
+  },
+  "880234008619": {
+   "base_price": 29.99,
+   "last_change": "2026-12-24",
+   "price": 29.99,
+   "title": "prAna Stretch Zion Pants Men's 34x32 Charcoal Gray Hiking Ro"
+  },
+  "880234008666": {
+   "base_price": 44.99,
+   "last_change": "2026-12-24",
+   "price": 44.99,
+   "title": "Adidas Tigres UANL Third Jersey Unisex M Tiger Stripe Climac"
+  },
+  "880237892835": {
+   "base_price": 40.0,
+   "last_change": "2026-12-26",
+   "price": 40.0,
+   "title": "Retro Og Xbox Games"
+  },
+  "880237893248": {
+   "base_price": 29.99,
+   "last_change": "2026-12-26",
+   "price": 29.99,
+   "title": "Vintage 2000 St. Louis Rams Ring T-Shirt Size L Super Bowl 3"
+  },
+  "880237894075": {
+   "base_price": 26.99,
+   "last_change": "2026-12-26",
+   "price": 26.99,
+   "title": "Dungeons and Dragons: Forgotten Realms Campaign Setting Ser."
+  },
+  "880237894886": {
+   "base_price": 79.99,
+   "last_change": "2026-12-26",
+   "price": 79.99,
+   "title": "Nike Alpha Huarache NXT Men's Size 14 White Baseball Cleats "
+  },
+  "880243199856": {
+   "base_price": 26.99,
+   "last_change": "2026-12-28",
+   "price": 26.99,
+   "title": "Vintage Batman DC Comics Single Stitch Thin T-Shirt Sz Large"
+  },
+  "880243210703": {
+   "base_price": 29.99,
+   "last_change": "2026-12-28",
+   "price": 29.99,
+   "title": "Levi\u2019s 501xx Men\u2019s Button Fly Jeans (34x32) Blue Denim Casua"
+  },
+  "880243219180": {
+   "base_price": 29.99,
+   "last_change": "2026-12-28",
+   "price": 29.99,
+   "title": "Levi's 505 Regular Fit Straight Leg Vintage 2000 Denim Jeans"
+  },
+  "880243221316": {
+   "base_price": 29.99,
+   "last_change": "2026-12-28",
+   "price": 29.99,
+   "title": "Levi's 505 Regular Fit Straight Leg Vintage 2000 Denim Jeans"
+  },
+  "880243221977": {
+   "base_price": 25.5,
+   "last_change": "2026-12-28",
+   "price": 25.5,
+   "title": "Vintage 1997 Bitterroot Winter Special Olympics Taz Looney T"
+  },
+  "880243222688": {
+   "base_price": 49.99,
+   "last_change": "2026-12-28",
+   "price": 49.99,
+   "title": "Vintage Notre Dame Fighting Irish Football Sweatshirt Men\u2019s "
+  },
+  "880243223826": {
+   "base_price": 49.99,
+   "last_change": "2026-12-28",
+   "price": 49.99,
+   "title": "Under Armour Mens Tracksuit Bottoms Large Green Cargo Stretc"
+  },
+  "880243224620": {
+   "base_price": 24.99,
+   "last_change": "2026-12-28",
+   "price": 24.99,
+   "title": "American Eagle Shirt Mens Medium Corduroy Red Long Sleeve Sn"
+  },
+  "880243225534": {
+   "base_price": 29.99,
+   "last_change": "2026-12-28",
+   "price": 29.99,
+   "title": "Vintage Levi\u2019s Sta-Prest Pants 38x31 Navy Blue Teal Permanen"
+  },
+  "880243226172": {
+   "base_price": 54.99,
+   "last_change": "2026-12-28",
+   "price": 54.99,
+   "title": "Dixxon Flannel Company Shirt Mens 2XLT Brown Red 22 Jump But"
+  }
+ }
+}

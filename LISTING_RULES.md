@@ -33,3 +33,8 @@ Preferences from the seller. Follow these whenever writing or pricing a listing.
 
 ## Measurements from photos
 - The tape is laid either pit to pit or top to bottom. The number where the garment edge meets the tape is the measurement. Don't worry about where the tape starts; read the end value and include it.
+
+## Stale listings (weekly routine: `python -m reseller stale --apply`)
+- Every active listing is promoted: 2.1% under 60 days, 4% at 60+ days. Rates are never lowered.
+- 60+ days with no price change in 30 days: drop 10% (to .99), floor 70% of the first price seen, skip under $5.
+- Listings in `state/stale.json` "exclude" are never dropped. Listings at the floor are reported for a manual end/relist decision.
