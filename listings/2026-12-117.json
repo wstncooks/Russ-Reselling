@@ -1,0 +1,79 @@
+{
+  "sku": "2026-12-117",
+  "title": "BKE Stella Jeans Women's 25x30 Slim Fit Low Rise Bootcut Medium Wash Stretch",
+  "description": "<p>BKE (Buckle) Stella jeans, women's 25x30. Slim fit, low rise, bootcut. Medium wash with whiskering.</p><p>Stretch denim (cotton/polyester/spandex) with stitched back pockets. Made in China.</p><p><b>Measurements (laid flat):</b></p><ul><li>Waist (flat): 13.5\"</li><li>Inseam: 30\"</li><li>Leg opening: 8.5\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "11554",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "BKE"
+    ],
+    "Model": [
+      "Stella"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "Size": [
+      "25"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Inseam": [
+      "30 in"
+    ],
+    "Rise": [
+      "Low (Below 8.5 in)"
+    ],
+    "Fit": [
+      "Slim"
+    ],
+    "Style": [
+      "Bootcut"
+    ],
+    "Color": [
+      "Blue"
+    ],
+    "Wash": [
+      "Medium"
+    ],
+    "Material": [
+      "Denim"
+    ],
+    "Closure": [
+      "Button"
+    ]
+  },
+  "price": 24.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 1,
+    "weight_oz": 0,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-117/1.jpg",
+    "../photos/2026-12-117/2.jpg",
+    "../photos/2026-12-117/3.jpg",
+    "../photos/2026-12-117/4.jpg",
+    "../photos/2026-12-117/5.jpg",
+    "../photos/2026-12-117/6.jpg",
+    "../photos/2026-12-117/7.jpg"
+  ],
+  "drive_folder_id": "1e0p_JGfN9tWBKAxzZc21ks1bzo3smmrr",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/QFQAAeSwr1hrMvgu/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/LLAAAeSwxiZrMvgv/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/KyYAAeSw9KVrMvgv/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/PlsAAeSwl3VrMvgw/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/PGgAAeSwrqBrMvgx/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/2YMAAeSwXdlrMvgy/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/LtgAAeSwCL9rMvgy/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
