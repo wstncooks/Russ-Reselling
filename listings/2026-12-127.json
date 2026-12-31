@@ -37,7 +37,7 @@
       "Waffle Knit"
     ]
   },
-  "price": 21.99,
+  "price": 24.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -62,5 +62,7 @@
     "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/5yUAAeSw1iZrNqPp/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/quUAAeSw341rNqPq/$_1.JPG?set_id=8800005007"
   ],
-  "status": "checked"
+  "status": "listed",
+  "item_id": "880251664361",
+  "ad_rate": 2.1
 }
