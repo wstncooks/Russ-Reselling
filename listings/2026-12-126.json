@@ -1,0 +1,66 @@
+{
+  "sku": "2026-12-126",
+  "title": "Jason Wu 100% Extra Fine Merino Wool Quarter Zip Sweater Size L Sage Green",
+  "description": "<p>Jason Wu quarter-zip pullover sweater, size L. Sage gray-green.</p><p>100% extra fine merino wool. Mock neck, quarter zip, ribbed cuffs and hem.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 17.5\"</li><li>Length: 21\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "63866",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Jason Wu"
+    ],
+    "Department": [
+      "Women"
+    ],
+    "Size": [
+      "L"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Type": [
+      "Pullover"
+    ],
+    "Style": [
+      "Quarter Zip"
+    ],
+    "Neckline": [
+      "Mock Neck"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Color": [
+      "Green"
+    ],
+    "Material": [
+      "Merino Wool"
+    ]
+  },
+  "price": 39.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 0,
+    "weight_oz": 14,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-126/1.jpg",
+    "../photos/2026-12-126/2.jpg",
+    "../photos/2026-12-126/3.jpg",
+    "../photos/2026-12-126/4.jpg",
+    "../photos/2026-12-126/5.jpg"
+  ],
+  "drive_folder_id": "1Tc0lFlW_hNbiUOoSaaEQpfhMHOgvC1vk",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/p38AAeSwzXBrNqPg/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/42sAAeSwr1hrNqPh/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/zXYAAeSwN0trNqPi/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/4DAAAeSw~yprNqPj/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/dWAAAeSwsIZrNqPk/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}

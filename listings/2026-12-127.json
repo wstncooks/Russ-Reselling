@@ -1,0 +1,66 @@
+{
+  "sku": "2026-12-127",
+  "title": "Carhartt Waffle Knit Thermal Long Sleeve Shirt Men's 2XL Natural Cream Logo",
+  "description": "<p>Carhartt waffle knit thermal long sleeve shirt, men's 2XL. Natural / cream with small Carhartt script logo on the chest.</p><p>Crew neck, ribbed cuffs. Great layering piece for work or outdoors.</p><p><b>Measurements (laid flat):</b></p><ul><li>Pit to pit: 21.5\"</li><li>Length: 28\"</li></ul><p><b>Condition:</b> Pre-owned, good condition. Light normal wear; see photos.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "category_id": "15687",
+  "condition_id": "3000",
+  "condition_description": "Pre-owned. See description and photos.",
+  "aspects": {
+    "Brand": [
+      "Carhartt"
+    ],
+    "Department": [
+      "Men"
+    ],
+    "Size": [
+      "XXL"
+    ],
+    "Size Type": [
+      "Regular"
+    ],
+    "Type": [
+      "T-Shirt"
+    ],
+    "Style": [
+      "Thermal"
+    ],
+    "Neckline": [
+      "Crew Neck"
+    ],
+    "Sleeve Length": [
+      "Long Sleeve"
+    ],
+    "Color": [
+      "Beige"
+    ],
+    "Fabric Type": [
+      "Waffle Knit"
+    ]
+  },
+  "price": 21.99,
+  "quantity": 1,
+  "best_offer": true,
+  "package": {
+    "weight_lb": 0,
+    "weight_oz": 12,
+    "length_in": 12,
+    "width_in": 10,
+    "depth_in": 3
+  },
+  "photos": [
+    "../photos/2026-12-127/1.jpg",
+    "../photos/2026-12-127/2.jpg",
+    "../photos/2026-12-127/3.jpg",
+    "../photos/2026-12-127/4.jpg",
+    "../photos/2026-12-127/5.jpg"
+  ],
+  "drive_folder_id": "1oN42Q5gZT2HdCxlU4cyY1D-NW_nyGqia",
+  "photo_urls": [
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/4asAAeSwiGprNqPn/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/OTU5WDcxOQ==/z/qE8AAeSwENdrNqPo/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/44MAAeSwr0NrNqPp/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/5yUAAeSw1iZrNqPp/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/quUAAeSw341rNqPq/$_1.JPG?set_id=8800005007"
+  ],
+  "status": "checked"
+}
