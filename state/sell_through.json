@@ -1,0 +1,700 @@
+{
+ "brands": {
+  "(other)": {
+   "active": 236,
+   "avg_price": 42.46,
+   "median_days": 13,
+   "sold90": 44,
+   "str": 0.15714285714285714
+  },
+  "Adidas": {
+   "active": 5,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Alaskan Hardgear": {
+   "active": 0,
+   "avg_price": 19.0,
+   "median_days": 18,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "American Eagle": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Ariat": {
+   "active": 2,
+   "avg_price": 34.99,
+   "median_days": 14,
+   "sold90": 2,
+   "str": 0.5
+  },
+  "BILT": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Big Star": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Brooks Brothers": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Bryant of Scotland": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Buckle": {
+   "active": 3,
+   "avg_price": 27.49,
+   "median_days": 17,
+   "sold90": 2,
+   "str": 0.4
+  },
+  "Cabela's": {
+   "active": 0,
+   "avg_price": 35.0,
+   "median_days": 26,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "Cabin Fever": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Carhartt": {
+   "active": 5,
+   "avg_price": 70.0,
+   "median_days": 13,
+   "sold90": 1,
+   "str": 0.16666666666666666
+  },
+  "Champion": {
+   "active": 2,
+   "avg_price": 25.0,
+   "median_days": 7,
+   "sold90": 1,
+   "str": 0.3333333333333333
+  },
+  "Club Room": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Columbia": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Corral West Ranch Wear": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Delta": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Dickies": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Disney": {
+   "active": 8,
+   "avg_price": 69.99,
+   "median_days": 12,
+   "sold90": 1,
+   "str": 0.1111111111111111
+  },
+  "Dixxon": {
+   "active": 3,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Ed Hardy": {
+   "active": 1,
+   "avg_price": 29.99,
+   "median_days": 28,
+   "sold90": 1,
+   "str": 0.5
+  },
+  "Eddie Bauer": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Empyre": {
+   "active": 3,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Filson": {
+   "active": 0,
+   "avg_price": 449.99,
+   "median_days": 62,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "Fly Racing": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Fox Racing": {
+   "active": 1,
+   "avg_price": 29.99,
+   "median_days": 4,
+   "sold90": 1,
+   "str": 0.5
+  },
+  "Gap": {
+   "active": 0,
+   "avg_price": 25.0,
+   "median_days": 6,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "Gulf Coast Sportswear": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "HOKA ONE ONE": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Hanes": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Idaho": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Jason Wu": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Juicy Couture": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Kenny": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Knox Armory": {
+   "active": 0,
+   "avg_price": 40.0,
+   "median_days": 4,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "Kuhl": {
+   "active": 2,
+   "avg_price": 24.99,
+   "median_days": 4,
+   "sold90": 2,
+   "str": 0.5
+  },
+  "L.L. Bean": {
+   "active": 2,
+   "avg_price": 34.99,
+   "median_days": 5,
+   "sold90": 2,
+   "str": 0.5
+  },
+  "Lands' End": {
+   "active": 2,
+   "avg_price": 40.0,
+   "median_days": 3,
+   "sold90": 1,
+   "str": 0.3333333333333333
+  },
+  "Levi's": {
+   "active": 28,
+   "avg_price": 31.2,
+   "median_days": 14,
+   "sold90": 10,
+   "str": 0.2631578947368421
+  },
+  "Liquid Blue": {
+   "active": 1,
+   "avg_price": 49.99,
+   "median_days": 0,
+   "sold90": 1,
+   "str": 0.5
+  },
+  "Lululemon": {
+   "active": 2,
+   "avg_price": 24.99,
+   "median_days": 0,
+   "sold90": 1,
+   "str": 0.3333333333333333
+  },
+  "Marvel": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Metal Mulisha": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Miss Me": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Mossy Oak": {
+   "active": 4,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Nat Nast": {
+   "active": 0,
+   "avg_price": 22.0,
+   "median_days": 2,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "Nautica": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Nike": {
+   "active": 16,
+   "avg_price": 27.67,
+   "median_days": 18,
+   "sold90": 3,
+   "str": 0.15789473684210525
+  },
+  "Nintendo": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Old Navy": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Old Time Hockey": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Orvis": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "PLEASURES": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Panhandle Slim": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Paradise Found": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Patagonia": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Pearl Izumi": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Pendleton": {
+   "active": 4,
+   "avg_price": 34.99,
+   "median_days": 0,
+   "sold90": 1,
+   "str": 0.2
+  },
+  "Peter Millar": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Puma": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Ralph Lauren": {
+   "active": 11,
+   "avg_price": 40.33,
+   "median_days": 7,
+   "sold90": 3,
+   "str": 0.21428571428571427
+  },
+  "Realtree": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Reebok": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Robert Graham": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Roche": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Rock & Roll Cowboy": {
+   "active": 3,
+   "avg_price": 25.0,
+   "median_days": 23,
+   "sold90": 1,
+   "str": 0.25
+  },
+  "Rock Revival": {
+   "active": 0,
+   "avg_price": 35.0,
+   "median_days": 26,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "Rodd & Gunn": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Roper": {
+   "active": 1,
+   "avg_price": 35.99,
+   "median_days": 31,
+   "sold90": 1,
+   "str": 0.5
+  },
+  "Russell": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Russell Athletic": {
+   "active": 2,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Screen Stars": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Solstice": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Stetson": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "The Exorcist": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Third Rail": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Tobar": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Tommy Bahama": {
+   "active": 0,
+   "avg_price": 42.0,
+   "median_days": 19,
+   "sold90": 1,
+   "str": 1.0
+  },
+  "US Military": {
+   "active": 1,
+   "avg_price": 91.0,
+   "median_days": 13,
+   "sold90": 3,
+   "str": 0.75
+  },
+  "Under Armour": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Upcountry": {
+   "active": 1,
+   "avg_price": 30.0,
+   "median_days": 17,
+   "sold90": 1,
+   "str": 0.5
+  },
+  "Vans": {
+   "active": 1,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Woolrich": {
+   "active": 2,
+   "avg_price": 50.0,
+   "median_days": 2,
+   "sold90": 1,
+   "str": 0.3333333333333333
+  },
+  "Wrangler": {
+   "active": 12,
+   "avg_price": 28.99,
+   "median_days": 19,
+   "sold90": 5,
+   "str": 0.29411764705882354
+  },
+  "prAna": {
+   "active": 3,
+   "avg_price": 26.49,
+   "median_days": 1,
+   "sold90": 2,
+   "str": 0.4
+  }
+ },
+ "types": {
+  "(other)": {
+   "active": 44,
+   "avg_price": 40.62,
+   "median_days": 6,
+   "sold90": 8,
+   "str": 0.15384615384615385
+  },
+  "Button-up shirts": {
+   "active": 41,
+   "avg_price": 28.89,
+   "median_days": 14,
+   "sold90": 10,
+   "str": 0.19607843137254902
+  },
+  "Emblems & car parts": {
+   "active": 18,
+   "avg_price": 48.7,
+   "median_days": 33,
+   "sold90": 6,
+   "str": 0.25
+  },
+  "Hats & bags": {
+   "active": 8,
+   "avg_price": null,
+   "median_days": null,
+   "sold90": 0,
+   "str": 0.0
+  },
+  "Jackets & coats": {
+   "active": 56,
+   "avg_price": 80.16,
+   "median_days": 14,
+   "sold90": 18,
+   "str": 0.24324324324324326
+  },
+  "Jeans": {
+   "active": 53,
+   "avg_price": 31.33,
+   "median_days": 18,
+   "sold90": 15,
+   "str": 0.22058823529411764
+  },
+  "Pants & shorts": {
+   "active": 25,
+   "avg_price": 32.77,
+   "median_days": 18,
+   "sold90": 13,
+   "str": 0.34210526315789475
+  },
+  "Shoes & boots": {
+   "active": 9,
+   "avg_price": 30.0,
+   "median_days": 2,
+   "sold90": 1,
+   "str": 0.1
+  },
+  "Sweaters": {
+   "active": 8,
+   "avg_price": 45.33,
+   "median_days": 22,
+   "sold90": 6,
+   "str": 0.42857142857142855
+  },
+  "Sweatshirts & hoodies": {
+   "active": 46,
+   "avg_price": 33.99,
+   "median_days": 7,
+   "sold90": 9,
+   "str": 0.16363636363636364
+  },
+  "Tees & polos": {
+   "active": 81,
+   "avg_price": 32.19,
+   "median_days": 7,
+   "sold90": 10,
+   "str": 0.10989010989010989
+  },
+  "Toys & games": {
+   "active": 4,
+   "avg_price": 53.24,
+   "median_days": 6,
+   "sold90": 2,
+   "str": 0.3333333333333333
+  },
+  "Trading cards": {
+   "active": 29,
+   "avg_price": 2.99,
+   "median_days": 57,
+   "sold90": 1,
+   "str": 0.03333333333333333
+  }
+ },
+ "updated": "2027-01-01T17:52:52.922531+00:00"
+}

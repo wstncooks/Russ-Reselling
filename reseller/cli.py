@@ -11,6 +11,7 @@
   photos <listing.json>...  re-upload a live listing's photos and replace them on eBay
   promote <listing.json>... promote live listings at the ad rate (config ad_rate, default 2.1%)
   comp "<item>" <price> ...  flip check: eBay comps, fees and profit for things you might buy
+  sales                      refresh your sales history and show sell-through by brand
   stale [--apply]           stale-listing routine: price drops and promotion by listing age (see reseller/stale.py)
 """
 
@@ -165,6 +166,9 @@ def main(argv: list[str]) -> int:
         elif cmd == "comp":
             from . import comp
             comp.run(args)
+        elif cmd == "sales":
+            from . import sales
+            sales.run(args)
         elif cmd == "stale":
             from . import stale
             stale.run(apply="--apply" in args)
