@@ -27,7 +27,7 @@ WINDOW_DAYS = 90
 # Brands to recognise in titles. Brands from your own listing files are added automatically.
 KNOWN = """Levi's|Levis|Wrangler|Carhartt|Patagonia|The North Face|North Face|Columbia|Pendleton|Woolrich|Filson|
 Nike|Adidas|Reebok|Puma|Under Armour|Lululemon|Vuori|prAna|Kuhl|Kühl|Arc'teryx|Marmot|REI|L.L. Bean|LL Bean|Eddie Bauer|
-Ralph Lauren|Polo|Tommy Hilfiger|Nautica|Lands' End|Lands End|J.Crew|Gap|Old Navy|Banana Republic|Abercrombie|American Eagle|
+Ralph Lauren|Polo Ralph Lauren|Tommy Hilfiger|Nautica|Lands' End|Lands End|J.Crew|Gap|Old Navy|Banana Republic|Abercrombie|American Eagle|
 Hollister|Buckle|BKE|Miss Me|Rock Revival|Silver Jeans|Ariat|Cinch|Roper|Panhandle Slim|Rock & Roll|Dickies|Ben Davis|
 Harley-Davidson|Harley Davidson|Disney|Marvel|Nintendo|Vans|Converse|Dr. Martens|Timberland|Red Wing|Birkenstock|
 Peter Millar|Johnnie-O|Vineyard Vines|Travis Mathew|Robert Graham|Tommy Bahama|Brooks Brothers|Orvis|Cabela's|Mossy Oak|
