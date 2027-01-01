@@ -1,0 +1,797 @@
+{
+ "sales": {
+  "178154307450:10084421576009": {
+   "item_id": "178154307450",
+   "listed": "2026-05-21T23:42:32.000Z",
+   "price": 30.0,
+   "qty": 1,
+   "sold": "2026-10-06T20:03:53.000Z",
+   "title": "Polo Ralph Lauren Sleepwear Shirt Men M NWT Blue Polo Bear Waffle Knit Thermal"
+  },
+  "178167985487:10085608955610": {
+   "item_id": "178167985487",
+   "listed": "2026-05-26T22:16:14.000Z",
+   "price": 20.0,
+   "qty": 1,
+   "sold": "2026-10-12T14:01:18.000Z",
+   "title": "Actron L-204 Chrome Inductive Timing Light"
+  },
+  "178228294166:10086457772305": {
+   "item_id": "178228294166",
+   "listed": "2026-06-16T18:58:09.000Z",
+   "price": 69.99,
+   "qty": 1,
+   "sold": "2026-12-15T21:36:29.000Z",
+   "title": "Vintage Chevrolet Emblem Trunk/Deck Lid Bowtie OEM 1937 1938 1939 1940..."
+  },
+  "178233963232:10084896610209": {
+   "item_id": "178233963232",
+   "listed": "2026-06-18T16:21:52.000Z",
+   "price": 52.19,
+   "qty": 1,
+   "sold": "2026-10-26T03:20:27.000Z",
+   "title": "1946 1947 1948 DODGE EMBLEM NAMEPLATE lot of 2"
+  },
+  "178349801357:10085528639015": {
+   "item_id": "178349801357",
+   "listed": "2026-07-28T01:30:39.000Z",
+   "price": 39.99,
+   "qty": 1,
+   "sold": "2026-10-11T05:16:01.000Z",
+   "title": "USAF US Air Force Men\u2019s Service Trousers Dress Uniform Pants 39 R Blue 1620 Wool"
+  },
+  "178371469426:10085431629312": {
+   "item_id": "178371469426",
+   "listed": "2026-08-03T23:29:55.000Z",
+   "price": 449.99,
+   "qty": 1,
+   "sold": "2026-10-04T22:08:08.000Z",
+   "title": "Vintage Filson CC 100% Wool Mackinaw Cruiser Jacket Blue Plaid 46 Made In USA"
+  },
+  "178401605517:10084898330502": {
+   "item_id": "178401605517",
+   "listed": "2026-08-16T16:45:01.000Z",
+   "price": 2.99,
+   "qty": 1,
+   "sold": "2026-10-13T02:30:32.000Z",
+   "title": "2021 Panini Prizm Draft Picks Crusade Trevor Lawrence #161 Orange Ice Prizm (RC)"
+  },
+  "178469187124:10085645253911": {
+   "item_id": "178469187124",
+   "listed": "2026-09-05T04:45:16.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-10-11T23:44:42.000Z",
+   "title": "VINTAGE 1948 49 BUICK DYNAFLOW EMBLEM SCRIPT OEM 1338275 GM"
+  },
+  "178502910482:10085367839117": {
+   "item_id": "178502910482",
+   "listed": "2026-09-16T17:56:56.000Z",
+   "price": 40.0,
+   "qty": 1,
+   "sold": "2026-10-05T00:09:38.000Z",
+   "title": "Vintage WW2 Army Military Green Wool Trousers Pants 30x33 True Vintage"
+  },
+  "178508002723:10084875253823": {
+   "item_id": "178508002723",
+   "listed": "2026-09-18T16:59:37.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-18T12:07:00.000Z",
+   "title": "Vintage Nickelback T Shirt Gray XL Here and Now Tour 2012 y2k Rock Band"
+  },
+  "178525991450:10086047208616": {
+   "item_id": "178525991450",
+   "listed": "2026-09-24T22:55:40.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-11-01T11:35:21.000Z",
+   "title": "Tripp NYC Women's Size 14T Black Pants Jeans Skull Rivets Punk Goth Emo 34x33"
+  },
+  "178527751213:10089781025921": {
+   "item_id": "178527751213",
+   "listed": "2026-09-25T15:38:38.000Z",
+   "price": 14.99,
+   "qty": 1,
+   "sold": "2026-10-15T18:03:46.000Z",
+   "title": "Liminal Zone, Hardcover with Dust Jacket, Ito Junji, Viz Media, Excellent"
+  },
+  "178531254049:10085488169504": {
+   "item_id": "178531254049",
+   "listed": "2026-09-27T00:47:56.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-25T17:49:26.000Z",
+   "title": "BKE Tyler Jeans Mens 33x32 Blue Relaxed Straight Stretch Medium Wash Denim"
+  },
+  "178537136783:10084766964526": {
+   "item_id": "178537136783",
+   "listed": "2026-09-28T21:05:02.000Z",
+   "price": 90.0,
+   "qty": 1,
+   "sold": "2026-10-29T14:48:33.000Z",
+   "title": "Honda Red Black Rider Collection Motorcycle Jacket Men's XL Padded Liner Vintage"
+  },
+  "178540638409:10085532945619": {
+   "item_id": "178540638409",
+   "listed": "2026-09-30T02:18:57.000Z",
+   "price": 20.0,
+   "qty": 1,
+   "sold": "2026-10-13T13:19:57.000Z",
+   "title": "Vtg Northwest Territory Quilt Lined Flannel Shacket Plaid Hunting Camp Medium"
+  },
+  "178543158269:10084698755622": {
+   "item_id": "178543158269",
+   "listed": "2026-09-30T22:20:17.000Z",
+   "price": 24.99,
+   "qty": 1,
+   "sold": "2026-10-09T02:39:09.000Z",
+   "title": "VINTAGE Wrangler Shirt Mens XL Blue Western Long Sleeve Pearl Snap Cowboy"
+  },
+  "178548786490:10084964494923": {
+   "item_id": "178548786490",
+   "listed": "2026-10-02T17:46:44.000Z",
+   "price": 42.0,
+   "qty": 1,
+   "sold": "2026-10-21T18:48:30.000Z",
+   "title": "$118 Tommy Bahama Men's Paradise Cove Long Sleeve Polo Shirt Size XLT Gray Coal"
+  },
+  "178549230404:10085450301614": {
+   "item_id": "178549230404",
+   "listed": "2026-10-04T22:30:01.000Z",
+   "price": 39.99,
+   "qty": 1,
+   "sold": "2026-10-07T22:40:36.000Z",
+   "title": "Vtg Brown CCM Chicago Blackhawks Jersey White Men\u2019s XL NHL Hockey 90s"
+  },
+  "178557653217:10084391730824": {
+   "item_id": "178557653217",
+   "listed": "2026-10-05T15:43:37.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-06T23:27:27.000Z",
+   "title": "Ariat REAL Straight Icon Jeans Womens 29S Rainstorm Blue Denim AW5668F 10017217"
+  },
+  "178557674110:10085648017004": {
+   "item_id": "178557674110",
+   "listed": "2026-10-05T15:50:21.000Z",
+   "price": 39.99,
+   "qty": 1,
+   "sold": "2026-11-01T03:09:23.000Z",
+   "title": "Ariat M5 Straight Fit Straight Leg Mens Jeans Blue Denim 31x32 Light Wash"
+  },
+  "178562214232:10084682779309": {
+   "item_id": "178562214232",
+   "listed": "2026-10-06T20:18:55.000Z",
+   "price": 39.99,
+   "qty": 1,
+   "sold": "2026-10-17T14:00:05.000Z",
+   "title": "Free Willy Movie Promo T-Shirt Men\u2019s XL White Single Stitch 1993 Vintage"
+  },
+  "178562228389:10086247447206": {
+   "item_id": "178562228389",
+   "listed": "2026-10-06T20:30:49.000Z",
+   "price": 119.99,
+   "qty": 1,
+   "sold": "2026-11-12T03:54:19.000Z",
+   "title": "Vintage Los Angeles Rams Cliff Engle Knit Sweater Pro Line Wool Blend Mens M"
+  },
+  "178565517207:10084400282326": {
+   "item_id": "178565517207",
+   "listed": "2026-10-07T21:40:50.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-10-14T17:26:40.000Z",
+   "title": "VTG 90\u2019s Green Bay Packers Vintage Jerzees Champion Green Hoodie 2XL 1996 NFL"
+  },
+  "178565549055:10084789423226": {
+   "item_id": "178565549055",
+   "listed": "2026-10-07T21:54:09.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-10-30T12:46:04.000Z",
+   "title": "Rock & Roll Denim Pistol Straight Jeans Mens 29x34 Blue Medium Wash Denim Pants"
+  },
+  "178565563312:10089796059907": {
+   "item_id": "178565563312",
+   "listed": "2026-10-07T22:05:05.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-17T00:38:20.000Z",
+   "title": "Vintage Y2K Levi's 550 Relaxed Fit Baggy Faded Denim Blue Jean Mens Size 40 x 30"
+  },
+  "178565623538:10084975590409": {
+   "item_id": "178565623538",
+   "listed": "2026-10-07T22:29:26.000Z",
+   "price": 34.99,
+   "qty": 1,
+   "sold": "2026-10-29T06:46:45.000Z",
+   "title": "Imagine Dragons Hoodie 2024 Official Concert Tour Small Sweater Graphic art usa"
+  },
+  "178565641413:10084832793008": {
+   "item_id": "178565641413",
+   "listed": "2026-10-07T22:36:33.000Z",
+   "price": 76.49,
+   "qty": 1,
+   "sold": "2026-10-20T12:23:23.000Z",
+   "title": "Everquest Game Masters Guide (EverQuest Role Playing Game) 2002 Hard Cover"
+  },
+  "178565901483:10084257632825": {
+   "item_id": "178565901483",
+   "listed": "2026-10-08T00:50:26.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-08T17:57:16.000Z",
+   "title": "Cardinal Of Canada Mens Charcoal Mock Neck Wool Blend Lined Car Coat Jacket XL"
+  },
+  "178565915199:10088539001518": {
+   "item_id": "178565915199",
+   "listed": "2026-10-10T20:00:01.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-10-11T20:14:30.000Z",
+   "title": "Kuhl Mens Pants Size 33x34 Black Charcoal Vintage Patina Dye Articulated Knee"
+  },
+  "178568038382:10084644013408": {
+   "item_id": "178568038382",
+   "listed": "2026-10-08T17:03:28.000Z",
+   "price": 50.0,
+   "qty": 1,
+   "sold": "2026-10-12T20:22:22.000Z",
+   "title": "1931-1937 Plymouth Chrysler Motors Product Ship Shield Radiator Emblem / Badge"
+  },
+  "178568041839:10084536343726": {
+   "item_id": "178568041839",
+   "listed": "2026-10-08T17:03:59.000Z",
+   "price": 65.0,
+   "qty": 1,
+   "sold": "2026-10-20T04:54:29.000Z",
+   "title": "Vintage Ford V8 Emblem Badge Part # 40-8217"
+  },
+  "178568043404:10085152835424": {
+   "item_id": "178568043404",
+   "listed": "2026-10-08T17:04:29.000Z",
+   "price": 30.0,
+   "qty": 1,
+   "sold": "2026-11-06T20:02:04.000Z",
+   "title": "Vintage Willys Overland Cloisonne Radiator Emblem Badge"
+  },
+  "880015416350:10086071459915": {
+   "item_id": "880015416350",
+   "listed": "2026-10-14T00:51:02.000Z",
+   "price": 30.0,
+   "qty": 1,
+   "sold": "2026-11-02T03:03:11.000Z",
+   "title": "Vtg Levis 529 Jeans Low Rise Straight Wide Leg Baggy Y2K Grunge USA Made 36x32"
+  },
+  "880015549819:10086073790015": {
+   "item_id": "880015549819",
+   "listed": "2026-10-14T01:57:57.000Z",
+   "price": 27.0,
+   "qty": 1,
+   "sold": "2026-11-02T05:54:25.000Z",
+   "title": "Vintage 80s Levis 70506 0211 Denim Trucker Jacket Light Wash Made In USA Mens M"
+  },
+  "880017443040:10085762241614": {
+   "item_id": "880017443040",
+   "listed": "2026-10-14T19:01:14.000Z",
+   "price": 75.0,
+   "qty": 1,
+   "sold": "2026-10-20T15:19:49.000Z",
+   "title": "Vintage W.B Place & Co Deerskin Tanner Western Leather Fringe Jacket Size L"
+  },
+  "880019772121:10084917886326": {
+   "item_id": "880019772121",
+   "listed": "2026-10-15T21:07:16.000Z",
+   "price": 26.0,
+   "qty": 1,
+   "sold": "2026-11-04T16:17:35.000Z",
+   "title": "Vintage Nike Track Pants Men's 2XL Blue Windbreaker Lined Baggy Wide Leg Y2K"
+  },
+  "880019815529:10085708727912": {
+   "item_id": "880019815529",
+   "listed": "2026-10-15T21:22:41.000Z",
+   "price": 34.99,
+   "qty": 1,
+   "sold": "2026-10-15T22:34:03.000Z",
+   "title": "Pendleton Board Shirt Mens L Red Grey Plaid Pure Virgin Wool Button Down Shirt"
+  },
+  "880020152985:10086978382213": {
+   "item_id": "880020152985",
+   "listed": "2026-10-15T23:45:01.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-16T16:23:36.000Z",
+   "title": "Vintage Y2K Rooney American Indie Rock Band T Shirt Size L"
+  },
+  "880022906855:10086095395212": {
+   "item_id": "880022906855",
+   "listed": "2026-10-16T20:38:54.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-10-31T17:29:20.000Z",
+   "title": "Vintage Walls Blizzard-Pruf Vest Mens Sz. Large Green Orange Insulated Hunting"
+  },
+  "880022944208:10086301274416": {
+   "item_id": "880022944208",
+   "listed": "2026-10-16T20:53:52.000Z",
+   "price": 35.0,
+   "qty": 1,
+   "sold": "2026-11-11T09:39:07.000Z",
+   "title": "Cabela's Vintage Premier Northern Goose Down Quilted Jacket Size XL Tall Blue"
+  },
+  "880025945334:10086398811215": {
+   "item_id": "880025945334",
+   "listed": "2026-10-17T21:28:06.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-11-15T04:39:07.000Z",
+   "title": "Ed Hardy Men's Short Sleeve Fujin Raijin Wind and Thunder Button Up Shirt 2xL"
+  },
+  "880025979774:10090268277707": {
+   "item_id": "880025979774",
+   "listed": "2026-10-17T21:42:28.000Z",
+   "price": 27.0,
+   "qty": 1,
+   "sold": "2026-11-05T00:56:42.000Z",
+   "title": "Nike y2k Vintage Wide Leg Sweatpants Cargo Baggy XXL The Athletic Dept Loose"
+  },
+  "880032679701:10084704125626": {
+   "item_id": "880032679701",
+   "listed": "2026-10-19T22:46:10.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-26T23:53:39.000Z",
+   "title": "Vintage LL Bean Chamois Cloth Shirt Mens 16 Tan Button Up USA Made Flannel"
+  },
+  "880035105816:10089395585018": {
+   "item_id": "880035105816",
+   "listed": "2026-10-20T17:10:31.000Z",
+   "price": 35.0,
+   "qty": 1,
+   "sold": "2026-11-15T08:24:57.000Z",
+   "title": "Rock Revival Vivian Straight Stretch Jeans Sz 30x32 Blue Denim Great!!"
+  },
+  "880038060757:10085969652315": {
+   "item_id": "880038060757",
+   "listed": "2026-10-21T15:27:17.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-28T21:25:43.000Z",
+   "title": "Levi's 565 Men's 33x32 Loose Straight Workwear Utility Black Stretch Carpenter"
+  },
+  "880041289860:10085726180304": {
+   "item_id": "880041289860",
+   "listed": "2026-10-22T17:27:51.000Z",
+   "price": 69.99,
+   "qty": 1,
+   "sold": "2026-11-04T03:03:37.000Z",
+   "title": "NEW Disney Tianas Bayou Adventure Hoodie Adult XL Green Alligator Cosplay Parks"
+  },
+  "880041786734:10084930855525": {
+   "item_id": "880041786734",
+   "listed": "2026-10-22T21:32:46.000Z",
+   "price": 70.0,
+   "qty": 1,
+   "sold": "2026-11-04T21:54:55.000Z",
+   "title": "Carhartt Mens 29x32 Brown Loose Fit Double Knee Canvas Carpenter Pants B01-BRN"
+  },
+  "880042119129:10085178453205": {
+   "item_id": "880042119129",
+   "listed": "2026-10-23T00:17:20.000Z",
+   "price": 50.0,
+   "qty": 1,
+   "sold": "2026-10-27T11:53:24.000Z",
+   "title": "Vintage US Military CWU-27/P Flight Suit Men 52R Tan Nomex Flyers Coveralls USAF"
+  },
+  "880053957537:10087323030113": {
+   "item_id": "880053957537",
+   "listed": "2026-10-26T18:08:55.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-10-30T15:14:19.000Z",
+   "title": "Vintage Y2K Fox Racing Sherpa-Lined Zip Up Fleece Hoodie L"
+  },
+  "880054075224:10085588918004": {
+   "item_id": "880054075224",
+   "listed": "2026-10-26T19:05:06.000Z",
+   "price": 40.0,
+   "qty": 1,
+   "sold": "2026-10-29T15:38:29.000Z",
+   "title": "LL Bean Gray Men Size XL Lambswool Classic Rag Full Zip Plaid Lined Cozy Sweater"
+  },
+  "880054116277:10086043415612": {
+   "item_id": "880054116277",
+   "listed": "2026-10-26T19:24:31.000Z",
+   "price": 40.0,
+   "qty": 1,
+   "sold": "2026-10-29T14:02:13.000Z",
+   "title": "Vtg Lands' End Men's Shetland Wool Knit Crewneck Ribbed Sweater Purple/Blue Sz S"
+  },
+  "880062510606:10086190411817": {
+   "item_id": "880062510606",
+   "listed": "2026-10-29T21:02:23.000Z",
+   "price": 149.99,
+   "qty": 1,
+   "sold": "2026-11-07T04:00:34.000Z",
+   "title": "1980s Vintage Army Military M-65 Field Jacket OG-107 Cold Weather Coat Medium"
+  },
+  "880080029274:10086793170806": {
+   "item_id": "880080029274",
+   "listed": "2026-11-03T21:42:54.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-12-03T06:20:50.000Z",
+   "title": "Vintage Levis Silvertab Cargo Pant Men 34x34 Carpenter Skater Baggy Wide Leg"
+  },
+  "880087368230:10085157242124": {
+   "item_id": "880087368230",
+   "listed": "2026-11-06T01:05:16.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-11-07T00:22:14.000Z",
+   "title": "Levi\u2019s 501xx Men\u2019s Button Fly Jeans 36x32 Blue Denim Casual Work Preppy Modern"
+  },
+  "880090502482:10085535864322": {
+   "item_id": "880090502482",
+   "listed": "2026-11-06T23:44:56.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-11-11T21:32:06.000Z",
+   "title": "LEVIS Jeans Womens Sz 27 x 30 Low Pro Straight Mid Rise Black /Faded Black Denim"
+  },
+  "880106011185:10085646510909": {
+   "item_id": "880106011185",
+   "listed": "2026-11-11T16:37:47.000Z",
+   "price": 183.0,
+   "qty": 1,
+   "sold": "2026-11-24T23:48:13.000Z",
+   "title": "Vintage USAF Flight Jacket Flying Type N-3B MIL-6279H Mens XL US Military"
+  },
+  "880106635260:10086367754810": {
+   "item_id": "880106635260",
+   "listed": "2026-11-11T20:52:53.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-11-11T22:48:56.000Z",
+   "title": "Sony PlayStation PS1 Console (SCPH-9001) w/ PS1 Controllers ~ Untested Lot"
+  },
+  "880106678921:10086910051111": {
+   "item_id": "880106678921",
+   "listed": "2026-11-11T21:15:37.000Z",
+   "price": 34.99,
+   "qty": 1,
+   "sold": "2026-12-01T04:04:29.000Z",
+   "title": "Wrangler Men\u2019s XL Mixed Sherpa Southwestern Full Zip Fleece Western Rodeo"
+  },
+  "880110467161:10086521799511": {
+   "item_id": "880110467161",
+   "listed": "2026-11-13T00:16:39.000Z",
+   "price": 49.99,
+   "qty": 1,
+   "sold": "2026-11-16T04:32:00.000Z",
+   "title": "Vintage Bob Barker Denim Jacket Mens 2XL Chore Barn Blanket Lined Ranch Coat"
+  },
+  "880110472260:10086723904816": {
+   "item_id": "880110472260",
+   "listed": "2026-11-13T00:22:22.000Z",
+   "price": 23.0,
+   "qty": 1,
+   "sold": "2026-11-28T02:36:32.000Z",
+   "title": "Vintage Big Mac Shirt Mens XL Tan blue Plaid Flannel Button Up Vintage USA"
+  },
+  "880114162038:10086492055720": {
+   "item_id": "880114162038",
+   "listed": "2026-11-13T22:17:07.000Z",
+   "price": 17.0,
+   "qty": 1,
+   "sold": "2026-12-30T16:43:47.000Z",
+   "title": "Vintage Arrow Scrambler Knit Shirt Mens Large Point Collar 70s Disco Funky USA"
+  },
+  "880114173492:10085884432502": {
+   "item_id": "880114173492",
+   "listed": "2026-11-13T22:26:00.000Z",
+   "price": 49.99,
+   "qty": 1,
+   "sold": "2026-11-21T18:12:56.000Z",
+   "title": "J Crew Wallace & Barnes Tan Canvas Long Sleeve Button-Up Shirt Jacket Small"
+  },
+  "880114302712:10086556248405": {
+   "item_id": "880114302712",
+   "listed": "2026-11-13T23:19:12.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-12-20T02:26:30.000Z",
+   "title": "Headgear Classics Kobe Bryant McDonald's All American #33 Jersey 2XL White"
+  },
+  "880116860449:10087732629213": {
+   "item_id": "880116860449",
+   "listed": "2026-11-14T17:37:38.000Z",
+   "price": 20.0,
+   "qty": 1,
+   "sold": "2026-11-15T23:55:42.000Z",
+   "title": "Y2K Wrangler Riggs Workwear Ranger Cargo Pants Mens 33x34 Ripstop Rawhide Brown"
+  },
+  "880126600504:10089761711227": {
+   "item_id": "880126600504",
+   "listed": "2026-11-17T15:26:37.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-11-24T03:21:46.000Z",
+   "title": "VINTAGE 90s Gap Nordic Knit Sweater Womens Size Large Wool White"
+  },
+  "880126980858:10087298956511": {
+   "item_id": "880126980858",
+   "listed": "2026-11-17T18:22:10.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-12-15T15:17:37.000Z",
+   "title": "Wrangler Riggs Workwear Men's Ripstop Ranger Cargo Pants Size 36x34 Lined Baggy"
+  },
+  "880130014301:10087862326013": {
+   "item_id": "880130014301",
+   "listed": "2026-11-18T16:34:45.000Z",
+   "price": 89.99,
+   "qty": 1,
+   "sold": "2026-11-21T00:48:42.000Z",
+   "title": "Vintage Duxbak Mohawk Duck Mens Large Camo Canvas Hunting Rainproof Workwear"
+  },
+  "880130989366:10086652984602": {
+   "item_id": "880130989366",
+   "listed": "2026-11-21T17:00:01.000Z",
+   "price": 34.99,
+   "qty": 1,
+   "sold": "2026-12-21T03:06:10.000Z",
+   "title": "Vtg Wrangler Western Shirt Mens Long Sleeve Aztec Stripe Pearl Snap Sz 2XL"
+  },
+  "880131016814:10086611422717": {
+   "item_id": "880131016814",
+   "listed": "2026-11-21T23:00:01.000Z",
+   "price": 50.0,
+   "qty": 1,
+   "sold": "2026-11-23T20:42:17.000Z",
+   "title": "VTG Woolrich Malone Wool Hunting Pants Mens 36x33 Windowpane Plaid USA 70s Talon"
+  },
+  "880135123102:10086147057409": {
+   "item_id": "880135123102",
+   "listed": "2026-11-25T15:00:01.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-12-13T19:00:26.000Z",
+   "title": "Levi's 505 Men's Jeans 32x32 Blue Denim Regular Fit New Straight"
+  },
+  "880138681965:10086408996304": {
+   "item_id": "880138681965",
+   "listed": "2026-11-29T00:00:01.000Z",
+   "price": 18.0,
+   "qty": 1,
+   "sold": "2026-11-30T23:00:02.000Z",
+   "title": "Levi Strauss & Co Signature Gold Black Sherpa Lined Trucker Jacket Men\u2019s Medium"
+  },
+  "880138689352:10086877571911": {
+   "item_id": "880138689352",
+   "listed": "2026-11-29T17:00:01.000Z",
+   "price": 24.99,
+   "qty": 1,
+   "sold": "2026-11-30T04:03:35.000Z",
+   "title": "Lululemon Scuba Oversized 1/2 Zip Hoodie XS/S Grey women's athletic"
+  },
+  "880140416693:10086738313611": {
+   "item_id": "880140416693",
+   "listed": "2026-11-21T15:08:09.000Z",
+   "price": 45.0,
+   "qty": 1,
+   "sold": "2026-11-24T18:05:51.000Z",
+   "title": "Vintage sealed Dragon Ball z Funimation Anime vhs"
+  },
+  "880140436943:10085608179509": {
+   "item_id": "880140436943",
+   "listed": "2026-11-21T15:13:00.000Z",
+   "price": 22.99,
+   "qty": 1,
+   "sold": "2026-11-23T15:15:08.000Z",
+   "title": "SZA SOS tour merch white long sleeve Hockey Jersey T-Shirt Tde Official Small"
+  },
+  "880140476960:10086590959003": {
+   "item_id": "880140476960",
+   "listed": "2026-11-21T15:34:33.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-11-26T00:51:07.000Z",
+   "title": "BKE Denim Harper Womens Size 32R x 31.5 Blue Casual Denim Jeans Pants"
+  },
+  "880158450334:10086556142801": {
+   "item_id": "880158450334",
+   "listed": "2026-11-28T03:38:51.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-12-28T01:14:07.000Z",
+   "title": "Frontier Legend Prairie Ghost Camo Button Down Cotton Blend Shirt Men's L (H20)"
+  },
+  "880158464866:10086822373102": {
+   "item_id": "880158464866",
+   "listed": "2026-11-28T03:47:39.000Z",
+   "price": 35.99,
+   "qty": 1,
+   "sold": "2026-12-29T13:24:13.000Z",
+   "title": "Vintage 5 Star Roper Men's M Button up Western Shirt Running Horses Cowboy Rodeo"
+  },
+  "880159927905:10091203022307": {
+   "item_id": "880159927905",
+   "listed": "2026-11-28T17:29:55.000Z",
+   "price": 15.0,
+   "qty": 1,
+   "sold": "2026-12-11T00:48:51.000Z",
+   "title": "1990s White T Shirt Tennis Dog All the right moves Vintage Men's Size XL USA nwt"
+  },
+  "880159944847:10091446986021": {
+   "item_id": "880159944847",
+   "listed": "2026-11-28T17:42:48.000Z",
+   "price": 20.0,
+   "qty": 1,
+   "sold": "2026-12-20T03:19:51.000Z",
+   "title": "And 1 Vintage Y2K Dazzle Shorts Basketball Large Silky Baggy Shiny Shimmer And1"
+  },
+  "880165617130:10086154296524": {
+   "item_id": "880165617130",
+   "listed": "2026-11-30T15:54:28.000Z",
+   "price": 24.0,
+   "qty": 1,
+   "sold": "2026-12-15T03:01:49.000Z",
+   "title": "Retro Blue Harlem H&M Corduroy Jacket Shirt Size Small"
+  },
+  "880165619094:10085970726408": {
+   "item_id": "880165619094",
+   "listed": "2026-11-30T15:56:23.000Z",
+   "price": 39.99,
+   "qty": 1,
+   "sold": "2026-12-04T07:23:57.000Z",
+   "title": "Vintage Salton Snoopy Joe Cool 1971 Alarm Clock Works"
+  },
+  "880165649998:10087361044117": {
+   "item_id": "880165649998",
+   "listed": "2026-11-30T16:04:35.000Z",
+   "price": 50.0,
+   "qty": 1,
+   "sold": "2026-12-22T20:21:22.000Z",
+   "title": "Vintage LEVIS 10517 4317 Orange Tab Jeans Slacks Mens Measure 34x31"
+  },
+  "880167038941:10086036025324": {
+   "item_id": "880167038941",
+   "listed": "2026-12-01T03:14:49.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-12-10T18:20:56.000Z",
+   "title": "Dyson DC25 Animal Main Body Duct Assembly, Switch, & Power Cord"
+  },
+  "880169751174:10087471836716": {
+   "item_id": "880169751174",
+   "listed": "2026-12-02T00:09:29.000Z",
+   "price": 99.99,
+   "qty": 1,
+   "sold": "2026-12-28T12:14:48.000Z",
+   "title": "Vintage US Army M-1950s Overcoat Men's Green Trench Coat Size Small Wool Lined"
+  },
+  "880175541221:10086737695004": {
+   "item_id": "880175541221",
+   "listed": "2026-12-03T19:35:57.000Z",
+   "price": 19.99,
+   "qty": 1,
+   "sold": "2026-12-13T03:56:05.000Z",
+   "title": "Dungeons and Dragons Shannara Campaign Setting and Map Dragon Magazine #286"
+  },
+  "880179684873:10091217869107": {
+   "item_id": "880179684873",
+   "listed": "2026-12-05T05:27:44.000Z",
+   "price": 35.0,
+   "qty": 1,
+   "sold": "2026-12-11T16:43:14.000Z",
+   "title": "Levi's 501 XX Original Fit Jeans Mens 29x34 Black Button Fly Straight Leg NWT"
+  },
+  "880187254947:10086996943714": {
+   "item_id": "880187254947",
+   "listed": "2026-12-07T17:29:03.000Z",
+   "price": 49.99,
+   "qty": 1,
+   "sold": "2026-12-07T22:48:31.000Z",
+   "title": "Vintage Liquid Blue Jacksonville Jaguars T Shirt Mens XL Black NFL Graphic 90s"
+  },
+  "880190536775:10087135013515": {
+   "item_id": "880190536775",
+   "listed": "2026-12-08T21:10:38.000Z",
+   "price": 40.0,
+   "qty": 1,
+   "sold": "2026-12-13T02:43:22.000Z",
+   "title": "Knox Armory M65 Field Jacket Mens XL Olive Vietnam Veteran Dragon Quilted NWT"
+  },
+  "880198910710:10086591111408": {
+   "item_id": "880198910710",
+   "listed": "2026-12-11T23:40:25.000Z",
+   "price": 19.0,
+   "qty": 1,
+   "sold": "2026-12-30T03:55:14.000Z",
+   "title": "Alaskan Hardgear Duluth Trading Hoodie Mens M Orange Grid Fleece Pullover"
+  },
+  "880198910824:10087170533812": {
+   "item_id": "880198910824",
+   "listed": "2026-12-11T23:40:40.000Z",
+   "price": 51.0,
+   "qty": 1,
+   "sold": "2026-12-12T02:49:24.000Z",
+   "title": "Polo Ralph Lauren Diamond Quilted Vest Mens M Olive Corduroy Collar Crest"
+  },
+  "880198910855:10087346341112": {
+   "item_id": "880198910855",
+   "listed": "2026-12-11T23:40:44.000Z",
+   "price": 40.0,
+   "qty": 1,
+   "sold": "2026-12-18T23:26:00.000Z",
+   "title": "Polo Ralph Lauren Black Watch Tartan Merino Wool Sweater Mens L Plaid Crew"
+  },
+  "880201558781:10087234544006": {
+   "item_id": "880201558781",
+   "listed": "2026-12-13T00:14:18.000Z",
+   "price": 24.99,
+   "qty": 1,
+   "sold": "2026-12-20T05:29:23.000Z",
+   "title": "Kuhl Flannel Button Up Shirt Mens Medium Brown Rust Plaid Born In The Mountains"
+  },
+  "880206043025:10086715908823": {
+   "item_id": "880206043025",
+   "listed": "2026-12-14T17:48:05.000Z",
+   "price": 30.0,
+   "qty": 1,
+   "sold": "2026-12-31T06:17:08.000Z",
+   "title": "Upcountry Du Monde Southwestern Aztec Blanket Fleece Jacket Womens 3X Concho"
+  },
+  "880210035872:10087321639812": {
+   "item_id": "880210035872",
+   "listed": "2026-12-16T00:18:18.000Z",
+   "price": 22.0,
+   "qty": 1,
+   "sold": "2026-12-17T21:29:57.000Z",
+   "title": "Nat Nast Luxury Originals 100% Silk Bowling Camp Shirt Mens S Navy Cream Panel"
+  },
+  "880218136306:10086084298825": {
+   "item_id": "880218136306",
+   "listed": "2026-12-18T16:11:50.000Z",
+   "price": 29.99,
+   "qty": 1,
+   "sold": "2026-12-19T15:21:25.000Z",
+   "title": "Levi's 560 Comfort Fit Jeans Men's 40x38 Big & Tall Medium Wash Loose Taper NWT"
+  },
+  "880231525179:10086366034924": {
+   "item_id": "880231525179",
+   "listed": "2026-12-23T23:03:20.000Z",
+   "price": 27.99,
+   "qty": 1,
+   "sold": "2026-12-24T17:09:32.000Z",
+   "title": "prAna Stretch Zion Pants Men's M 32L Gray Hiking Roll Up Convertible Leg"
+  },
+  "880234005136:10086606168501": {
+   "item_id": "880234005136",
+   "listed": "2026-12-24T23:33:12.000Z",
+   "price": 26.99,
+   "qty": 1,
+   "sold": "2026-12-30T01:32:13.000Z",
+   "title": "NEW Caterpillar Embroidered CAT Logo Hoodie Men's Large Cord Sweatshirt GRAY"
+  },
+  "880234008619:10091555003821": {
+   "item_id": "880234008619",
+   "listed": "2026-12-24T23:39:32.000Z",
+   "price": 25.0,
+   "qty": 1,
+   "sold": "2026-12-25T16:51:53.000Z",
+   "title": "prAna Stretch Zion Pants Men's 34x32 Charcoal Gray Hiking Roll Up Leg Belt"
+  },
+  "880244145998:10087131641304": {
+   "item_id": "880244145998",
+   "listed": "2026-12-29T00:03:39.000Z",
+   "price": 30.0,
+   "qty": 1,
+   "sold": "2026-12-30T16:47:25.000Z",
+   "title": "Nike Daybreak Type N.354 Men's Size 11 Pink Maroon CJ1156-601 Sneakers"
+  }
+ },
+ "updated": "2027-01-01T17:52:52.922531+00:00"
+}
