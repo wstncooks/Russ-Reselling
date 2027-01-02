@@ -38,3 +38,7 @@ Preferences from the seller. Follow these whenever writing or pricing a listing.
 - Every active listing is promoted: 2.1% under 60 days, 4% at 60+ days. Rates are never lowered.
 - 60+ days with no price change in 30 days: drop 10% (to .99), floor 70% of the first price seen, skip under $5.
 - Listings in `state/stale.json` "exclude" are never dropped. Listings at the floor are reported for a manual end/relist decision.
+
+## Posting
+
+- Always show the drafts to Russ and get an explicit "post" before posting anything live or scheduling it, even when the request says to post or schedule.
