@@ -70,7 +70,7 @@
     "../photos/2026-12-129/8.jpg"
   ],
   "drive_folder_id": "1ciChYlbDFLy5GTk__bq4ASHuWnoa7-tG",
-  "status": "checked",
+  "status": "listed",
   "photo_urls": [
     "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/n1sAAeSwSuxrOFDa/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/nk8AAeSwp1ZrOFDb/$_1.JPG?set_id=8800005007",
@@ -80,5 +80,7 @@
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/m1cAAeSw341rOFDf/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/7pQAAeSwyydrOFDf/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/83IAAeSwOsJrOFDg/$_1.JPG?set_id=8800005007"
-  ]
+  ],
+  "item_id": "880255352685",
+  "ad_rate": 2.1
 }
