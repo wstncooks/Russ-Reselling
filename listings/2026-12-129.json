@@ -1,10 +1,9 @@
 {
   "sku": "2026-12-129",
-  "title": "Levi's Premium 721 High Rise Skinny Jeans Women's 26x28 Black Rhinestone New",
-  "description": "<p>Levi's Premium 721 High Rise Skinny jeans, women's 26 x 28. Washed black/charcoal with rhinestone embellishment on the lower legs.</p><p>Levi's Stellar Stretch denim. High rise, slim through the hip and thigh. Original hang tags attached.</p><p><b>Measurements (laid flat):</b></p><ul><li>Waist (flat): 13\"</li><li>Inseam: 28\"</li><li>Leg opening (flat): 4.5\"</li></ul><p><b>Condition:</b> New with tags, with one small darker mark on the back near the right back pocket seam (shown in photo 6). Otherwise unworn.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
+  "title": "Levi's Premium 721 High Rise Skinny Jeans Women's 26x28 Black Rhinestone NWT",
+  "description": "<p>Levi's Premium 721 High Rise Skinny jeans, women's 26 x 28. Washed black/charcoal with rhinestone embellishment on the lower legs.</p><p>Levi's Stellar Stretch denim. High rise, slim through the hip and thigh. Original hang tags attached.</p><p><b>Measurements (laid flat):</b></p><ul><li>Waist (flat): 13\"</li><li>Inseam: 28\"</li><li>Leg opening (flat): 4.5\"</li></ul><p><b>Condition:</b> New with tags. Never worn.</p><p>Ships fast. Smoke-free home. Please check measurements before buying.</p>",
   "category_id": "11554",
-  "condition_id": "1750",
-  "condition_description": "New with tags. One small darker mark on the back near the right back pocket seam (see photo 6).",
+  "condition_id": "1000",
   "aspects": {
     "Brand": [
       "Levi's"
@@ -50,7 +49,7 @@
       "Stretch"
     ]
   },
-  "price": 24.99,
+  "price": 27.99,
   "quantity": 1,
   "best_offer": true,
   "package": {
@@ -68,20 +67,18 @@
     "../photos/2026-12-129/5.jpg",
     "../photos/2026-12-129/6.jpg",
     "../photos/2026-12-129/7.jpg",
-    "../photos/2026-12-129/8.jpg",
-    "../photos/2026-12-129/9.jpg"
+    "../photos/2026-12-129/8.jpg"
   ],
   "drive_folder_id": "1ciChYlbDFLy5GTk__bq4ASHuWnoa7-tG",
+  "status": "checked",
   "photo_urls": [
-    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/TxgAAeSw57BrN-5T/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/HUEAAeSwbI1rN-5U/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/lGIAAeSwHc9rN-5V/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/-8YAAeSweIxrN-5W/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/lewAAeSw6INrN-5X/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/ODE5WDYxNQ==/z/lg4AAeSwjf5rN-5X/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/~A4AAeSwp1ZrN-5Y/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/WtoAAeSwN2drN-5Z/$_1.JPG?set_id=8800005007",
-    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/TeMAAeSwbGprN-5a/$_1.JPG?set_id=8800005007"
-  ],
-  "status": "checked"
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/n1sAAeSwSuxrOFDa/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/nk8AAeSwp1ZrOFDb/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/8T4AAeSwT2FrOFDb/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/840AAeSwc-ZrOFDc/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/ODY5WDY1MQ==/z/8KEAAeSwbGprOFDd/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/m1cAAeSw341rOFDf/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/7pQAAeSwyydrOFDf/$_1.JPG?set_id=8800005007",
+    "https://i.ebayimg.com/00/s/NzE5WDk1OQ==/z/83IAAeSwOsJrOFDg/$_1.JPG?set_id=8800005007"
+  ]
 }
